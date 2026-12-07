@@ -95,6 +95,29 @@ return attempt();
 return attempt();
 }
 
+
+/* 涨停池接口必须带 date 参数（不带会返回 rc=102 空数据）：
+   从今天起逐日回退，找到最近一个有数据的交易日，天然实现非交易时段回退。 */
+function resolveLatestPools() {
+var todayStr = ymd(new Date());
+var tries = 0;
+function attempt() {
+var d = new Date(); d.setDate(d.getDate() - tries); tries++;
+var ds = ymd(d);
+return Promise.all([fetchPool('ZT', ds), fetchPool('DT', ds), fetchPool('ZB', ds)]).then(function (r) {
+if (!r[0] || r[0].tc == null) throw new Error('no data');
+if (r[0].tc === 0 && ds !== todayStr) throw new Error('non trading day');
+state.dataDate = ds;
+state.dtPoolCache = r[1].pool || [];
+return r;
+}).catch(function (e) {
+if (tries > 7) throw e;
+return attempt();
+});
+}
+return attempt();
+}
+
 function loadIndices() {
 return fetchPush2('/api/qt/ulist.np/get?fltt=2&secids=1.000001,1.000300,0.399001,0.399006&fields=f2,f3,f6,f12,f14,f104,f105,f106')
 .then(function (j) {
@@ -163,7 +186,7 @@ state.errors = {};
 $('refreshBtn').textContent = '刷新中…';
 var idxResult = null;
 
-var pPools = Promise.all([fetchPool('ZT'), fetchPool('DT'), fetchPool('ZB')]).catch(function (e) {
+var pPools = resolveLatestPools().catch(function (e) {
 state.errors.pools = e; return null;
 });
 var pIdx = loadIndices().then(function (r) { idxResult = r;}).catch(function (e) { state.errors.indices = e;});
@@ -178,7 +201,7 @@ Promise.all([pPools, pIdx, pNews, pG20, pMv]).then(function (res) {
 var pools = res[0];
 if (!pools) { renderAll(); state.loading = false; $('refreshBtn').textContent = '立即刷新'; startCountdown(); return;}
 var ztD = pools[0], dtD = pools[1], zbD = pools[2];
-state.dataDate = String(ztD.qdate || ymd(new Date()));
+if (!state.dataDate) state.dataDate = ymd(new Date());
 // 昨日溢价 + 昨日跌停修复 + 昨日最高板
 return findPrevTradingDay(state.dataDate).then(function (prev) {
 var jobs = [];
@@ -494,15 +517,6 @@ renderReport();
 $('footNote').textContent = '数据日 ' + dispDate(state.dataDate) + ' · 更新于 ' + new Date().toLocaleTimeString('zh-CN', { hour12: false}) +
 (state.dataDate && state.dataDate!== ymd(new Date())? ' · 非交易时段，已回退最近一个交易日数据': '');
 }
-
-/* 捕获跌停池供风险页使用（在 analyze 前把 dtPool 存一份） */
-var origFetchPool = fetchPool;
-fetchPool = function (kind, date) {
-return origFetchPool(kind, date).then(function (d) {
-if (kind === 'DT' &&!date) state.dtPoolCache = d.pool || [];
-return d;
-});
-};
 
 /* 标签页切换 */
 document.querySelectorAll('.tabbtn').forEach(function (btn) {
