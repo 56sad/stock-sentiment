@@ -9,7 +9,8 @@ var MIRRORS = ['82.push2.eastmoney.com', '1.push2.eastmoney.com', '23.push2.east
 '48.push2.eastmoney.com', '63.push2.eastmoney.com', '16.push2.eastmoney.com', '84.push2.eastmoney.com',
 'push2delay.eastmoney.com', 'push2.eastmoney.com'];
 var state = { loading: false, dataDate: null, analysis: null, indices: null, amountTotal: null,
-stimulus: [], news: [], gainers20: [], moversUp: [], moversDown: [], errors: {}, prevMaxBoard: null, report: ''};
+stimulus: [], news: [], gainers20: [], moversUp: [], moversDown: [], errors: {}, prevMaxBoard: null, report: '',
+auction: null, auctionPhase: 'off', auctionSource: '', auctionAt: null};
 
 function $(id) { return document.getElementById(id);}
 function esc(s) { return String(s == null? '': s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c];});}
@@ -217,11 +218,105 @@ return out;
 });
 }
 
+/* 竞价封单时段判定：交易日（周一至周五）09:15–09:24 为竞价中（盘口买一队列口径），
+   09:25 这一分钟为撮合后（涨停池封板资金口径），其余时间不计算。 */
+function auctionPhase(now) {
+now = now || new Date();
+var day = now.getDay();
+if (day === 0 || day === 6) return 'off';
+var mins = now.getHours() * 60 + now.getMinutes();
+if (mins >= 555 && mins < 565) return 'book';
+if (mins >= 565 && mins < 566) return 'pool';
+return 'off';
+}
+
+/* 单股五档盘口（仅实时集群 push2 编号镜像提供，push2delay 不提供，故不走 delay 兜底）：
+   买一价 f19 / 买一量 f20(手) / 卖一价 f39 / 卖一量 f40(手) / 涨停价 f51，fltt=2 为小数价。 */
+function fetchStockBook(secid) {
+var hosts = MIRRORS.filter(function (h) { return h.indexOf('delay') < 0;});
+var lastErr = null;
+var chain = Promise.reject(new Error('start'));
+hosts.forEach(function (host) {
+chain = chain.catch(function (e) {
+lastErr = e;
+return fetchJSON('https://' + host + '/api/qt/stock/get?secid=' + secid +
+'&ut=fa5fd1943c7b386f172d6893dbfba10b&fltt=2&invt=2&fields=f43,f51,f57,f58,f19,f20,f39,f40', 7000)
+.then(function (j) {
+if (!j || j.rc!== 0 ||!j.data) throw new Error('bad payload');
+return j.data;
+});
+});
+});
+return chain.catch(function () { throw lastErr || new Error('all mirrors failed');});
+}
+
+/* 竞价候选：clist 按涨幅降序取前 100（竞价期间为指示价涨幅），近涨停的才逐只查盘口。
+   f124 为行情时间戳：若不是今天（节假日等非交易日），整批作废，避免拿旧数据冒充竞价。 */
+function loadAuctionCandidates() {
+var path = '/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3' +
+'&fs=m:0+t:6,m:0+t:80,m:1+t:2,m:1+t:23&fields=f2,f3,f12,f13,f14,f100,f124';
+return fetchPush2(path).then(function (j) {
+var diff = (j.data && j.data.diff) || [];
+if (diff.length && diff[0].f124) {
+var d = new Date(diff[0].f124 * 1000);
+if (ymd(d)!== ymd(new Date())) throw new Error('stale quotes (non trading day)');
+}
+return diff.filter(function (q) { return q.f3 != null && q.f3 >= 9;}).slice(0, 40);
+});
+}
+
+function loadAuctionBook() {
+/* 连板数与板块兜底来自昨日涨停池（今日连板 = 昨日连板 + 1，板块优先用 clist 的 f100） */
+var prevP = findPrevTradingDay(ymd(new Date())).catch(function () { return null;});
+return Promise.all([loadAuctionCandidates(), prevP]).then(function (rs) {
+var cands = rs[0], prev = rs[1];
+var prevMap = {};
+if (prev && prev.zt && prev.zt.pool) prev.zt.pool.forEach(function (s) { prevMap[s.c] = s;});
+return Promise.all(cands.map(function (q) {
+var secid = (q.f13 === 1? '1.': '0.') + q.f12;
+return fetchStockBook(secid).then(function (d) {
+var seal = C.sealFromBook({ bidPrice: d.f19, bidVol: d.f20, askPrice: d.f39, askVol: d.f40, limitPrice: d.f51});
+return { q: q, d: d, seal: seal};
+}).catch(function () { return { q: q, d: null, seal: null};});
+})).then(function (rows) {
+var bookSeen = rows.some(function (r) { return r.d && r.d.f19 != null;});
+if (rows.length &&!bookSeen) throw new Error('book fields empty');
+var list = rows.filter(function (r) { return r.seal != null;}).map(function (r) {
+var pv = prevMap[r.q.f12];
+return { code: r.q.f12, name: r.q.f14, sector: r.q.f100 || (pv? pv.hybk || '': ''),
+boards: pv? (pv.lbc || 1) + 1: 1, seal: r.seal};
+});
+state.auction = C.analyzeAuctionSeals(list);
+state.auctionSource = '竞价盘口买一队列（卖盘为空、买一价达涨停价）';
+state.auctionAt = new Date();
+});
+});
+}
+
+function loadAuction() {
+var phase = auctionPhase(new Date());
+state.auctionPhase = phase;
+if (phase === 'off') { state.auction = null; return Promise.resolve();}
+if (phase === 'pool') {
+return fetchPool('ZT', ymd(new Date())).then(function (d) {
+if (!d ||!d.pool) throw new Error('pool bad payload');
+var list = d.pool.map(function (s) {
+return { code: s.c, name: s.n, sector: s.hybk || '', boards: s.lbc || 1, seal: C.sealFromPool(s)};
+});
+state.auction = C.analyzeAuctionSeals(list);
+state.auctionSource = '东方财富涨停池封板资金（09:25 撮合后）';
+state.auctionAt = new Date();
+}).catch(function (e) { state.errors.auction = e;});
+}
+return loadAuctionBook().catch(function (e) { state.errors.auction = e;});
+}
+
 function marketStatusText() {
 var now = new Date();
 var today = ymd(now);
 if (state.dataDate && state.dataDate!== today) return '非交易时段 · 最近交易日 ' + dispDate(state.dataDate);
 var mins = now.getHours() * 60 + now.getMinutes();
+if (mins >= 555 && mins < 565) return '集合竞价中';
 if (mins >= 555 && mins <= 690) return '盘中 · 上午交易中';
 if (mins > 690 && mins < 780) return '午间休市';
 if (mins >= 780 && mins <= 905) return '盘中 · 下午交易中';
@@ -246,8 +341,9 @@ var pMv = Promise.all([
 loadClist('f3', 10, 1).then(function (d) { state.moversUp = d;}).catch(function () { state.moversUp = null;}),
 loadClist('f3', 10, 0).then(function (d) { state.moversDown = d;}).catch(function () { state.moversDown = null;})
 ]);
+var pAuction = loadAuction();
 
-Promise.all([pPools, pIdx, pNews, pG20, pMv]).then(function (res) {
+Promise.all([pPools, pIdx, pNews, pG20, pMv, pAuction]).then(function (res) {
 var pools = res[0];
 if (!pools) { renderAll(); state.loading = false; $('refreshBtn').textContent = '立即刷新'; startCountdown(); return;}
 var ztD = pools[0], dtD = pools[1], zbD = pools[2];
@@ -558,9 +654,48 @@ state.report = buildReport();
 $('reportText').textContent = state.report;
 }
 
+function renderAuction() {
+var el = $('cardAuction');
+if (!el) return;
+var title = '竞价封单 · 涨停封单额 ≥ 1 亿（实时）';
+if (auctionPhase(new Date()) === 'off') {
+el.innerHTML = '<h3>' + title + '</h3>' +
+'<div class="na">竞价封单仅在交易日 09:15–09:25 实时计算（09:15–09:24 按竞价盘口买一队列现算，09:25 撮合后按涨停池封板资金）。当前为非竞价时段，不做计算；三个时点的存档快照请看 Muse 里的「炒股情绪空间」。</div>';
+return;
+}
+if (state.errors.auction ||!state.auction) {
+el.innerHTML = '<h3>' + title + '</h3><div class="na">数据暂不可用（竞价数据请求失败）</div>';
+return;
+}
+var a = state.auction;
+var head = '<h3>' + title + '</h3>' +
+'<p class="dim">入选 ' + a.list.length + ' 只 · 合计封单 ' + (a.totalSeal / 1e8).toFixed(2) + ' 亿 · 口径：' + esc(state.auctionSource) +
+(state.auctionAt? ' · 计算于 ' + state.auctionAt.toLocaleTimeString('zh-CN', { hour12: false}): '') + '</p>';
+if (!a.list.length) {
+el.innerHTML = head + '<div class="na">当前暂无封单额 ≥ 1 亿的涨停股</div>';
+return;
+}
+var topHtml = '';
+if (a.topSector) {
+topHtml = '<p style="margin:6px 0">入选最多的板块：<b style="color:var(--gold)">' + esc(a.topSector.sector) + '</b>（' +
+a.topSector.count + ' 家，占入选 ' + Math.round(a.topSector.share * 100) + '%，板块合计封单 ' + (a.topSector.totalSeal / 1e8).toFixed(2) + ' 亿）</p>';
+}
+var rows = a.list.map(function (s) {
+return '<div class="srow"><span class="sname">' + esc(s.name) + '</span><span class="scode">' + esc(s.code) + '</span>' +
+(s.boards? ' <span class="tag">' + s.boards + ' 板</span>': '') +
+'<span class="sextra">' + esc(s.sector || '') + ' · 封单 <b class="up">' + (s.seal / 1e8).toFixed(2) + ' 亿</b></span></div>';
+}).join('');
+var dist = a.sectors.length > 1?
+'<p class="dim" style="margin-top:8px">板块分布：' + a.sectors.slice(0, 6).map(function (s) {
+return esc(s.sector) + ' ' + s.count + ' 家';
+}).join(' · ') + '</p>': '';
+el.innerHTML = head + topHtml + rows + dist;
+}
+
 function renderAll() {
 renderHeader();
 renderKpis();
+renderAuction();
 renderOverview();
 renderRisk();
 renderMoney();

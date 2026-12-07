@@ -229,10 +229,52 @@
     return out.slice(0, 10);
   }
 
+  /* 竞价封单（与空间同口径）：
+     - 09:15–09:24 竞价中：东方财富 stock/get 五档盘口（fltt=2 小数价，
+       买一价 f19 / 买一量 f20(手) / 卖一价 f39 / 卖一量 f40(手) / 涨停价 f51）。
+       卖盘为空且买一价达到涨停价 → 封单额 = 买一量 × 100 × 买一价。
+     - 09:25 撮合后：涨停池条目的 fund 字段即封板资金（元）。 */
+  function sealFromBook(q) {
+    if (!q) return null;
+    var askEmpty = (q.askVol == null || q.askVol === 0) && (q.askPrice == null || q.askPrice === 0);
+    if (!askEmpty) return null;
+    if (q.bidPrice == null || q.limitPrice == null || q.bidVol == null) return null;
+    if (!(q.bidVol > 0)) return null;
+    if (q.bidPrice < q.limitPrice - 0.001) return null;
+    return q.bidVol * 100 * q.bidPrice;
+  }
+
+  function sealFromPool(s) {
+    return (s && s.fund != null && isFinite(s.fund)) ? s.fund : null;
+  }
+
+  var AUCTION_SEAL_MIN = 1e8;
+
+  /* 汇总：list=[{code,name,sector,boards,seal(元)}]
+     筛 seal>=minSeal（默认 1 亿），按封单额降序，合计 + 板块分布（按家数降序）。 */
+  function analyzeAuctionSeals(list, minSeal) {
+    var min = (minSeal != null) ? minSeal : AUCTION_SEAL_MIN;
+    var picked = (list || []).filter(function (s) { return s && s.seal != null && isFinite(s.seal) && s.seal >= min; })
+      .slice().sort(function (a, b) { return b.seal - a.seal; });
+    var total = picked.reduce(function (a, s) { return a + s.seal; }, 0);
+    var bySector = groupBy(picked, function (s) { return s.sector || '其他'; });
+    var sectors = Object.keys(bySector).map(function (k) {
+      var arr = bySector[k];
+      return {
+        sector: k, count: arr.length,
+        share: picked.length ? arr.length / picked.length : 0,
+        totalSeal: arr.reduce(function (a, s) { return a + s.seal; }, 0)
+      };
+    }).sort(function (a, b) { return b.count - a.count || b.totalSeal - a.totalSeal; });
+    return { list: picked, totalSeal: total, sectors: sectors, topSector: sectors[0] || null };
+  }
+
   var api = {
     fmtFbt: fmtFbt, analyzeDay: analyzeDay,
     classifyDrivers: classifyDrivers, resolveGainerReason: resolveGainerReason,
-    matchStimulus: matchStimulus, DRIVER_RULES: DRIVER_RULES
+    matchStimulus: matchStimulus, DRIVER_RULES: DRIVER_RULES,
+    sealFromBook: sealFromBook, sealFromPool: sealFromPool,
+    analyzeAuctionSeals: analyzeAuctionSeals, AUCTION_SEAL_MIN: AUCTION_SEAL_MIN
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   global.SentimentCore = api;
