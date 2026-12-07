@@ -4,7 +4,10 @@
 'use strict';
 var C = window.SentimentCore;
 var UT = '7eea3edcaed734bea9cbfc24409ed989';
-var MIRRORS = ['82.push2.eastmoney.com', '23.push2.eastmoney.com', '7.push2.eastmoney.com', 'push2delay.eastmoney.com', 'push2.eastmoney.com'];
+/* push2 单个节点经常 502 / 空响应，多备节点并整轮重试（见 fetchPush2） */
+var MIRRORS = ['82.push2.eastmoney.com', '1.push2.eastmoney.com', '23.push2.eastmoney.com', '7.push2.eastmoney.com',
+'48.push2.eastmoney.com', '63.push2.eastmoney.com', '16.push2.eastmoney.com', '84.push2.eastmoney.com',
+'push2delay.eastmoney.com', 'push2.eastmoney.com'];
 var state = { loading: false, dataDate: null, analysis: null, indices: null, amountTotal: null,
 stimulus: [], news: [], gainers20: [], moversUp: [], moversDown: [], errors: {}, prevMaxBoard: null, report: ''};
 
@@ -13,13 +16,21 @@ function esc(s) { return String(s == null? '': s).replace(/[&<>"']/g, function (
 function pctCls(v) { return v == null? '': (v > 0? 'up': (v < 0? 'down': ''));}
 function fmtPct(v, digits) { if (v == null ||!isFinite(v)) return '-'; return (v > 0? '+': '') + Number(v).toFixed(digits == null? 2: digits) + '%';}
 function fmtYi(yuan) { if (yuan == null ||!isFinite(yuan)) return '-'; return (yuan / 1e8).toFixed(0) + ' 亿';}
-function unavailable(cardId) { var el = $(cardId); if (el) el.innerHTML = '<div class="na">数据暂不可用</div>';}
+/* 数据不可用时必须保留卡片标题，并写明原因类别，不许只剩一句无标题提示 */
+function unavailable(cardId, title, note) {
+var el = $(cardId);
+if (el) el.innerHTML = (title? '<h3>' + esc(title) + '</h3>': '') +
+'<div class="na">数据暂不可用' + (note? '（' + esc(note) + '）': '') + '</div>';
+}
 
 function fetchText(url, timeoutMs) {
 return new Promise(function (resolve, reject) {
 var ctl = new AbortController();
 var t = setTimeout(function () { ctl.abort();}, timeoutMs || 12000);
-fetch(url, { signal: ctl.signal}).then(function (r) {
+/* referrerPolicy: 'no-referrer' 是关键：np-weblist 等接口会按 Referer 拦截
+   非东方财富来源（带 github.io 的 Referer 会返回 HTML 验证页而非 JSON），
+   不带 Referer 时正常返回。template.html 里另有 meta referrer 兜底。 */
+fetch(url, { signal: ctl.signal, referrerPolicy: 'no-referrer'}).then(function (r) {
 clearTimeout(t);
 if (!r.ok) throw new Error('HTTP ' + r.status);
 return r.text();
@@ -29,14 +40,15 @@ return r.text();
 function fetchJSON(url, timeoutMs) {
 return fetchText(url, timeoutMs).then(function (t) { return JSON.parse(t);});
 }
-/* push2 系列接口带镜像轮换 */
+/* push2 系列接口带镜像轮换：第一轮全部节点，之后再轮换前 4 个节点重试一轮 */
 function fetchPush2(path) {
+var hosts = MIRRORS.concat(MIRRORS.slice(0, 4));
 var lastErr = null;
 var chain = Promise.reject(new Error('start'));
-MIRRORS.forEach(function (host) {
+hosts.forEach(function (host) {
 chain = chain.catch(function (e) {
 lastErr = e;
-return fetchJSON('https://' + host + path, 10000).then(function (j) {
+return fetchJSON('https://' + host + path, 7000).then(function (j) {
 if (!j || j.rc!== 0 ||!j.data) throw new Error('bad payload');
 return j;
 });
@@ -45,9 +57,12 @@ return j;
 return chain.catch(function () { throw lastErr || new Error('all mirrors failed');});
 }
 
+/* 排序字段按池种区分：跌停池没有 fbt 字段，用 sort=fbt 会返回 tc 正常但 pool 为空
+   （风险页「有跌停家数却无明细」的根因），跌停池改用 fba（封单额）排序。 */
+var POOL_SORT = { ZT: 'fbt:asc', ZB: 'fbt:asc', DT: 'fba:desc'};
 function poolUrl(kind, date) {
 var u = 'https://push2ex.eastmoney.com/getTopic' + kind + 'Pool?ut=' + UT +
-'&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=fbt:asc';
+'&dpt=wz.ztzt&Pageindex=0&pagesize=200&sort=' + (POOL_SORT[kind] || 'fbt:asc');
 if (date) u += '&date=' + date;
 return u;
 }
@@ -73,9 +88,13 @@ for (var i = 0; i < items.length; i += 60) chunks.push(items.slice(i, i + 60));
 return chunks.reduce(function (p, chunk) {
 return p.then(function () {
 var secids = chunk.map(function (s) { return (s.m === 1? '1.': '0.') + s.c;}).join(',');
+function quoteOnce() {
 return fetchPush2('/api/qt/ulist.np/get?fltt=2&secids=' + secids + '&fields=f2,f3,f12').then(function (j) {
 (j.data.diff || []).forEach(function (q) { out[q.f12] = q.f3;});
-}).catch(function () { /* 单批失败不阻断 */});
+});
+}
+/* 单批失败重试一次再放弃（昨日溢价/跌停修复靠这批行情，push2 抖动时不轻易丢） */
+return quoteOnce().catch(function () { return quoteOnce().catch(function () { /* 单批失败不阻断 */});});
 });
 }, Promise.resolve()).then(function () { return out;});
 }
@@ -138,10 +157,29 @@ return { sh: { pct: sh && sh.f3}, hs300: { pct: hs && hs.f3}, breadth: { up: up,
 }
 
 function loadFastNews() {
-var url = 'https://np-weblist.eastmoney.com/comm/web/getFastNewsList?client=web&biz=web_724&fastColumn=102&pageSize=50&sortEnd=&req_trace=' + Date.now();
+/* 每页 200 条并按 sortEnd 游标多翻一页：50 条只够覆盖最近约半小时，
+   上午的消息刺激条目到午后就会被挤出列表（消息刺激卡片为空的另一个原因）。 */
+function page(sortEnd) {
+var url = 'https://np-weblist.eastmoney.com/comm/web/getFastNewsList?client=web&biz=web_724&fastColumn=102&pageSize=200&sortEnd=' +
+(sortEnd || '') + '&req_trace=' + Date.now();
 return fetchJSON(url, 12000).then(function (j) {
 if (!j ||!j.data ||!j.data.fastNewsList) throw new Error('news bad payload');
-return j.data.fastNewsList;
+return j.data;
+});
+}
+return page('').then(function (d1) {
+var list = d1.fastNewsList || [];
+if (list.length >= 200 && d1.sortEnd) {
+return page(d1.sortEnd).then(function (d2) {
+var seen = {};
+list.forEach(function (x) { seen[(x.code || '') + '|' + (x.title || '')] = 1;});
+(d2.fastNewsList || []).forEach(function (x) {
+if (!seen[(x.code || '') + '|' + (x.title || '')]) list.push(x);
+});
+return list;
+}).catch(function () { return list;});
+}
+return list;
 });
 }
 
@@ -151,19 +189,31 @@ var path = '/api/qt/clist/get?pn=1&pz=' + pz + '&po=' + po + '&np=1&ut=bd1d9ddb0
 return fetchPush2(path).then(function (j) { return j.data.diff || [];});
 }
 
-/* 资讯检索（JSONP 以文本方式取回后剥壳解析），按股票名搜窗口内报道 */
-function searchArticles(keyword, pageSize) {
+/* 资讯检索（JSONP 以文本方式取回后剥壳解析），按股票名搜窗口内报道。
+   必须用 searchScope:'title'（标题点名该股，与空间侧硬门槛一致）：
+   default 全文检索会被海量盘后综述淹没，点火的异动报道根本进不了候选集，
+   且综述摘要里没有「消息面上」归因句，原因会大面积解析为空。取前 2 页合并。 */
+function searchArticles(keyword) {
+function onePage(pageIndex) {
 var param = { uid: '', keyword: keyword, type: ['cmsArticleWebOld'], client: 'web', clientType: 'WWW', clientVersion: 'curr',
-param: { cmsArticleWebOld: { searchScope: 'default', sort: 'default', pageIndex: 1, pageSize: pageSize || 30}}};
+param: { cmsArticleWebOld: { searchScope: 'title', sort: 'default', pageIndex: pageIndex, pageSize: 50}}};
 var url = 'https://search-api-web.eastmoney.com/search/jsonp?cb=cb&param=' + encodeURIComponent(JSON.stringify(param));
 return fetchText(url, 12000).then(function (t) {
 var i = t.indexOf('('), k = t.lastIndexOf(')');
 if (i < 0 || k < 0) throw new Error('jsonp bad');
 var j = JSON.parse(t.slice(i + 1, k));
-var list = (j.result && j.result.cmsArticleWebOld) || [];
-return list.map(function (a) {
-return { date: a.date, title: (a.title || '').replace(/<[^>]+>/g, ''), content: (a.content || '').replace(/<[^>]+>/g, ''), url: a.url, media: a.mediaName || ''};
+return (j.result && j.result.cmsArticleWebOld) || [];
 });
+}
+return Promise.all([onePage(1), onePage(2).catch(function () { return [];})]).then(function (rs) {
+var seen = {}, out = [];
+rs[0].concat(rs[1]).forEach(function (a) {
+var key = (a.code || '') + '|' + (a.title || '');
+if (seen[key]) return;
+seen[key] = 1;
+out.push({ date: a.date, title: (a.title || '').replace(/<[^>]+>/g, ''), content: (a.content || '').replace(/<[^>]+>/g, ''), url: a.url, media: a.mediaName || ''});
+});
+return out;
 });
 }
 
@@ -193,8 +243,8 @@ var pIdx = loadIndices().then(function (r) { idxResult = r;}).catch(function (e)
 var pNews = loadFastNews().then(function (n) { state.news = n;}).catch(function (e) { state.errors.news = e;});
 var pG20 = loadClist('f110', 10, 1).then(function (d) { state.gainers20Raw = d;}).catch(function (e) { state.errors.g20 = e;});
 var pMv = Promise.all([
-loadClist('f3', 12, 1).then(function (d) { state.moversUp = d;}).catch(function () { state.moversUp = null;}),
-loadClist('f3', 8, 0).then(function (d) { state.moversDown = d;}).catch(function () { state.moversDown = null;})
+loadClist('f3', 10, 1).then(function (d) { state.moversUp = d;}).catch(function () { state.moversUp = null;}),
+loadClist('f3', 10, 0).then(function (d) { state.moversDown = d;}).catch(function () { state.moversDown = null;})
 ]);
 
 Promise.all([pPools, pIdx, pNews, pG20, pMv]).then(function (res) {
@@ -328,7 +378,7 @@ el.innerHTML = idxHtml +
 
 function renderOverview() {
 var a = state.analysis;
-if (!a) { ['cardStage', 'cardLadder', 'cardEarliest', 'cardSectors', 'cardStimulus', 'cardNews'].forEach(unavailable); return;}
+if (!a) { [['cardStage', '情绪周期'], ['cardLadder', '连板梯队'], ['cardEarliest', '最早涨停'], ['cardSectors', '板块涨停分布'], ['cardStimulus', '消息刺激拉升'], ['cardNews', '7×24 快讯']].forEach(function (p) { unavailable(p[0], p[1], '盘面数据请求失败');}); return;}
 $('cardStage').innerHTML = '<h3>情绪周期 · ' + esc(a.stage) + '</h3>' +
 '<div class="stagebig">' + esc(a.stage) + '</div>' +
 a.stageReasons.map(function (r) { return '<p class="dim">' + esc(r) + '</p>';}).join('') +
@@ -348,7 +398,7 @@ renderNews('cardNews', 8);
 
 function renderStimulus(id) {
 var el = $(id);
-if (state.errors.news) { el.innerHTML = '<div class="na">数据暂不可用</div>'; return;}
+if (state.errors.news) { el.innerHTML = '<h3>消息刺激拉升</h3><div class="na">数据暂不可用（快讯接口请求失败）</div>'; return;}
 if (!state.stimulus.length) {
 el.innerHTML = '<h3>消息刺激拉升</h3><div class="na">暂未匹配到「快讯点名涨停股 + 写明消息面刺激」的条目（口径从严，不硬凑）</div>';
 return;
@@ -362,7 +412,7 @@ return '<div class="stim"><div><b>' + esc(s.name) + '</b> <span class="scode">' 
 
 function renderNews(id, n) {
 var el = $(id);
-if (state.errors.news ||!state.news.length) { el.innerHTML = '<div class="na">数据暂不可用</div>'; return;}
+if (state.errors.news ||!state.news.length) { el.innerHTML = '<h3>7×24 快讯</h3><div class="na">数据暂不可用（快讯接口请求失败）</div>'; return;}
 el.innerHTML = '<h3>7×24 快讯</h3>' + state.news.slice(0, n).map(function (x) {
 return '<div class="newsrow"><span class="ntime">' + esc(String(x.showTime || '').slice(11, 16)) + '</span><span>' + esc(x.title || x.summary || '') + '</span></div>';
 }).join('');
@@ -370,7 +420,7 @@ return '<div class="newsrow"><span class="ntime">' + esc(String(x.showTime || ''
 
 function renderRisk() {
 var a = state.analysis;
-if (!a) { ['cardRiskMain', 'cardRiskWarn', 'cardRiskDt'].forEach(unavailable); return;}
+if (!a) { [['cardRiskMain', '风险总览'], ['cardRiskWarn', '风险预警'], ['cardRiskDt', '领跌板块（跌停分布）']].forEach(function (p) { unavailable(p[0], p[1], '盘面数据请求失败');}); return;}
 var warns = [];
 if (a.dtCount >= 30) warns.push('跌停 ' + a.dtCount + ' 家，处于警戒线以上');
 if (a.dtCount > a.ztCount) warns.push('跌停家数多于涨停家数，亏钱效应占优');
@@ -392,13 +442,15 @@ dtPool.forEach(function (s) { var k = s.hybk || '其他'; groups[k] = (groups[k]
 var top = Object.keys(groups).map(function (k) { return { k: k, n: groups[k]};}).sort(function (x, y) { return y.n - x.n;}).slice(0, 6);
 $('cardRiskDt').innerHTML = '<h3>领跌板块（跌停分布）</h3>' + (top.length?
 top.map(function (t) { return '<div class="srow"><span class="sname">' + esc(t.k) + '</span><span class="sextra">跌停 ' + t.n + ' 家</span></div>';}).join(''):
-'<div class="na">暂无跌停数据</div>') +
-'<h3 style="margin-top:14px">跌停个股（部分）</h3>' + stockRows(dtPool.slice(0, 10).map(function (s) { return { code: s.c, name: s.n, sector: s.hybk || ''};}), function (s) { return s.sector;});
+'<div class="na">' + (a.dtCount > 0? '跌停明细数据暂不可用': '暂无跌停数据') + '</div>') +
+'<h3 style="margin-top:14px">跌停个股（部分）</h3>' + (dtPool.length?
+stockRows(dtPool.slice(0, 10).map(function (s) { return { code: s.c, name: s.n, sector: s.hybk || ''};}), function (s) { return s.sector;}):
+'<div class="na">' + (a.dtCount > 0? '跌停明细数据暂不可用': '暂无跌停个股') + '</div>');
 }
 
 function renderMoney() {
 var a = state.analysis;
-if (!a) { ['cardMoneyMain', 'cardLeaders', 'cardG20'].forEach(unavailable); return;}
+if (!a) { [['cardMoneyMain', '赚钱效应'], ['cardLeaders', '龙头与高度'], ['cardG20', '20 日涨幅前十 · 实时']].forEach(function (p) { unavailable(p[0], p[1], '盘面数据请求失败');}); return;}
 $('cardMoneyMain').innerHTML = '<h3>赚钱效应 · ' + a.moneyEffect.label + '（' + a.moneyEffect.score + '/100）</h3>' +
 '<p class="dim">涨停 ' + a.ztCount + ' 家 · 昨日涨停溢价 ' + (a.premium!= null? fmtPct(a.premium): '-') + ' · 炸板率 ' + Math.round(a.brokenRate * 100) + '% · 上涨占比 ' + (a.upRatio!= null? Math.round(a.upRatio * 100) + '%': '-') + '</p>' +
 (a.mainline? '<p class="dim">主线判断：' + (a.mainline.triggered? '已形成主线 — ' + esc(a.mainline.sector): '未形成单一主线，最强板块 ' + esc(a.mainline.sector) + '（' + a.mainline.count + ' 家涨停），按板块轮动看待') + '</p>': '');
@@ -410,7 +462,7 @@ renderG20('cardG20');
 
 function renderG20(id) {
 var el = $(id);
-if (state.errors.g20) { el.innerHTML = '<div class="na">数据暂不可用</div>'; return;}
+if (state.errors.g20) { el.innerHTML = '<h3>20 日涨幅前十 · 实时</h3><div class="na">数据暂不可用（榜单接口请求失败）</div>'; return;}
 if (!state.gainers20.length) { el.innerHTML = '<h3>20 日涨幅前十 · 实时</h3><div class="na">榜单加载中或暂不可用</div>'; return;}
 el.innerHTML = '<h3>20 日涨幅前十 · 实时</h3><p class="dim">原因口径：近 20 个交易日窗口内点名报道的最早点火消息为「主要消息导火索」，驱动标签只按报道依据标注，无依据不标。</p>' +
 state.gainers20.map(function (g, i) {
@@ -435,7 +487,7 @@ return head + body;
 function renderMovers() {
 function tbl(id, list, title) {
 var el = $(id);
-if (!list) { el.innerHTML = '<div class="na">数据暂不可用</div>'; return;}
+if (!list) { el.innerHTML = '<h3>' + title + '</h3><div class="na">数据暂不可用（榜单接口请求失败）</div>'; return;}
 el.innerHTML = '<h3>' + title + '</h3>' + list.map(function (q) {
 return '<div class="srow"><span class="sname">' + esc(q.f14) + '</span><span class="scode">' + esc(q.f12) + '</span>' +
 '<span class="sextra"><b class="' + pctCls(q.f3) + '">' + fmtPct(q.f3) + '</b> · ' + (q.f2!= null? Number(q.f2).toFixed(2): '-') + ' 元 · ' + esc(q.f100 || '') + '</span></div>';
