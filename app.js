@@ -10,7 +10,7 @@ var MIRRORS = ['82.push2.eastmoney.com', '1.push2.eastmoney.com', '23.push2.east
 'push2delay.eastmoney.com', 'push2.eastmoney.com'];
 var state = { loading: false, dataDate: null, analysis: null, indices: null, amountTotal: null,
 stimulus: [], news: [], gainers20: [], moversUp: [], moversDown: [], errors: {}, prevMaxBoard: null, report: '',
-auction: null, auctionPhase: 'off', auctionSource: '', auctionAt: null};
+auction: null, auctionPhase: 'off', auctionSource: '', auctionAt: null, stale: {}, moversSource: null};
 
 function $(id) { return document.getElementById(id);}
 function esc(s) { return String(s == null? '': s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c];});}
@@ -41,21 +41,70 @@ return r.text();
 function fetchJSON(url, timeoutMs) {
 return fetchText(url, timeoutMs).then(function (t) { return JSON.parse(t);});
 }
-/* push2 系列接口带镜像轮换：第一轮全部节点，之后再轮换前 4 个节点重试一轮 */
+/* push2 系列接口的失败模式（2026-12-07 实测定位）：所有 push2 镜像与 push2his 同属
+   东方财富网关集群，存在按源 IP 的限流与集群性 502——请求越密集失败率越高
+   （连续压测时成功率可从约 1/2 恶化到 0/6）。旧逻辑 14 次「串行」重试 × 多个端点
+   + 每分钟整轮刷新，等于自己制造重试风暴、持续触发限流，榜单会长时间全挂；
+   而涨停池（push2ex）、快讯（np-weblist）是不同集群，不受影响。
+   新策略：并行竞速——每组 4 个节点同时请求，第一个返回合法数据的胜出并中止其余，
+   最多 2 组共 8 次尝试，单次超时 6 秒。成功时只产生个位数请求，最坏耗时约 12 秒。
+   push2his 与 push2 镜像混编（不同 svr 集群段）；push2delay 对 clist 实测 502，
+   只放进 ulist 的节点池。 */
+var CLIST_HOSTS = ['7.push2.eastmoney.com', 'push2his.eastmoney.com', '48.push2.eastmoney.com', '82.push2.eastmoney.com',
+'1.push2.eastmoney.com', '23.push2.eastmoney.com', '84.push2.eastmoney.com', 'push2.eastmoney.com'];
+var ULIST_HOSTS = ['push2delay.eastmoney.com', 'push2his.eastmoney.com', '7.push2.eastmoney.com', '48.push2.eastmoney.com',
+'82.push2.eastmoney.com', '1.push2.eastmoney.com', '23.push2.eastmoney.com', 'push2.eastmoney.com'];
 function fetchPush2(path) {
-var hosts = MIRRORS.concat(MIRRORS.slice(0, 4));
-var lastErr = null;
-var chain = Promise.reject(new Error('start'));
-hosts.forEach(function (host) {
-chain = chain.catch(function (e) {
+var hosts = path.indexOf('clist') >= 0? CLIST_HOSTS: ULIST_HOSTS;
+function raceGroup(group) {
+return new Promise(function (resolve, reject) {
+var pending = group.length, settled = false, lastErr = null;
+var ctls = [];
+function fail(e) {
 lastErr = e;
-return fetchJSON('https://' + host + path, 7000).then(function (j) {
-if (!j || j.rc!== 0 ||!j.data) throw new Error('bad payload');
-return j;
+if (!settled && --pending === 0) reject(lastErr || new Error('group failed'));
+}
+group.forEach(function (host) {
+var ctl = new AbortController();
+ctls.push(ctl);
+var timer = setTimeout(function () { ctl.abort();}, 6000);
+fetch('https://' + host + path, { signal: ctl.signal, referrerPolicy: 'no-referrer'}).then(function (r) {
+if (!r.ok) throw new Error('HTTP ' + r.status);
+return r.json();
+}).then(function (j) {
+clearTimeout(timer);
+if (settled) return;
+if (!j || j.rc!== 0 ||!j.data) { fail(new Error('bad payload')); return;}
+settled = true;
+ctls.forEach(function (c) { try { c.abort();} catch (e) {}});
+resolve(j);
+}, function (e) { clearTimeout(timer); fail(e);});
 });
 });
-});
-return chain.catch(function () { throw lastErr || new Error('all mirrors failed');});
+}
+function tryGroup(gi) {
+if (gi * 4 >= hosts.length) return Promise.reject(new Error('all mirrors failed'));
+return raceGroup(hosts.slice(gi * 4, gi * 4 + 4)).catch(function () { return tryGroup(gi + 1);});
+}
+return tryGroup(0);
+}
+
+/* 最近一次成功结果的本地缓存：当轮请求失败时回退展示并标注时间，
+   只有首次访问且无缓存时才显示「数据暂不可用」。 */
+function cacheSave(key, data) {
+try { localStorage.setItem('ss_cache_' + key, JSON.stringify({ t: Date.now(), data: data}));} catch (e) {}
+}
+function cacheLoad(key) {
+try {
+var raw = localStorage.getItem('ss_cache_' + key);
+if (!raw) return null;
+var obj = JSON.parse(raw);
+return (obj && obj.data != null)? obj: null;
+} catch (e) { return null;}
+}
+function hhmm(t) {
+var d = new Date(t);
+return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0');
 }
 
 /* 排序字段按池种区分：跌停池没有 fbt 字段，用 sort=fbt 会返回 tc 正常但 pool 为空
@@ -94,8 +143,9 @@ return fetchPush2('/api/qt/ulist.np/get?fltt=2&secids=' + secids + '&fields=f2,f
 (j.data.diff || []).forEach(function (q) { out[q.f12] = q.f3;});
 });
 }
-/* 单批失败重试一次再放弃（昨日溢价/跌停修复靠这批行情，push2 抖动时不轻易丢） */
-return quoteOnce().catch(function () { return quoteOnce().catch(function () { /* 单批失败不阻断 */});});
+/* fetchPush2 内部已是多节点并行竞速，这里不再整批重试，避免叠加请求量触发限流；
+   单批失败不阻断，溢价算不出时由 loadAll 的本地缓存兜底。 */
+return quoteOnce().catch(function () { /* 单批失败不阻断 */});
 });
 }, Promise.resolve()).then(function () { return out;});
 }
@@ -188,6 +238,38 @@ function loadClist(fid, pz, po) {
 var path = '/api/qt/clist/get?pn=1&pz=' + pz + '&po=' + po + '&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=' + fid +
 '&fs=m:0+t:6,m:0+t:80,m:1+t:2,m:1+t:23&fields=f2,f3,f12,f14,f100,f110';
 return fetchPush2(path).then(function (j) { return j.data.diff || [];});
+}
+
+/* 今日涨/跌幅榜的独立备用源：新浪行情中心（与东方财富完全独立的基础设施，
+   实测带 Origin 跨域可用、返回 Access-Control-Allow-Origin: *，连续压测 6/6 成功）。
+   东方财富 clist 全挂时自动切换；新浪该接口没有行业字段，f100 留空。
+   返回 JSON 中文名为 \uXXXX 转义，JSON.parse 后即正常文本。 */
+function loadSinaMovers(po) {
+var asc = po === 1? 0: 1;
+var url = 'https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData?page=1&num=10&sort=changepercent&asc=' +
+asc + '&node=hs_a&_s_r_a=page';
+return fetchText(url, 10000).then(function (t) {
+var arr = JSON.parse(t);
+if (!Array.isArray(arr) ||!arr.length) throw new Error('sina bad payload');
+return arr.map(function (x) {
+return { f2: parseFloat(x.trade), f3: x.changepercent, f12: x.code, f14: x.name, f100: ''};
+});
+});
+}
+
+/* 异动榜取数链：东方财富竞速 → 新浪备用源 → 本地缓存（标注 stale），全失败才返回 null */
+function loadMovers(po, cacheKey, staleKey) {
+return loadClist('f3', 10, po).then(function (d) { cacheSave(cacheKey, d); return d;}).catch(function () {
+return loadSinaMovers(po).then(function (d) {
+state.moversSource = 'sina';
+cacheSave(cacheKey, d);
+return d;
+}).catch(function () {
+var c = cacheLoad(cacheKey);
+if (c && Array.isArray(c.data) && c.data.length) { state.stale[staleKey] = c.t; return c.data;}
+return null;
+});
+});
 }
 
 /* 资讯检索（JSONP 以文本方式取回后剥壳解析），按股票名搜窗口内报道。
@@ -328,6 +410,8 @@ function loadAll() {
 if (state.loading) return;
 state.loading = true;
 state.errors = {};
+state.stale = {};
+state.moversSource = null;
 $('refreshBtn').textContent = '刷新中…';
 var idxResult = null;
 
@@ -336,10 +420,21 @@ state.errors.pools = e; return null;
 });
 var pIdx = loadIndices().then(function (r) { idxResult = r;}).catch(function (e) { state.errors.indices = e;});
 var pNews = loadFastNews().then(function (n) { state.news = n;}).catch(function (e) { state.errors.news = e;});
-var pG20 = loadClist('f110', 10, 1).then(function (d) { state.gainers20Raw = d;}).catch(function (e) { state.errors.g20 = e;});
+var pG20 = loadClist('f110', 10, 1).then(function (d) {
+state.gainers20Raw = d;
+cacheSave('g20', d);
+}).catch(function (e) {
+var c = cacheLoad('g20');
+if (c && Array.isArray(c.data) && c.data.length) {
+state.gainers20Raw = c.data;
+state.stale.g20 = c.t;
+} else {
+state.errors.g20 = e;
+}
+});
 var pMv = Promise.all([
-loadClist('f3', 10, 1).then(function (d) { state.moversUp = d;}).catch(function () { state.moversUp = null;}),
-loadClist('f3', 10, 0).then(function (d) { state.moversDown = d;}).catch(function () { state.moversDown = null;})
+loadMovers(1, 'mvUp', 'mvUp').then(function (d) { state.moversUp = d;}),
+loadMovers(0, 'mvDown', 'mvDown').then(function (d) { state.moversDown = d;})
 ]);
 var pAuction = loadAuction();
 
@@ -376,6 +471,17 @@ return repairP;
 }
 return Promise.all([premiumP].concat(jobs)).then(function (vals) {
 var premium = vals[0];
+/* 昨日涨停溢价同走 push2 集群：算出就缓存，本轮算不出且缓存是同一数据日的，
+   用上次成功值并标注 stale，不再直接显示“-”。 */
+if (premium != null && isFinite(premium)) {
+cacheSave('premium', { date: state.dataDate, v: premium});
+} else {
+var pc = cacheLoad('premium');
+if (pc && pc.data && pc.data.date === state.dataDate && pc.data.v != null) {
+premium = pc.data.v;
+state.stale.premium = pc.t;
+}
+}
 var repair = null;
 return (repairP || Promise.resolve(null)).then(function (rp) {
 repair = rp;
@@ -469,7 +575,7 @@ el.innerHTML = idxHtml +
 '<div class="kpi"><div class="klabel">最高连板</div><div class="kval">' + a.maxBoard + ' 板</div></div>' +
 '<div class="kpi"><div class="klabel">两市成交额</div><div class="kval">' + fmtYi(state.amountTotal) + '</div></div>' +
 '<div class="kpi"><div class="klabel">上涨占比</div><div class="kval">' + (a.upRatio!= null? Math.round(a.upRatio * 100) + '%': '-') + '</div></div>' +
-'<div class="kpi"><div class="klabel">昨日涨停溢价</div><div class="kval ' + pctCls(a.premium) + '">' + (a.premium!= null? fmtPct(a.premium): '-') + '</div></div>';
+'<div class="kpi"><div class="klabel">昨日涨停溢价</div><div class="kval ' + pctCls(a.premium) + '">' + (a.premium!= null? fmtPct(a.premium) + (state.stale.premium? ' <small style="font-size:11px;color:var(--dim)">上次 ' + hhmm(state.stale.premium) + '</small>': ''): '-') + '</div></div>';
 }
 
 function renderOverview() {
@@ -560,7 +666,9 @@ function renderG20(id) {
 var el = $(id);
 if (state.errors.g20) { el.innerHTML = '<h3>20 日涨幅前十 · 实时</h3><div class="na">数据暂不可用（榜单接口请求失败）</div>'; return;}
 if (!state.gainers20.length) { el.innerHTML = '<h3>20 日涨幅前十 · 实时</h3><div class="na">榜单加载中或暂不可用</div>'; return;}
-el.innerHTML = '<h3>20 日涨幅前十 · 实时</h3><p class="dim">原因口径：近 20 个交易日窗口内点名报道的最早点火消息为「主要消息导火索」，驱动标签只按报道依据标注，无依据不标。</p>' +
+el.innerHTML = '<h3>20 日涨幅前十 · 实时</h3>' +
+(state.stale.g20? '<p class="dim" style="color:var(--gold)">本轮刷新失败，显示上次数据（更新于 ' + hhmm(state.stale.g20) + '）</p>': '') +
+'<p class="dim">原因口径：近 20 个交易日窗口内点名报道的最早点火消息为「主要消息导火索」，驱动标签只按报道依据标注，无依据不标。</p>' +
 state.gainers20.map(function (g, i) {
 var head = '<div class="srow"><span class="sname">' + (i + 1) + '. ' + esc(g.name) + '</span><span class="scode">' + esc(g.code) + '</span>' +
 '<span class="sextra">20日 <b class="up">' + fmtPct(g.gain20) + '</b> · 今日 ' + fmtPct(g.todayPct) + ' · ' + (g.price!= null? Number(g.price).toFixed(2): '-') + ' 元 · ' + esc(g.sector) + '</span></div>';
@@ -581,16 +689,21 @@ return head + body;
 }
 
 function renderMovers() {
-function tbl(id, list, title) {
+function tbl(id, list, title, staleT) {
 var el = $(id);
 if (!list) { el.innerHTML = '<h3>' + title + '</h3><div class="na">数据暂不可用（榜单接口请求失败）</div>'; return;}
-el.innerHTML = '<h3>' + title + '</h3>' + list.map(function (q) {
+el.innerHTML = '<h3>' + title + '</h3>' +
+(staleT? '<p class="dim" style="color:var(--gold)">本轮刷新失败，显示上次数据（更新于 ' + hhmm(staleT) + '）</p>': '') +
+list.map(function (q) {
 return '<div class="srow"><span class="sname">' + esc(q.f14) + '</span><span class="scode">' + esc(q.f12) + '</span>' +
 '<span class="sextra"><b class="' + pctCls(q.f3) + '">' + fmtPct(q.f3) + '</b> · ' + (q.f2!= null? Number(q.f2).toFixed(2): '-') + ' 元 · ' + esc(q.f100 || '') + '</span></div>';
 }).join('');
 }
-tbl('cardMoversUp', state.moversUp, '今日涨幅榜');
-tbl('cardMoversDown', state.moversDown, '今日跌幅榜');
+tbl('cardMoversUp', state.moversUp, '今日涨幅榜', state.stale.mvUp);
+tbl('cardMoversDown', state.moversDown, '今日跌幅榜', state.stale.mvDown);
+if (state.moversSource === 'sina') {
+$('cardMoversDown').innerHTML += '<p class="dim" style="margin-top:8px">榜单数据来源：新浪行情中心（东方财富榜单本轮不可用，已自动切换；该源无行业字段）</p>';
+}
 renderStimulus('cardStimulus2');
 renderNews('cardNews2', 12);
 }
