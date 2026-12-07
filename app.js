@@ -1,4 +1,4 @@
-/* app.js — 浏览器端：直拉东方财富公开接口，现拉现算，渲染五个标签页。
+/* app.js — 浏览器端：直拉东方财富公开接口，现拉现算，渲染四个标签页（只保留看盘内容）。
 任一接口失败时对应卡片显示「数据暂不可用」，不编造数字。 */
 (function () {
 'use strict';
@@ -437,8 +437,9 @@ loadMovers(1, 'mvUp', 'mvUp').then(function (d) { state.moversUp = d;}),
 loadMovers(0, 'mvDown', 'mvDown').then(function (d) { state.moversDown = d;})
 ]);
 var pAuction = loadAuction();
+var pWatch = loadWatchQuotes();
 
-Promise.all([pPools, pIdx, pNews, pG20, pMv, pAuction]).then(function (res) {
+Promise.all([pPools, pIdx, pNews, pG20, pMv, pAuction, pWatch]).then(function (res) {
 var pools = res[0];
 if (!pools) { renderAll(); state.loading = false; $('refreshBtn').textContent = '立即刷新'; startCountdown(); return;}
 var ztD = pools[0], dtD = pools[1], zbD = pools[2];
@@ -527,6 +528,107 @@ return { code: g.f12, name: g.f14, price: g.f2, todayPct: g.f3, gain20: g.f110, 
 })).then(function (list) { state.gainers20 = list;});
 }
 
+
+/* ---------- 自选股盯盘（本地存储，交互与空间「我的盯盘股」一致） ---------- */
+var WATCH_SUGGESTIONS = [
+{ code: '600750', name: '华润江中'},
+{ code: '002181', name: '粤传媒'},
+{ code: '515230', name: '软件ETF国泰'}
+];
+function watchLoad() {
+try {
+var raw = localStorage.getItem('ss_watchlist');
+if (raw) { var arr = JSON.parse(raw); if (Array.isArray(arr)) return arr;}
+} catch (e) {}
+return [{ code: '600750', name: '华润江中'}];
+}
+function watchSave(list) {
+try { localStorage.setItem('ss_watchlist', JSON.stringify(list));} catch (e) {}
+}
+function secidOf(code) { return (/^(6|9|5)/.test(code)? '1.': '0.') + code;}
+function loadWatchQuotes() {
+var list = watchLoad();
+if (!list.length) { state.watchQuotes = {}; return Promise.resolve();}
+var secids = list.map(function (w) { return secidOf(w.code);}).join(',');
+return fetchPush2('/api/qt/ulist.np/get?fltt=2&secids=' + secids + '&fields=f2,f3,f12,f14,f15,f16,f17,f18').then(function (j) {
+var by = {};
+(j.data.diff || []).forEach(function (q) { by[q.f12] = q;});
+state.watchQuotes = by;
+/* 用行情源名称回填（开盘前价格为 0 也能拿到名称，与空间同口径） */
+var changed = false;
+list.forEach(function (w) { if (by[w.code] && by[w.code].f14 && w.name!== by[w.code].f14) { w.name = by[w.code].f14; changed = true;}});
+if (changed) watchSave(list);
+}).catch(function () { state.watchQuotes = state.watchQuotes || {};});
+}
+function renderWatchlist() {
+var el = $('cardWatchlist');
+if (!el) return;
+var list = watchLoad();
+var q = state.watchQuotes || {};
+var rows;
+if (!list.length) {
+rows = '<div class="na">还没有盯盘股。在下面输入 6 位代码添加，或点快捷添加你同花顺自选股里的三只。</div>';
+} else {
+rows = list.map(function (w) {
+var d = q[w.code];
+var head = '<div class="srow"><span class="sname">' + esc(w.name || w.code) + '</span><span class="scode">' + esc(w.code) + '</span>';
+if (d && d.f2 != null && d.f2 > 0) {
+head += '<span class="sextra">开 ' + Number(d.f17).toFixed(2) + ' · 高 ' + Number(d.f15).toFixed(2) + ' · 低 ' + Number(d.f16).toFixed(2) +
+' &nbsp;<b class="' + pctCls(d.f3) + '">' + Number(d.f2).toFixed(2) + ' ' + fmtPct(d.f3) + '</b> ' +
+'<button class="delbtn" data-delwatch="' + esc(w.code) + '">移除</button></span></div>';
+} else {
+head += '<span class="sextra">' + (d? '暂无行情（未开盘或停牌）': '行情加载中…') +
+' <button class="delbtn" data-delwatch="' + esc(w.code) + '">移除</button></span></div>';
+}
+return head;
+}).join('');
+}
+var sugg = WATCH_SUGGESTIONS.filter(function (s) { return!list.some(function (w) { return w.code === s.code;});});
+el.innerHTML = '<h3>我的盯盘股</h3>' + rows +
+'<div class="watchadd"><input id="watchInput" maxlength="6" inputmode="numeric" placeholder="输入 6 位代码，如 600519"><button id="watchAddBtn">加入盯盘</button></div>' +
+(sugg.length? '<p class="dim">快捷添加（同花顺自选）：' + sugg.map(function (s) {
+return '<a href="#" data-addwatch="' + s.code + '" style="color:var(--accent)">' + esc(s.name) + ' ' + s.code + '</a>';
+}).join(' · ') + '</p>': '') +
+'<p class="dim">自选股保存在本浏览器本地，不跨设备同步（空间侧为服务端保存）。</p>';
+var addBtn = $('watchAddBtn');
+if (addBtn) addBtn.addEventListener('click', addWatchFromInput);
+var inp = $('watchInput');
+if (inp) inp.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') addWatchFromInput();});
+el.querySelectorAll('[data-delwatch]').forEach(function (b) {
+b.addEventListener('click', function () {
+watchSave(watchLoad().filter(function (w) { return w.code!== b.getAttribute('data-delwatch');}));
+loadWatchQuotes().then(renderWatchlist);
+});
+});
+el.querySelectorAll('[data-addwatch]').forEach(function (lnk) {
+lnk.addEventListener('click', function (ev) {
+ev.preventDefault();
+var s = WATCH_SUGGESTIONS.filter(function (x) { return x.code === lnk.getAttribute('data-addwatch');})[0];
+if (s) { var l = watchLoad(); l.push({ code: s.code, name: s.name}); watchSave(l); loadWatchQuotes().then(renderWatchlist);}
+});
+});
+}
+function addWatchFromInput() {
+var inp = $('watchInput');
+var code = (inp && inp.value || '').trim();
+if (!/^\d{6}$/.test(code)) { if (inp) { inp.value = ''; inp.placeholder = '没有查到这只股票，请确认 6 位代码是否正确';} return;}
+var list = watchLoad();
+if (list.some(function (w) { return w.code === code;})) { inp.value = ''; return;}
+list.push({ code: code, name: code});
+watchSave(list);
+loadWatchQuotes().then(function () {
+var l2 = watchLoad();
+var has = state.watchQuotes && state.watchQuotes[code];
+if (!has) {
+watchSave(l2.filter(function (w) { return w.code!== code;}));
+renderWatchlist();
+var i2 = $('watchInput'); if (i2) i2.placeholder = '没有查到这只股票，请确认 6 位代码是否正确';
+} else {
+renderWatchlist();
+}
+});
+}
+
 /* ---------- 渲染 ---------- */
 function stockRows(list, extra) {
 return list.map(function (s) {
@@ -584,8 +686,7 @@ if (!a) { [['cardStage', '情绪周期'], ['cardLadder', '连板梯队'], ['card
 $('cardStage').innerHTML = '<h3>情绪周期 · ' + esc(a.stage) + '</h3>' +
 '<div class="stagebig">' + esc(a.stage) + '</div>' +
 a.stageReasons.map(function (r) { return '<p class="dim">' + esc(r) + '</p>';}).join('') +
-'<p class="dim">赚钱效应 ' + a.moneyEffect.label + '（' + a.moneyEffect.score + '/100） · 亏钱效应 ' + a.lossEffect.label + '（' + a.lossEffect.score + '/100）</p>' +
-'<p class="dim">判断顺序（k总体系）：先看指数定方向 → 再看赚钱效应定强弱 → 再看板块定载体 → 最后看个股。指数没给出方向时，情绪的反弹按反抽处理。</p>';
+'<p class="dim">赚钱效应 ' + a.moneyEffect.label + '（' + a.moneyEffect.score + '/100） · 亏钱效应 ' + a.lossEffect.label + '（' + a.lossEffect.score + '/100）</p>';
 $('cardLadder').innerHTML = '<h3>连板梯队</h3>' + (a.ladder.length?
 a.ladder.map(function (l) { return '<div class="ladrow"><b>' + l.boards + ' 板</b><span>' + l.stocks.map(function (s) { return esc(s.name);}).join('、') + '</span></div>';}).join(''):
 '<div class="na">今日暂无 2 板以上连板股</div>');
@@ -708,64 +809,6 @@ renderStimulus('cardStimulus2');
 renderNews('cardNews2', 12);
 }
 
-function buildReport() {
-var a = state.analysis;
-if (!a) return '复盘数据暂不可用，无法生成报告。';
-var idx = state.indices || [];
-var idxLine = idx.map(function (q) { return q.name + ' ' + (q.price!= null? Number(q.price).toFixed(2): '-') + '（' + fmtPct(q.pct) + '）';}).join('，');
-var m = a.mainline;
-var rep = a.dtRepair;
-var lines = [];
-lines.push('' + dispDate(state.dataDate));
-lines.push('');
-lines.push('一、大盘结构');
-lines.push('情绪阶段（六分法）：' + a.stage + '。' + a.stageReasons.join('；') + '。');
-lines.push('指数：' + idxLine + '；两市成交额约 ' + fmtYi(state.amountTotal) + '。');
-lines.push('涨停 ' + a.ztCount + ' 家 / 跌停 ' + a.dtCount + ' 家 / 炸板 ' + a.zbCount + ' 家（炸板率 ' + Math.round(a.brokenRate * 100) + '%），最高连板 ' + a.maxBoard + ' 板，上涨占比 ' + (a.upRatio!= null? Math.round(a.upRatio * 100) + '%': '-') + '。');
-lines.push('赚钱效应' + a.moneyEffect.label + '（' + a.moneyEffect.score + '/100），亏钱效应' + a.lossEffect.label + '（' + a.lossEffect.score + '/100），昨日涨停溢价 ' + (a.premium!= null? fmtPct(a.premium): '-') + '。');
-lines.push('');
-lines.push('二、板块');
-lines.push('涨停分布：' + a.sectors.slice(0, 5).map(function (s) { return s.sector + ' ' + s.count + ' 家（最高 ' + s.maxBoard + ' 板 ' + s.leaderName + '）';}).join('；') + '。');
-if (m) {
-lines.push(m.triggered?
-'主线判断：已形成主线 — ' + m.sector + '（涨停 ' + m.count + ' 家，占当日涨停 ' + Math.round(m.share * 100) + '%，龙头 ' + m.leaderName + ' ' + m.maxBoard + ' 板，指数共振成立）。':
-'主线判断：未形成单一主线。最强板块 ' + m.sector + ' 涨停 ' + m.count + ' 家（占比 ' + Math.round(m.share * 100) + '%），四条件核对 — 板块涨停≥5家 ' + (m.checks.sectorCount? '✓': '✗') + '、占比≥25% ' + (m.checks.share? '✓': '✗') + '、龙头≥2板 ' + (m.checks.leader? '✓': '✗') + '、指数共振 ' + (m.checks.resonance? '✓': '✗') + '，按板块轮动看待。');
-}
-lines.push('');
-lines.push('三、个股');
-lines.push('连板梯队：' + (a.ladder.length? a.ladder.map(function (l) { return l.boards + '板 ' + l.stocks.map(function (s) { return s.name;}).join('、');}).join('；'): '暂无 2 板以上连板股') + '。');
-lines.push('最早涨停：' + a.earliest.slice(0, 5).map(function (s) { return s.name + '（' + s.time + '，' + s.boards + '板）';}).join('、') + '。');
-if (state.stimulus.length) {
-lines.push('消息刺激拉升：' + state.stimulus.slice(0, 4).map(function (s) { return s.name + ' ← ' + s.stimulus;}).join('；') + '（来源：东方财富快讯）');
-}
-if (state.gainers20.length) {
-lines.push('20 日涨幅前三：' + state.gainers20.slice(0, 3).map(function (g) { return g.name + ' ' + fmtPct(g.gain20) + (g.reason? '（导火索：' + g.reason.trigger + '）': '（未找到明确归因）');}).join('；') + '。');
-}
-lines.push('');
-lines.push('四、风险');
-lines.push('亏钱效应' + a.lossEffect.label + '：跌停 ' + a.dtCount + ' 家' + (rep? '；昨日跌停今日平均 ' + fmtPct(rep.avgPct) + '，翻红 ' + rep.upCount + ' 家、仍封跌停约 ' + rep.stillCount + ' 家': '') + '。');
-lines.push('炸板率 ' + Math.round(a.brokenRate * 100) + '%' + (state.prevMaxBoard!= null? '，最高板较昨日 ' + state.prevMaxBoard + ' 板 → 今日 ' + a.maxBoard + ' 板': '') + '。');
-lines.push('');
-lines.push('五、次日推演');
-var outlook = {
-'冰点': '冰点次日以修复预期为主：先看昨日跌停是否止跌、高标是否止跌企稳，修复确认前以观察为主，不抢跑。',
-'修复': '修复延续要看涨停溢价与梯队完整性：溢价维持正值、梯队不散，可关注主线方向的分歧低吸；溢价转负则修复证伪。',
-'主升': '主升阶段聚焦主线与龙头梯队：分歧是上车窗口，但高位加速后注意梯队完整性，一旦补涨龙批量掉队要收紧。',
-'高潮': '高潮次日大概率分歧：不追高位加速，盯龙头是否放量滞涨、后排是否批量炸板，分歧强度决定去留。',
-'退潮': '退潮期防守优先：不接后排、不博弈主线穿越，等跌停收敛、高标止跌、出现新题材蛇形走位再谈参与。',
-'混沌': '混沌期降低频率：无主线时只看独立走强的方向或抱团核心，不追高、不打非核心板，等指数与效应给出方向。'
-};
-lines.push(outlook[a.stage] || '');
-lines.push('明日观察点：跌停家数是否收敛、昨日涨停溢价是否转正、最高板是否止跌、最强板块涨停家数与占比是否继续向主线四条件靠拢。');
-lines.push('');
-lines.push('—— 数据来自东方财富公开接口，页面实时计算；仅供学习复盘，不构成操作建议。');
-return lines.join('\n');
-}
-
-function renderReport() {
-state.report = buildReport();
-$('reportText').textContent = state.report;
-}
 
 function renderAuction() {
 var el = $('cardAuction');
@@ -813,7 +856,7 @@ renderOverview();
 renderRisk();
 renderMoney();
 renderMovers();
-renderReport();
+renderWatchlist();
 $('footNote').textContent = '数据日 ' + dispDate(state.dataDate) + ' · 更新于 ' + new Date().toLocaleTimeString('zh-CN', { hour12: false}) +
 (state.dataDate && state.dataDate!== ymd(new Date())? ' · 非交易时段，已回退最近一个交易日数据': '');
 }
@@ -828,12 +871,6 @@ $('tab-' + btn.getAttribute('data-tab')).classList.add('active');
 });
 });
 $('refreshBtn').addEventListener('click', loadAll);
-$('copyBtn').addEventListener('click', function () {
-if (!state.report) return;
-if (navigator.clipboard && navigator.clipboard.writeText) {
-navigator.clipboard.writeText(state.report).then(function () { $('copyBtn').textContent = '已复制 ✓'; setTimeout(function () { $('copyBtn').textContent = '复制全文';}, 1500);});
-}
-});
 
 var countdown = 60, timer = null;
 function startCountdown() {

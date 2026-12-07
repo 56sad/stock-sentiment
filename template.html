@@ -54,6 +54,9 @@
   .g20reason { padding:2px 0 9px 2px; font-size:13px; }
   .g20reason a { color:var(--accent); text-decoration:none; }
   .g20reason a:hover { text-decoration:underline; }
+  .watchadd { display:flex; gap:8px; margin:8px 0; }
+  .watchadd input { flex:1; background:var(--card2); border:1px solid var(--line); border-radius:6px; color:var(--txt); padding:6px 10px; font-size:13px; }
+  .delbtn { background:transparent; border:1px solid var(--line); color:var(--dim); padding:1px 8px; font-size:12px; border-radius:4px; cursor:pointer; }
   pre.report { white-space:pre-wrap; word-break:break-word; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; font-family:inherit; font-size:13.8px; line-height:1.75; }
   footer { margin-top:26px; color:var(--dim); font-size:12.5px; border-top:1px solid var(--line); padding-top:12px; }
   @media (max-width:560px) { .kval { font-size:16.5px; } .grid { grid-template-columns:1fr; } }
@@ -78,7 +81,6 @@
     <button class="tabbtn" data-tab="risk">风险扫描</button>
     <button class="tabbtn" data-tab="money">机会 · 赚钱效应</button>
     <button class="tabbtn" data-tab="movers">异动盯盘</button>
-    <button class="tabbtn" data-tab="report">自动复盘报告</button>
   </nav>
 
   <section class="tabpage active" id="tab-overview">
@@ -111,6 +113,7 @@
 
   <section class="tabpage" id="tab-movers">
     <div class="grid">
+      <div class="card" id="cardWatchlist"><div class="na">加载中…</div></div>
       <div class="card" id="cardMoversUp"><div class="na">加载中…</div></div>
       <div class="card" id="cardMoversDown"><div class="na">加载中…</div></div>
       <div class="card" id="cardStimulus2"><div class="na">加载中…</div></div>
@@ -118,14 +121,10 @@
     </div>
   </section>
 
-  <section class="tabpage" id="tab-report">
-    <p style="margin-bottom:10px"><button class="ghost" id="copyBtn">复制全文</button></p>
-    <pre class="report" id="reportText">报告生成中…</pre>
-  </section>
 
   <footer>
     <div id="footNote"></div>
-    <div>数据源：东方财富公开行情接口（涨停池 / 跌停池 / 炸板池 / 指数与涨跌家数 / 板块行情 / 个股五档盘口 / 7×24 快讯）。全部指标由页面在打开时实时计算，无需手工填写；非交易时段自动使用最近一个交易日数据。本站为静态页面，不保存任何个人数据。页面内容仅描述盘面结构与情绪环境，仅供学习复盘，不构成投资建议。</div>
+    <div>数据源：东方财富公开行情接口（涨停池 / 跌停池 / 炸板池 / 指数与涨跌家数 / 板块行情 / 个股五档盘口 / 7×24 快讯）。全部指标由页面在打开时实时计算，无需手工填写；非交易时段自动使用最近一个交易日数据。本站为静态页面：主线触发时不会微信推送（推送是 Muse 空间侧的功能）；自选股只保存在你当前浏览器的本地存储里，不跨设备同步，也不会上传。页面内容仅描述盘面结构与情绪环境，仅供学习复盘，不构成投资建议。</div>
   </footer>
 </div>
 <script>
