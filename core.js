@@ -230,10 +230,28 @@
   }
 
   /* 竞价封单（与空间同口径）：
-     - 09:15–09:24 竞价中：东方财富 stock/get 五档盘口（fltt=2 小数价，
-       买一价 f19 / 买一量 f20(手) / 卖一价 f39 / 卖一量 f40(手) / 涨停价 f51）。
+     - 09:15–09:24 竞价中：竞价盘口买一队列。数据通道为腾讯行情 qt.gtimg.cn
+       （脚本方式加载，浏览器可达；东方财富 stock/get 经其实测不返回五档字段、
+       新浪 hq 按 Referer 拦截，浏览器端均不可用）。字段下标（~ 分隔）：
+       买一价 [9] / 买一量 [10]（手） / 卖一价 [19] / 卖一量 [20] / 涨停价 [47]，
+       行情时间 [30]（YYYYMMDDHHMMSS）。
        卖盘为空且买一价达到涨停价 → 封单额 = 买一量 × 100 × 买一价。
      - 09:25 撮合后：涨停池条目的 fund 字段即封板资金（元）。 */
+  function parseTencentQuote(raw) {
+    if (typeof raw !== 'string' || !raw) return null;
+    var f = raw.split('~');
+    if (f.length < 48) return null;
+    var code = f[2] || '';
+    if (!/^\d{6}$/.test(code)) return null;
+    function num(i) { var v = parseFloat(f[i]); return isFinite(v) ? v : null; }
+    var dt = f[30] || '';
+    return {
+      code: code, name: f[1] || '', price: num(3),
+      bidPrice: num(9), bidVol: num(10), askPrice: num(19), askVol: num(20),
+      limitPrice: num(47),
+      quoteDate: /^\d{8}/.test(dt) ? dt.slice(0, 4) + '-' + dt.slice(4, 6) + '-' + dt.slice(6, 8) : null
+    };
+  }
   function sealFromBook(q) {
     if (!q) return null;
     var askEmpty = (q.askVol == null || q.askVol === 0) && (q.askPrice == null || q.askPrice === 0);
@@ -273,7 +291,7 @@
     fmtFbt: fmtFbt, analyzeDay: analyzeDay,
     classifyDrivers: classifyDrivers, resolveGainerReason: resolveGainerReason,
     matchStimulus: matchStimulus, DRIVER_RULES: DRIVER_RULES,
-    sealFromBook: sealFromBook, sealFromPool: sealFromPool,
+    sealFromBook: sealFromBook, sealFromPool: sealFromPool, parseTencentQuote: parseTencentQuote,
     analyzeAuctionSeals: analyzeAuctionSeals, AUCTION_SEAL_MIN: AUCTION_SEAL_MIN
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;

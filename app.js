@@ -312,24 +312,52 @@ if (mins >= 565 && mins < 566) return 'pool';
 return 'off';
 }
 
-/* 单股五档盘口（仅实时集群 push2 编号镜像提供，push2delay 不提供，故不走 delay 兜底）：
-   买一价 f19 / 买一量 f20(手) / 卖一价 f39 / 卖一量 f40(手) / 涨停价 f51，fltt=2 为小数价。 */
-function fetchStockBook(secid) {
-var hosts = MIRRORS.filter(function (h) { return h.indexOf('delay') < 0;});
-var lastErr = null;
-var chain = Promise.reject(new Error('start'));
-hosts.forEach(function (host) {
-chain = chain.catch(function (e) {
-lastErr = e;
-return fetchJSON('https://' + host + '/api/qt/stock/get?secid=' + secid +
-'&ut=fa5fd1943c7b386f172d6893dbfba10b&fltt=2&invt=2&fields=f43,f51,f57,f58,f19,f20,f39,f40', 7000)
-.then(function (j) {
-if (!j || j.rc!== 0 ||!j.data) throw new Error('bad payload');
-return j.data;
+/* 竞价盘口数据通道：腾讯行情 qt.gtimg.cn（脚本标签加载，不受 CORS/Referer 拦截；
+   东方财富 stock/get 实测不返回五档字段、新浪 hq 按 Referer 返回 403，浏览器端均不可用）。
+   返回串字段下标见 core.parseTencentQuote：买一 [9]/[10]、卖一 [19]/[20]、涨停价 [47]。 */
+function txSymbol(code) {
+if (/^92/.test(code)) return 'bj' + code;
+var c = code.charAt(0);
+if (c === '6' || c === '9') return 'sh' + code;
+if (c === '4' || c === '8') return 'bj' + code;
+return 'sz' + code;
+}
+
+function loadTencentChunk(symbols) {
+return new Promise(function (resolve, reject) {
+var s = document.createElement('script');
+var done = false;
+var timer = setTimeout(function () { finish(new Error('tencent timeout'));}, 9000);
+function finish(err) {
+if (done) return;
+done = true;
+clearTimeout(timer);
+if (s.parentNode) s.parentNode.removeChild(s);
+if (err) reject(err); else resolve();
+}
+s.charset = 'gbk';
+s.src = 'https://qt.gtimg.cn/q=' + symbols.join(',');
+s.onload = function () { finish(null);};
+s.onerror = function () { finish(new Error('tencent load error'));};
+document.head.appendChild(s);
 });
+}
+
+/* 批量取候选股的腾讯盘口（每 25 只一个脚本请求，全部并行；单块失败只丢该块）。 */
+function loadTencentBooks(codes) {
+var symbols = codes.map(txSymbol);
+var chunks = [];
+for (var i = 0; i < symbols.length; i += 25) chunks.push(symbols.slice(i, i + 25));
+return Promise.all(chunks.map(function (ch) {
+return loadTencentChunk(ch).catch(function () { return null;});
+})).then(function () {
+var out = {};
+symbols.forEach(function (sym) {
+var q = C.parseTencentQuote(window['v_' + sym]);
+if (q) out[q.code] = q;
 });
+return out;
 });
-return chain.catch(function () { throw lastErr || new Error('all mirrors failed');});
 }
 
 /* 竞价候选：clist 按涨幅降序取前 100（竞价期间为指示价涨幅），近涨停的才逐只查盘口。
@@ -354,22 +382,24 @@ return Promise.all([loadAuctionCandidates(), prevP]).then(function (rs) {
 var cands = rs[0], prev = rs[1];
 var prevMap = {};
 if (prev && prev.zt && prev.zt.pool) prev.zt.pool.forEach(function (s) { prevMap[s.c] = s;});
-return Promise.all(cands.map(function (q) {
-var secid = (q.f13 === 1? '1.': '0.') + q.f12;
-return fetchStockBook(secid).then(function (d) {
-var seal = C.sealFromBook({ bidPrice: d.f19, bidVol: d.f20, askPrice: d.f39, askVol: d.f40, limitPrice: d.f51});
-return { q: q, d: d, seal: seal};
-}).catch(function () { return { q: q, d: null, seal: null};});
-})).then(function (rows) {
-var bookSeen = rows.some(function (r) { return r.d && r.d.f19 != null;});
-if (rows.length &&!bookSeen) throw new Error('book fields empty');
-var list = rows.filter(function (r) { return r.seal != null;}).map(function (r) {
-var pv = prevMap[r.q.f12];
-return { code: r.q.f12, name: r.q.f14, sector: r.q.f100 || (pv? pv.hybk || '': ''),
-boards: pv? (pv.lbc || 1) + 1: 1, seal: r.seal};
+return loadTencentBooks(cands.map(function (q) { return q.f12;})).then(function (books) {
+var today = ymd(new Date());
+var bookSeen = false;
+var list = [];
+cands.forEach(function (q) {
+var b = books[q.f12];
+if (!b) return;
+if (b.quoteDate && b.quoteDate!== today) return; /* 旧行情（非交易日等）不冒充竞价 */
+if (b.bidPrice != null) bookSeen = true;
+var seal = C.sealFromBook(b);
+if (seal == null) return;
+var pv = prevMap[q.f12];
+list.push({ code: q.f12, name: q.f14, sector: q.f100 || (pv? pv.hybk || '': ''),
+boards: pv? (pv.lbc || 1) + 1: 1, seal: seal});
 });
+if (cands.length &&!bookSeen) throw new Error('tencent book fields empty');
 state.auction = C.analyzeAuctionSeals(list);
-state.auctionSource = '竞价盘口买一队列（卖盘为空、买一价达涨停价）';
+state.auctionSource = '腾讯行情竞价买一队列（卖盘为空、买一价达涨停价）';
 state.auctionAt = new Date();
 });
 });

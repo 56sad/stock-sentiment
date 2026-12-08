@@ -42,5 +42,46 @@ chk('板块家数之和 = 入选总数', r.sectors.reduce((a, s) => a + s.count,
 /* 阈值过滤：把门槛抬到 8 亿应为空（今日最大 7.36 亿） */
 chk('门槛过滤生效', core.analyzeAuctionSeals(list, 8e8).list.length === 0);
 
+/* --- 3) 腾讯行情通道：解析 + 与空间 2026-12-08 竞价快照对照 ---
+   空间侧今早 09:25 快照（与 09:15/09:20 同一批竞价封单股，封单额量级对照基准）：
+   四通股份 603838 封单 6.20 亿（价 15.57）、鑫科材料 600255 封单 4.65 亿（价 2.84）、
+   西安饮食 000721 封单 2.27 亿（价 6.86），合计 13.12 亿，入选最多板块 家居用品。
+   按 封单额/(价×100) 反推买一量（手）构造腾讯格式串，验证解析→封单→汇总全链。 */
+function txStr(o) {
+  const f = new Array(88).fill('');
+  f[0] = '1'; f[1] = o.name; f[2] = o.code; f[3] = String(o.price);
+  f[9] = String(o.bidPrice); f[10] = String(o.bidVol);
+  f[19] = String(o.askPrice); f[20] = String(o.askVol);
+  f[30] = o.dt || '20261208091800'; f[47] = String(o.limit); f[48] = '0';
+  return f.join('~');
+}
+const snap = [
+  { code: '603838', name: '四通股份', sector: '家居用品', price: 15.57, sealYi: 6.20 },
+  { code: '600255', name: '鑫科材料', sector: '金属新材', price: 2.84, sealYi: 4.65 },
+  { code: '000721', name: '西安饮食', sector: '酒店餐饮', price: 6.86, sealYi: 2.27 }
+];
+const snapList = snap.map(s => {
+  const bidVol = Math.round(s.sealYi * 1e8 / s.price / 100);
+  const q = core.parseTencentQuote(txStr({ name: s.name, code: s.code, price: s.price, bidPrice: s.price, bidVol: bidVol, askPrice: 0, askVol: 0, limit: s.price }));
+  chk('腾讯串解析 ' + s.code, !!q && q.bidPrice === s.price && q.limitPrice === s.price && q.quoteDate === '2026-12-08',
+    q && (q.code + ' 买一 ' + q.bidPrice + '/' + q.bidVol + '手'));
+  const seal = core.sealFromBook(q);
+  chk('腾讯口径封单量级对齐空间快照 ' + s.code, seal != null && Math.abs(seal / 1e8 - s.sealYi) < 0.05,
+    seal && (seal / 1e8).toFixed(2) + '亿 vs 快照 ' + s.sealYi + '亿');
+  return { code: s.code, name: s.name, sector: s.sector, boards: 1, seal: seal };
+});
+const sr = core.analyzeAuctionSeals(snapList);
+chk('快照三只全入选且合计≈13.12亿', sr.list.length === 3 && Math.abs(sr.totalSeal / 1e8 - 13.12) < 0.05,
+  '入选 ' + sr.list.length + ' 只 合计 ' + (sr.totalSeal / 1e8).toFixed(2) + '亿');
+chk('快照排序 四通>鑫科>西安', sr.list.map(s => s.code).join(',') === '603838,600255,000721');
+chk('快照入选最多板块 家居用品', !!sr.topSector && sr.topSector.sector === '家居用品');
+/* 真实抓取串形态（2026-12-08 14:41 鑫科材料盘中封死涨停的腾讯串关键字段原值）：
+   买一 2.84 / 393121 手、卖一 0.00 / 0、涨停价 2.84 → 封单 ≈1.12 亿 */
+const liveQ = core.parseTencentQuote(txStr({ name: '鑫科材料', code: '600255', price: 2.84, bidPrice: 2.84, bidVol: 393121, askPrice: 0, askVol: 0, limit: 2.84, dt: '20261208144126' }));
+const liveSeal = core.sealFromBook(liveQ);
+chk('实测串形态封单可算(≈1.12亿)', liveSeal != null && Math.abs(liveSeal / 1e8 - 1.12) < 0.02, liveSeal && (liveSeal / 1e8).toFixed(2) + '亿');
+chk('腾讯串卖盘有量不算封单', core.sealFromBook(core.parseTencentQuote(txStr({ name: 'x', code: '600255', price: 2.84, bidPrice: 2.84, bidVol: 1000, askPrice: 2.84, askVol: 10, limit: 2.84 }))) === null);
+chk('腾讯串垃圾输入返回 null', core.parseTencentQuote('not a quote') === null && core.parseTencentQuote('') === null && core.parseTencentQuote(null) === null);
+
 if (fails.length) { console.error('FAILED: ' + fails.join(',')); process.exit(1); }
 console.log('ALL AUCTION CHECKS PASSED');
