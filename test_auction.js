@@ -51,7 +51,9 @@ function txStr(o) {
   const f = new Array(88).fill('');
   f[0] = '1'; f[1] = o.name; f[2] = o.code; f[3] = String(o.price);
   f[9] = String(o.bidPrice); f[10] = String(o.bidVol);
+  f[11] = String(o.bid2Price != null ? o.bid2Price : 0); f[12] = String(o.bid2Vol || 0);
   f[19] = String(o.askPrice); f[20] = String(o.askVol);
+  f[21] = String(o.ask2Price != null ? o.ask2Price : 0); f[22] = String(o.ask2Vol || 0);
   f[30] = o.dt || '20261208091800'; f[47] = String(o.limit); f[48] = '0';
   return f.join('~');
 }
@@ -82,6 +84,29 @@ const liveSeal = core.sealFromBook(liveQ);
 chk('实测串形态封单可算(≈1.12亿)', liveSeal != null && Math.abs(liveSeal / 1e8 - 1.12) < 0.02, liveSeal && (liveSeal / 1e8).toFixed(2) + '亿');
 chk('腾讯串卖盘有量不算封单', core.sealFromBook(core.parseTencentQuote(txStr({ name: 'x', code: '600255', price: 2.84, bidPrice: 2.84, bidVol: 1000, askPrice: 2.84, askVol: 10, limit: 2.84 }))) === null);
 chk('腾讯串垃圾输入返回 null', core.parseTencentQuote('not a quote') === null && core.parseTencentQuote('') === null && core.parseTencentQuote(null) === null);
+
+/* --- 4) 竞价口径 sealFromAuctionBook：2026-12-09 早盘竞价窗口真实读数 ---
+   西安饮食 000721（09:23:18）：指示价 7.55 = 涨停价，买一 23792 手、
+   买二价 0 / 买二量 205754 手（未匹配买单），卖一镜像 23792 手。
+   → 队列 (23792+205754) 手 × 7.55 = 1.733 亿；09:25 涨停池 fund 实测 1.702 亿。 */
+const xa = core.parseTencentQuote(txStr({ name: '西安饮食', code: '000721', price: 7.55, bidPrice: 7.55, bidVol: 23792, bid2Price: 0, bid2Vol: 205754, askPrice: 7.55, askVol: 23792, limit: 7.55, dt: '20261209092318' }));
+chk('竞价串解析含买二未匹配量', !!xa && xa.bid2Price === 0 && xa.bid2Vol === 205754 && xa.quoteDate === '2026-12-09');
+const xaSeal = core.sealFromAuctionBook(xa);
+chk('西安饮食竞价封单≈1.73亿(池fund 1.702亿)', xaSeal != null && Math.abs(xaSeal / 1e8 - 1.73) < 0.05, xaSeal && (xaSeal / 1e8).toFixed(3) + '亿');
+/* 鑫科材料 600255（09:23:26）：指示价 3.12 = 涨停价，买一 200447 手、
+   买二未匹配量 0（未匹配量在卖侧 81217 手）→ 队列 0.625 亿 < 1 亿，不入选；
+   该股当日最终未封板，与池结果一致。 */
+const xk = core.parseTencentQuote(txStr({ name: '鑫科材料', code: '600255', price: 3.12, bidPrice: 3.12, bidVol: 200447, bid2Price: 0, bid2Vol: 0, askPrice: 3.12, askVol: 200447, ask2Price: 0, ask2Vol: 81217, limit: 3.12, dt: '20261209092326' }));
+const xkSeal = core.sealFromAuctionBook(xk);
+chk('鑫科材料竞价队列≈0.63亿<1亿', xkSeal != null && Math.abs(xkSeal / 1e8 - 0.63) < 0.03 && core.analyzeAuctionSeals([{ code: '600255', name: '鑫科材料', sector: '', boards: 1, seal: xkSeal }]).list.length === 0,
+  xkSeal && (xkSeal / 1e8).toFixed(3) + '亿');
+/* 慧博云通 301316（09:23:18）：指示价 59.11 < 涨停价 63.11 → 不算封单。 */
+const hb = core.parseTencentQuote(txStr({ name: '慧博云通', code: '301316', price: 59.11, bidPrice: 59.11, bidVol: 10060, bid2Price: 0, bid2Vol: 2069, askPrice: 59.11, askVol: 10060, limit: 63.11, dt: '20261209092318' }));
+chk('指示价未达涨停不算封单', core.sealFromAuctionBook(hb) === null);
+/* 盘中退化：买二为真实价位时未匹配量项为 0，等同买一队列（昨日实测串形态）。 */
+const liveA = core.sealFromAuctionBook(core.parseTencentQuote(txStr({ name: '鑫科材料', code: '600255', price: 2.84, bidPrice: 2.84, bidVol: 393121, bid2Price: 2.83, bid2Vol: 5000, askPrice: 0, askVol: 0, limit: 2.84, dt: '20261208144126' })));
+chk('盘中买二真实价位不叠加未匹配量(≈1.12亿)', liveA != null && Math.abs(liveA / 1e8 - 1.12) < 0.02, liveA && (liveA / 1e8).toFixed(2) + '亿');
+chk('竞价口径字段缺失返回 null', core.sealFromAuctionBook({ price: null, limitPrice: 7.55, bidVol: 100 }) === null && core.sealFromAuctionBook(null) === null);
 
 if (fails.length) { console.error('FAILED: ' + fails.join(',')); process.exit(1); }
 console.log('ALL AUCTION CHECKS PASSED');

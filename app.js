@@ -314,7 +314,8 @@ return 'off';
 
 /* 竞价盘口数据通道：腾讯行情 qt.gtimg.cn（脚本标签加载，不受 CORS/Referer 拦截；
    东方财富 stock/get 实测不返回五档字段、新浪 hq 按 Referer 返回 403，浏览器端均不可用）。
-   返回串字段下标见 core.parseTencentQuote：买一 [9]/[10]、卖一 [19]/[20]、涨停价 [47]。 */
+   返回串字段下标见 core.parseTencentQuote：买一 [9]/[10]、买二 [11]/[12]、
+   卖一 [19]/[20]、涨停价 [47]；封单口径见 core.sealFromAuctionBook。 */
 function txSymbol(code) {
 if (/^92/.test(code)) return 'bj' + code;
 var c = code.charAt(0);
@@ -323,7 +324,7 @@ if (c === '4' || c === '8') return 'bj' + code;
 return 'sz' + code;
 }
 
-function loadTencentChunk(symbols) {
+function loadTencentChunkOnce(symbols) {
 return new Promise(function (resolve, reject) {
 var s = document.createElement('script');
 var done = false;
@@ -340,6 +341,14 @@ s.src = 'https://qt.gtimg.cn/q=' + symbols.join(',');
 s.onload = function () { finish(null);};
 s.onerror = function () { finish(new Error('tencent load error'));};
 document.head.appendChild(s);
+});
+}
+/* 单块脚本加载失败/超时自动重试一次（竞价时段网络抖动常见）。 */
+function loadTencentChunk(symbols) {
+return loadTencentChunkOnce(symbols).catch(function () {
+return new Promise(function (r) { setTimeout(r, 800);}).then(function () {
+return loadTencentChunkOnce(symbols);
+});
 });
 }
 
@@ -361,45 +370,55 @@ return out;
 }
 
 /* 竞价候选：clist 按涨幅降序取前 100（竞价期间为指示价涨幅），近涨停的才逐只查盘口。
-   f124 为行情时间戳：若不是今天（节假日等非交易日），整批作废，避免拿旧数据冒充竞价。 */
+   f124 为行情时间戳：只记录是否疑似旧数据（stale），不再整批作废——是否今日
+   行情由逐只腾讯串的时间戳 [30] 最终裁决，避免竞价初期 f124 未刷新误杀整批。 */
 function loadAuctionCandidates() {
 var path = '/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3' +
 '&fs=m:0+t:6,m:0+t:80,m:1+t:2,m:1+t:23&fields=f2,f3,f12,f13,f14,f100,f124';
 return fetchPush2(path).then(function (j) {
 var diff = (j.data && j.data.diff) || [];
+var stale = false;
 if (diff.length && diff[0].f124) {
 var d = new Date(diff[0].f124 * 1000);
-if (ymd(d)!== ymd(new Date())) throw new Error('stale quotes (non trading day)');
+if (ymd(d)!== ymd(new Date())) stale = true;
 }
-return diff.filter(function (q) { return q.f3 != null && q.f3 >= 9;}).slice(0, 40);
+return { list: diff.filter(function (q) { return q.f3 != null && q.f3 >= 9;}).slice(0, 40), stale: stale };
 });
 }
+function auctionErr(step, msg) { var e = new Error(msg); e.step = step; return e;}
 
 function loadAuctionBook() {
-/* 连板数与板块兜底来自昨日涨停池（今日连板 = 昨日连板 + 1，板块优先用 clist 的 f100） */
+/* 连板数与板块兜底来自昨日涨停池（今日连板 = 昨日连板 + 1，板块优先用 clist 的 f100）。
+   失败按步打标（errors.auction.step），卡片据此细分展示原因：
+   cand=候选行情失败 / book=腾讯盘口整批未取到 / stale=行情日期非今日 / fields=盘口字段为空。 */
 var prevP = findPrevTradingDay(ymd(new Date())).catch(function () { return null;});
-return Promise.all([loadAuctionCandidates(), prevP]).then(function (rs) {
-var cands = rs[0], prev = rs[1];
+var candP = loadAuctionCandidates().catch(function (e) { throw auctionErr('cand', 'clist candidates failed: ' + (e && e.message));});
+return Promise.all([candP, prevP]).then(function (rs) {
+var cands = rs[0].list, prev = rs[1];
 var prevMap = {};
 if (prev && prev.zt && prev.zt.pool) prev.zt.pool.forEach(function (s) { prevMap[s.c] = s;});
 return loadTencentBooks(cands.map(function (q) { return q.f12;})).then(function (books) {
 var today = ymd(new Date());
-var bookSeen = false;
+var parsed = 0, fresh = 0, bookSeen = false;
 var list = [];
 cands.forEach(function (q) {
 var b = books[q.f12];
 if (!b) return;
+parsed++;
 if (b.quoteDate && b.quoteDate!== today) return; /* 旧行情（非交易日等）不冒充竞价 */
+fresh++;
 if (b.bidPrice != null) bookSeen = true;
-var seal = C.sealFromBook(b);
+var seal = C.sealFromAuctionBook(b);
 if (seal == null) return;
 var pv = prevMap[q.f12];
 list.push({ code: q.f12, name: q.f14, sector: q.f100 || (pv? pv.hybk || '': ''),
 boards: pv? (pv.lbc || 1) + 1: 1, seal: seal});
 });
-if (cands.length &&!bookSeen) throw new Error('tencent book fields empty');
+if (cands.length &&!parsed) throw auctionErr('book', 'tencent books empty');
+if (cands.length && parsed &&!fresh) throw auctionErr('stale', 'tencent quotes not today');
+if (cands.length &&!bookSeen) throw auctionErr('fields', 'tencent book fields empty');
 state.auction = C.analyzeAuctionSeals(list);
-state.auctionSource = '腾讯行情竞价买一队列（卖盘为空、买一价达涨停价）';
+state.auctionSource = '腾讯行情集合竞价涨停价买单队列（虚拟匹配量＋未匹配量）';
 state.auctionAt = new Date();
 });
 });
@@ -420,7 +439,17 @@ state.auctionSource = '东方财富涨停池封板资金（09:25 撮合后）';
 state.auctionAt = new Date();
 }).catch(function (e) { state.errors.auction = e;});
 }
-return loadAuctionBook().catch(function (e) { state.errors.auction = e;});
+return loadAuctionBook().then(function () { state._auctionRetries = 0;}).catch(function (e) {
+state.errors.auction = e;
+/* 竞价窗口只有 10 分钟：失败后 15 秒自动重试（最多 3 次），不等 60 秒整轮刷新。 */
+if (auctionPhase(new Date()) === 'book' && (state._auctionRetries || 0) < 3) {
+state._auctionRetries = (state._auctionRetries || 0) + 1;
+setTimeout(function () {
+if (auctionPhase(new Date())!== 'book') return;
+loadAuction().then(function () { renderAuction();});
+}, 15000);
+}
+});
 }
 
 function marketStatusText() {
@@ -846,11 +875,13 @@ if (!el) return;
 var title = '竞价封单 · 涨停封单额 ≥ 1 亿（实时）';
 if (auctionPhase(new Date()) === 'off') {
 el.innerHTML = '<h3>' + title + '</h3>' +
-'<div class="na">竞价封单仅在交易日 09:15–09:25 实时计算（09:15–09:24 按竞价盘口买一队列现算，09:25 撮合后按涨停池封板资金）。当前为非竞价时段，不做计算；三个时点的存档快照请看 Muse 里的「炒股情绪空间」。</div>';
+'<div class="na">竞价封单仅在交易日 09:15–09:25 实时计算（09:15–09:24 按集合竞价涨停价买单队列——虚拟匹配量＋未匹配量——现算，09:25 撮合后按涨停池封板资金）。当前为非竞价时段，不做计算；三个时点的存档快照请看 Muse 里的「炒股情绪空间」。</div>';
 return;
 }
 if (state.errors.auction ||!state.auction) {
-el.innerHTML = '<h3>' + title + '</h3><div class="na">数据暂不可用（竞价数据请求失败）</div>';
+var stepNotes = { cand: '候选行情请求失败', book: '竞价盘口请求失败', stale: '行情日期非今日', fields: '盘口字段为空' };
+var note = (state.errors.auction && stepNotes[state.errors.auction.step]) || '竞价数据请求失败';
+el.innerHTML = '<h3>' + title + '</h3><div class="na">数据暂不可用（' + note + '）</div>';
 return;
 }
 var a = state.auction;

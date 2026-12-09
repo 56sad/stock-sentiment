@@ -247,7 +247,8 @@
     var dt = f[30] || '';
     return {
       code: code, name: f[1] || '', price: num(3),
-      bidPrice: num(9), bidVol: num(10), askPrice: num(19), askVol: num(20),
+      bidPrice: num(9), bidVol: num(10), bid2Price: num(11), bid2Vol: num(12),
+      askPrice: num(19), askVol: num(20), ask2Price: num(21), ask2Vol: num(22),
       limitPrice: num(47),
       quoteDate: /^\d{8}/.test(dt) ? dt.slice(0, 4) + '-' + dt.slice(4, 6) + '-' + dt.slice(6, 8) : null
     };
@@ -260,6 +261,24 @@
     if (!(q.bidVol > 0)) return null;
     if (q.bidPrice < q.limitPrice - 0.001) return null;
     return q.bidVol * 100 * q.bidPrice;
+  }
+  /* 竞价口径封单（2026-12-09 早盘实测校准）：竞价时段腾讯串一档买卖同价
+     同量、是虚拟匹配量；二档价为 0 时其量为该侧未匹配量。指示价 [3] 等于
+     涨停价 [47] 时，涨停价买单队列（手）= 买一量 + 买二未匹配量，
+     封单额 = 队列 × 100 × 涨停价；不要求卖盘为空（竞价镜像）。
+     校准：西安饮食 09:23 (23792+205754) 手 × 7.55 = 1.733 亿，
+     09:25 涨停池 fund = 1.702 亿（误差 1.8%）。盘中二档为真实价位，
+     未匹配量项自动为 0，退化为买一队列。 */
+  function sealFromAuctionBook(q) {
+    if (!q) return null;
+    if (q.price == null || q.limitPrice == null || q.bidVol == null) return null;
+    if (!(q.limitPrice > 0)) return null;
+    var tol = q.limitPrice * 0.003 + 0.011;
+    if (Math.abs(q.price - q.limitPrice) > tol) return null;
+    var unmatched = (q.bid2Price === 0 && q.bid2Vol != null && q.bid2Vol > 0) ? q.bid2Vol : 0;
+    var queue = q.bidVol + unmatched;
+    if (!(queue > 0)) return null;
+    return queue * 100 * q.limitPrice;
   }
 
   function sealFromPool(s) {
@@ -291,7 +310,7 @@
     fmtFbt: fmtFbt, analyzeDay: analyzeDay,
     classifyDrivers: classifyDrivers, resolveGainerReason: resolveGainerReason,
     matchStimulus: matchStimulus, DRIVER_RULES: DRIVER_RULES,
-    sealFromBook: sealFromBook, sealFromPool: sealFromPool, parseTencentQuote: parseTencentQuote,
+    sealFromBook: sealFromBook, sealFromAuctionBook: sealFromAuctionBook, sealFromPool: sealFromPool, parseTencentQuote: parseTencentQuote,
     analyzeAuctionSeals: analyzeAuctionSeals, AUCTION_SEAL_MIN: AUCTION_SEAL_MIN
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
