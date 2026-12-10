@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-10T06:03:17.451763Z",
+ "syncedAt": "2026-12-10T06:04:08.915494Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -545,8 +545,8 @@
   "updatedAt": "2026-12-10T02:56:47.108Z"
  },
  "watch": {
-  "capturedAt": "2026-12-10T06:02:00.769Z",
-  "downCount": 849,
+  "capturedAt": "2026-12-10T06:03:09.341Z",
+  "downCount": 880,
   "dtCount": 1,
   "earliest": [
    {
@@ -611,9 +611,9 @@
     "amountYi": 1.47,
     "code": "920670",
     "name": "数字人",
-    "pct": 26.53,
-    "price": 12.4,
-    "turnover": 21.9773
+    "pct": 26.43,
+    "price": 12.39,
+    "turnover": 21.98899
    },
    {
     "amountYi": 4.22,
@@ -621,7 +621,7 @@
     "name": "海正生材",
     "pct": 20.02,
     "price": 20.74,
-    "turnover": 10.58579
+    "turnover": 10.60303
    },
    {
     "amountYi": 3.68,
@@ -629,15 +629,15 @@
     "name": "盛邦安全",
     "pct": 19.98,
     "price": 27.26,
-    "turnover": 29.38127
+    "turnover": 29.38797
    },
    {
-    "amountYi": 4.47,
+    "amountYi": 4.49,
     "code": "300859",
     "name": "西域旅游",
-    "pct": 19.13,
-    "price": 24.35,
-    "turnover": 12.55401
+    "pct": 19.52,
+    "price": 24.43,
+    "turnover": 12.61098
    },
    {
     "amountYi": 0.47,
@@ -645,63 +645,63 @@
     "name": "欧福蛋业",
     "pct": 16.6,
     "price": 6.11,
-    "turnover": 4.17814
+    "turnover": 4.19904
    },
    {
-    "amountYi": 14.93,
+    "amountYi": 14.95,
     "code": "688797",
     "name": "臻宝科技",
-    "pct": 16.12,
-    "price": 205.3,
-    "turnover": 25.18461
+    "pct": 15.75,
+    "price": 204.64,
+    "turnover": 25.22797
    },
    {
-    "amountYi": 6.34,
+    "amountYi": 6.35,
     "code": "300075",
     "name": "数字政通",
     "pct": 14.81,
     "price": 9.69,
-    "turnover": 12.56922
+    "turnover": 12.57385
    },
    {
-    "amountYi": 15.2,
+    "amountYi": 15.21,
     "code": "301583",
     "name": "托伦斯",
-    "pct": 14.56,
-    "price": 120.5,
-    "turnover": 41.21341
+    "pct": 14.61,
+    "price": 120.56,
+    "turnover": 41.24098
    },
    {
     "amountYi": 5.56,
     "code": "688785",
     "name": "恒运昌",
-    "pct": 14.3,
-    "price": 293.1,
-    "turnover": 14.25975
+    "pct": 14.46,
+    "price": 293.5,
+    "turnover": 14.27526
    },
    {
-    "amountYi": 4.93,
+    "amountYi": 4.94,
     "code": "301078",
     "name": "孩子王",
-    "pct": 13.64,
-    "price": 7,
-    "turnover": 5.87748
+    "pct": 13.47,
+    "price": 6.99,
+    "turnover": 5.89289
    },
    {
-    "amountYi": 3.38,
+    "amountYi": 3.39,
     "code": "920298",
     "name": "腾信精密",
-    "pct": 13.22,
-    "price": 95.49,
-    "turnover": 22.10456
+    "pct": 13.09,
+    "price": 95.38,
+    "turnover": 22.12713
    },
    {
-    "amountYi": 1.04,
-    "code": "300789",
-    "name": "唐源电气",
-    "pct": 12.29,
-    "price": 14.8,
-    "turnover": 5.23752
+    "amountYi": 1.54,
+    "code": "300464",
+    "name": "星徽股份",
+    "pct": 12.13,
+    "price": 7.12,
+    "turnover": 5.89674
    },
    {
     "amountYi": 1.06,
@@ -712,29 +712,29 @@
     "turnover": 3.6749
    },
    {
-    "amountYi": 1.54,
-    "code": "300464",
-    "name": "星徽股份",
-    "pct": 11.97,
-    "price": 7.11,
-    "turnover": 5.8856
+    "amountYi": 1.05,
+    "code": "300789",
+    "name": "唐源电气",
+    "pct": 11.61,
+    "price": 14.71,
+    "turnover": 5.24856
    },
    {
-    "amountYi": 18.07,
-    "code": "301611",
-    "name": "珂玛科技",
-    "pct": 11.73,
-    "price": 79.51,
-    "turnover": 15.85324
+    "amountYi": 4.14,
+    "code": "301120",
+    "name": "新特电气",
+    "pct": 11.43,
+    "price": 11.99,
+    "turnover": 15.13731
    }
   ],
   "gainers20": [
    {
     "code": "301661",
-    "gain20": 391.11,
+    "gain20": 390.56,
     "name": "C猎奇",
-    "pctToday": 8.8,
-    "price": 478.98,
+    "pctToday": 8.67,
+    "price": 478.44,
     "rank": 1,
     "reason": null,
     "reasonCaliber": 3,
@@ -743,10 +743,10 @@
    },
    {
     "code": "688845",
-    "gain20": 178.66,
+    "gain20": 178.93,
     "name": "傲拓科技",
-    "pctToday": 0.7,
-    "price": 50.66,
+    "pctToday": 0.8,
+    "price": 50.71,
     "rank": 2,
     "reason": null,
     "reasonCaliber": 3,
@@ -755,10 +755,10 @@
    },
    {
     "code": "000158",
-    "gain20": 136.27,
+    "gain20": 136.36,
     "name": "常山北明",
-    "pctToday": 2.93,
-    "price": 25.99,
+    "pctToday": 2.97,
+    "price": 26,
     "rank": 3,
     "reason": null,
     "reasonCaliber": 3,
@@ -767,10 +767,10 @@
    },
    {
     "code": "301391",
-    "gain20": 133.5,
+    "gain20": 134.94,
     "name": "卡莱特",
-    "pctToday": 8.4,
-    "price": 81,
+    "pctToday": 9.07,
+    "price": 81.5,
     "rank": 4,
     "reason": null,
     "reasonCaliber": 3,
@@ -779,10 +779,10 @@
    },
    {
     "code": "600410",
-    "gain20": 117.85,
+    "gain20": 117.77,
     "name": "华胜天成",
-    "pctToday": -0.67,
-    "price": 28.32,
+    "pctToday": -0.7,
+    "price": 28.31,
     "rank": 5,
     "reason": {
      "date": "2026-11-17 09:39:40",
@@ -802,10 +802,10 @@
    },
    {
     "code": "301316",
-    "gain20": 110.04,
+    "gain20": 109.68,
     "name": "慧博云通",
-    "pctToday": 10.83,
-    "price": 65.28,
+    "pctToday": 10.65,
+    "price": 65.17,
     "rank": 6,
     "reason": null,
     "reasonCaliber": 3,
@@ -838,10 +838,10 @@
    },
    {
     "code": "002197",
-    "gain20": 97.71,
+    "gain20": 97.18,
     "name": "证通电子",
-    "pctToday": 2.09,
-    "price": 11.23,
+    "pctToday": 1.82,
+    "price": 11.2,
     "rank": 8,
     "reason": {
      "date": "2026-11-30 14:17:42",
@@ -862,10 +862,10 @@
    },
    {
     "code": "688489",
-    "gain20": 97.11,
+    "gain20": 96.98,
     "name": "三未信安",
-    "pctToday": -1.13,
-    "price": 45.63,
+    "pctToday": -1.19,
+    "price": 45.6,
     "rank": 9,
     "reason": {
      "date": "2026-11-30 09:55:28",
@@ -910,46 +910,46 @@
   ],
   "indices": [
    {
-    "amountYi": 6702,
+    "amountYi": 6717,
     "name": "上证指数",
-    "pct": 0.68,
-    "price": 3659.718
+    "pct": 0.65,
+    "price": 3658.841
    },
    {
-    "amountYi": 7244,
+    "amountYi": 7259,
     "name": "深证成指",
-    "pct": 1.28,
-    "price": 10804.052
+    "pct": 1.22,
+    "price": 10797.318
    },
    {
-    "amountYi": 3344,
+    "amountYi": 3351,
     "name": "创业板指",
-    "pct": 1.69,
-    "price": 2343.252
+    "pct": 1.61,
+    "price": 2341.464
    },
    {
-    "amountYi": 3599,
+    "amountYi": 3609,
     "name": "沪深300",
-    "pct": 0.74,
-    "price": 4025.2253
+    "pct": 0.72,
+    "price": 4024.5053
    }
   ],
   "losers": [
    {
-    "amountYi": 2.43,
+    "amountYi": 2.45,
     "code": "300123",
     "name": "ST亚光",
-    "pct": -19.15,
-    "price": 2.87,
-    "turnover": 7.64565
+    "pct": -18.87,
+    "price": 2.88,
+    "turnover": 7.71023
    },
    {
     "amountYi": 0.47,
     "code": "688066",
     "name": "*ST航图",
-    "pct": -11.74,
-    "price": 2.18,
-    "turnover": 6.81906
+    "pct": -12.15,
+    "price": 2.17,
+    "turnover": 6.84064
    },
    {
     "amountYi": 0.03,
@@ -957,7 +957,7 @@
     "name": "*ST瑞茂",
     "pct": -10.39,
     "price": 0.69,
-    "turnover": 0.44269
+    "turnover": 0.4427
    },
    {
     "amountYi": 0.01,
@@ -965,15 +965,15 @@
     "name": "*ST东珠",
     "pct": -10.29,
     "price": 0.61,
-    "turnover": 0.3078
+    "turnover": 0.30785
    },
    {
-    "amountYi": 4.78,
+    "amountYi": 4.79,
     "code": "001255",
     "name": "博菲电气",
     "pct": -10,
     "price": 27.62,
-    "turnover": 21.37415
+    "turnover": 21.38166
    },
    {
     "amountYi": 0.07,
@@ -981,7 +981,7 @@
     "name": "*ST亿晶",
     "pct": -10,
     "price": 0.81,
-    "turnover": 0.71146
+    "turnover": 0.71149
    },
    {
     "amountYi": 0.39,
@@ -989,7 +989,7 @@
     "name": "*ST发展",
     "pct": -10,
     "price": 0.99,
-    "turnover": 3.59476
+    "turnover": 3.59579
    },
    {
     "amountYi": 0.02,
@@ -997,39 +997,39 @@
     "name": "ST国晟",
     "pct": -9.93,
     "price": 4.08,
-    "turnover": 0.088
+    "turnover": 0.08801
    },
    {
     "amountYi": 5.99,
     "code": "603038",
     "name": "华立股份",
-    "pct": -8.54,
-    "price": 13.93,
-    "turnover": 16.03576
+    "pct": -8.47,
+    "price": 13.94,
+    "turnover": 16.0499
    },
    {
-    "amountYi": 4.39,
+    "amountYi": 4.4,
     "code": "300461",
     "name": "田中精机",
-    "pct": -7.39,
-    "price": 39.59,
-    "turnover": 7.46192
+    "pct": -7.46,
+    "price": 39.56,
+    "turnover": 7.47574
    },
    {
-    "amountYi": 5.54,
+    "amountYi": 5.55,
     "code": "603270",
     "name": "金帝股份",
-    "pct": -7.17,
-    "price": 29.91,
-    "turnover": 17.23445
+    "pct": -7.08,
+    "price": 29.94,
+    "turnover": 17.25798
    },
    {
-    "amountYi": 5.45,
+    "amountYi": 5.46,
     "code": "002331",
     "name": "皖通科技",
-    "pct": -6.95,
-    "price": 7.5,
-    "turnover": 18.36528
+    "pct": -6.82,
+    "price": 7.51,
+    "turnover": 18.39533
    },
    {
     "amountYi": 0.22,
@@ -1037,27 +1037,27 @@
     "name": "*ST九鼎",
     "pct": -6.79,
     "price": 6.45,
-    "turnover": 0.78059
+    "turnover": 0.7807
    },
    {
-    "amountYi": 4.1,
-    "code": "002286",
-    "name": "保龄宝",
-    "pct": -6.28,
-    "price": 8.5,
-    "turnover": 13.27014
+    "amountYi": 12.62,
+    "code": "000536",
+    "name": "华映科技",
+    "pct": -6.19,
+    "price": 3.79,
+    "turnover": 12.06219
    },
    {
-    "amountYi": 1.2,
+    "amountYi": 1.21,
     "code": "300044",
     "name": "*ST赛为",
     "pct": -6.01,
     "price": 1.25,
-    "turnover": 12.98396
+    "turnover": 13.02301
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-10T06:01:59.118Z",
+   "checkedAt": "2026-12-10T06:03:01.972Z",
    "checks": [
     {
      "detail": "旅游及景 涨停 5 家",
@@ -1078,7 +1078,7 @@
      "passed": true
     },
     {
-     "detail": "上证 +0.68% · 沪深300 +0.74% · 上涨 4607 家 / 下跌 849 家",
+     "detail": "上证 +0.65% · 沪深300 +0.72% · 上涨 4558 家 / 下跌 880 家",
      "key": "resonance",
      "label": "指数共振（指数不跌或上涨家数占优）",
      "passed": true
@@ -1089,9 +1089,9 @@
    "leaderLb": 2,
    "leaderName": "峨眉山Ａ",
    "resonance": [
-    "上证指数不跌（+0.68%）",
-    "沪深300 不跌（+0.74%）",
-    "上涨家数 4607 多于下跌家数 849"
+    "上证指数不跌（+0.65%）",
+    "沪深300 不跌（+0.72%）",
+    "上涨家数 4558 多于下跌家数 880"
    ],
    "sectorName": "旅游及景",
    "sectorZt": 5,
@@ -1279,7 +1279,7 @@
       "name": "诚邦股份",
       "pct": 9.97,
       "sealTime": "09:30",
-      "theme": "半导体"
+      "theme": "半导体存储+企业级SSD+嵌入式存储扩产"
      }
     ]
    },
@@ -1336,7 +1336,7 @@
    }
   ],
   "tradeDate": "2026-12-10",
-  "upCount": 4607,
+  "upCount": 4558,
   "watchQuotes": [],
   "zbCount": 35,
   "ztCount": 53
