@@ -306,8 +306,82 @@
     return { list: picked, totalSeal: total, sectors: sectors, topSector: sectors[0] || null };
   }
 
+  /* ---------- 空间数据 → 页面视图模型 ----------
+     网站自 2026-12-10 起不再自行拉行情计算，改为渲染 Muse「炒股情绪空间」
+     导出的 data.json（export_data.py 从空间 getState 生成），保证与空间一模一样。
+     这里只做字段整理与简单算术（占比/炸板率/成交额合计），不做任何重新判定：
+     阶段、效应、风险标记、推演、原因等结论全部直接取空间已存的结论字段。 */
+  function buildViewModel(data) {
+    if (!data || !data.day) return null;
+    var day = data.day;
+    var a = day.analysis || {};
+    var zt = day.ztCount || 0, zb = day.zbCount || 0;
+    var up = day.upCount, down = day.downCount;
+    var idx = (day.indices || []).map(function (q) {
+      return { name: q.name, price: q.price, pct: q.pct, amountYi: q.amountYi };
+    });
+    var amountTotal = null;
+    idx.forEach(function (q) {
+      if ((q.name === '上证指数' || q.name === '深证成指') && q.amountYi != null) {
+        amountTotal = (amountTotal || 0) + q.amountYi;
+      }
+    });
+    var flags = a.riskFlags || [];
+    var vmDay = {
+      date: day.date,
+      stage: day.userStage || day.suggestedStage || '-',
+      cycleLabel: a.cycleLabel || null,
+      ztCount: zt, dtCount: day.dtCount || 0, zbCount: zb,
+      brokenRatePct: (zt + zb) > 0 ? Math.round(zb / (zt + zb) * 100) : null,
+      maxLb: day.maxLb || 0,
+      leaderName: day.leaderName || null, leaderCode: day.leaderCode || null, leaderLb: day.leaderLb || null,
+      premiumPct: day.premiumPct != null ? day.premiumPct : null,
+      promotionRate: day.promotionRate != null ? day.promotionRate : null,
+      upCount: up, downCount: down,
+      upRatioPct: (up != null && down != null && (up + down) > 0) ? Math.round(up / (up + down) * 100) : null,
+      indices: idx, amountTotalYi: amountTotal,
+      suggestionBasis: day.suggestionBasis || [],
+      profitLevel: a.profitLevel || null, profitBasis: a.profitBasis || [],
+      lossLevel: a.lossLevel || null, lossBasis: a.lossBasis || [],
+      capitalGuess: a.capitalGuess || null, capitalBasis: a.capitalBasis || [],
+      mainlineNote: a.mainlineNote || day.mainlineNote || null,
+      predictionText: a.predictionText || null, predictionBasis: a.predictionBasis || [],
+      watchPoints: a.watchPoints || [],
+      riskFlags: flags,
+      riskHitCount: flags.filter(function (f) { return f.hit; }).length,
+      dtRepair: a.dtRepair || null,
+      nearMark: a.nearMark || null, midMark: a.midMark || null, farMark: a.farMark || null,
+      ladder: (day.ladder || []).slice().sort(function (x, y) { return y.boards - x.boards; }),
+      sectors: day.sectors || [],
+      earliest: day.earliest || [],
+      stimulus: day.stimulus || [],
+      news: day.news || []
+    };
+    var w = data.watch || null;
+    var vmWatch = null;
+    if (w) {
+      vmWatch = {
+        capturedAt: w.capturedAt || null, tradeDate: w.tradeDate || null,
+        ztCount: w.ztCount, dtCount: w.dtCount, zbCount: w.zbCount,
+        upCount: w.upCount, downCount: w.downCount,
+        indices: w.indices || [], earliest: w.earliest || [],
+        gainers: w.gainers || [], losers: w.losers || [],
+        gainers20: w.gainers20 || [], sectors: w.sectors || [],
+        stimulus: w.stimulus || [], news: w.news || [],
+        mainline: w.mainline || null
+      };
+    }
+    return {
+      syncedAt: data.syncedAt || null,
+      day: vmDay,
+      watch: vmWatch,
+      auction: { date: data.auctionDate || null, seals: data.auctionSeals || [] },
+      review: data.review || null
+    };
+  }
+
   var api = {
-    fmtFbt: fmtFbt, analyzeDay: analyzeDay,
+    fmtFbt: fmtFbt, analyzeDay: analyzeDay, buildViewModel: buildViewModel,
     classifyDrivers: classifyDrivers, resolveGainerReason: resolveGainerReason,
     matchStimulus: matchStimulus, DRIVER_RULES: DRIVER_RULES,
     sealFromBook: sealFromBook, sealFromAuctionBook: sealFromAuctionBook, sealFromPool: sealFromPool, parseTencentQuote: parseTencentQuote,
