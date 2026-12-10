@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-10T04:49:11.987437Z",
+ "syncedAt": "2026-12-10T04:50:38.781617Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -545,7 +545,7 @@
   "updatedAt": "2026-12-10T02:56:47.108Z"
  },
  "watch": {
-  "capturedAt": "2026-12-10T04:48:01.671Z",
+  "capturedAt": "2026-12-10T04:50:09.394Z",
   "downCount": 388,
   "dtCount": 1,
   "earliest": [
@@ -834,7 +834,7 @@
     },
     "reasonCaliber": 3,
     "sector": "IT服务Ⅱ",
-    "themeTag": null
+    "themeTag": "华为昇腾+存储设备集采+算力服务+网络安全"
    },
    {
     "code": "002197",
@@ -1057,7 +1057,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-10T04:47:59.076Z",
+   "checkedAt": "2026-12-10T04:50:01.257Z",
    "checks": [
     {
      "detail": "半导体 涨停 7 家",
@@ -1100,6 +1100,21 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-10 12:47:22",
+    "title": "皖通科技等成立新能源科技公司 含云计算相关业务",
+    "url": "https://finance.eastmoney.com/a/202612103952175011.html"
+   },
+   {
+    "time": "2026-12-10 12:46:45",
+    "title": "Piper Sandler将Adobe目标价从250美元下调至230美元",
+    "url": "https://finance.eastmoney.com/a/202612103952175139.html"
+   },
+   {
+    "time": "2026-12-10 12:44:46",
+    "title": "特斯拉Robotaxi称 迈阿密Cybercab乘车服务于美东时间上午11点开始",
+    "url": "https://finance.eastmoney.com/a/202612103952174953.html"
+   },
    {
     "time": "2026-12-10 12:39:00",
     "title": "主动权益基金年内最高收益率突破90%",
@@ -1159,21 +1174,6 @@
     "time": "2026-12-10 12:09:52",
     "title": "加拿大对原产于或进口自中国的钢货架作出双反终裁",
     "url": "https://finance.eastmoney.com/a/202612103952170774.html"
-   },
-   {
-    "time": "2026-12-10 12:05:52",
-    "title": "边界智控与追梦空天、天翎科签署战略合作意向协议",
-    "url": "https://finance.eastmoney.com/a/202612103952169497.html"
-   },
-   {
-    "time": "2026-12-10 12:05:37",
-    "title": "12月10日午间新闻精选",
-    "url": "https://finance.eastmoney.com/a/202612103952169572.html"
-   },
-   {
-    "time": "2026-12-10 12:03:52",
-    "title": "国雄资本拟扩大美股AI投资 目前相关投资占比约25%",
-    "url": "https://finance.eastmoney.com/a/202612103952168661.html"
    }
   ],
   "sectors": [
@@ -1262,7 +1262,7 @@
       "name": "西安饮食",
       "pct": 10.07,
       "sealTime": "09:31",
-      "theme": "酒店餐饮"
+      "theme": "餐饮+资产出售+中华老字号+国企改革"
      }
     ]
    },
