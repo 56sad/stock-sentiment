@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-10T04:25:11.709769Z",
+ "syncedAt": "2026-12-10T04:26:05.770785Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -545,7 +545,7 @@
   "updatedAt": "2026-12-10T02:56:47.108Z"
  },
  "watch": {
-  "capturedAt": "2026-12-10T04:24:06.619Z",
+  "capturedAt": "2026-12-10T04:25:07.972Z",
   "downCount": 388,
   "dtCount": 1,
   "earliest": [
@@ -1057,7 +1057,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-10T04:24:04.845Z",
+   "checkedAt": "2026-12-10T04:24:58.184Z",
    "checks": [
     {
      "detail": "半导体 涨停 7 家",
@@ -1100,6 +1100,11 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-10 12:19:26",
+    "title": "12日起中东部大范围雨雪冰冻上线 雪线或将跨过长江抵达湖南",
+    "url": "https://finance.eastmoney.com/a/202612103952172751.html"
+   },
    {
     "time": "2026-12-10 12:19:26",
     "title": "电科思仪：量子计算方向相关产品以科研机构定制为主 营收占比极小",
@@ -1169,11 +1174,6 @@
     "time": "2026-12-10 11:58:52",
     "title": "申万宏源、润置控股等在青岛成立商业投资合伙企业",
     "url": "https://finance.eastmoney.com/a/202612103952164353.html"
-   },
-   {
-    "time": "2026-12-10 11:57:00",
-    "title": "广东惠州：“十五五”时期全力发展人工智能与机器人制造产业 推动工业机器人、服务机器人产量稳步提高",
-    "url": "https://finance.eastmoney.com/a/202612103952164282.html"
    }
   ],
   "sectors": [
@@ -1279,7 +1279,7 @@
       "name": "诚邦股份",
       "pct": 9.97,
       "sealTime": "09:30",
-      "theme": "半导体存储+企业级SSD+嵌入式存储扩产"
+      "theme": "半导体"
      }
     ]
    },
