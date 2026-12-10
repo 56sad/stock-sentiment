@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-10T03:52:16.995769Z",
+ "syncedAt": "2026-12-10T03:53:08.432849Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -545,7 +545,7 @@
   "updatedAt": "2026-12-10T02:56:47.108Z"
  },
  "watch": {
-  "capturedAt": "2026-12-10T03:51:05.851Z",
+  "capturedAt": "2026-12-10T03:52:05.014Z",
   "downCount": 388,
   "dtCount": 1,
   "earliest": [
@@ -834,7 +834,7 @@
     },
     "reasonCaliber": 3,
     "sector": "IT服务Ⅱ",
-    "themeTag": null
+    "themeTag": "华为昇腾+存储设备集采+算力服务+网络安全"
    },
    {
     "code": "002197",
@@ -1057,7 +1057,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-10T03:50:59.340Z",
+   "checkedAt": "2026-12-10T03:51:59.038Z",
    "checks": [
     {
      "detail": "半导体 涨停 7 家",
@@ -1101,9 +1101,29 @@
   },
   "news": [
    {
+    "time": "2026-12-10 11:49:32",
+    "title": "豆包教师工作台升级 可个性化批改和出题",
+    "url": "https://finance.eastmoney.com/a/202612103952163827.html"
+   },
+   {
+    "time": "2026-12-10 11:49:32",
+    "title": "小红书内测社交新产品PhaseNow",
+    "url": "https://finance.eastmoney.com/a/202612103952163796.html"
+   },
+   {
     "time": "2026-12-10 11:47:00",
     "title": "百曜科技与华大智造达成战略合作 共建细胞大模型多组学扰动数据生产平台",
     "url": "https://finance.eastmoney.com/a/202612103952163270.html"
+   },
+   {
+    "time": "2026-12-10 11:46:28",
+    "title": "宇树科技王兴兴：具身智能“GPT时刻”基本接近临界点",
+    "url": "https://finance.eastmoney.com/a/202612103952163561.html"
+   },
+   {
+    "time": "2026-12-10 11:46:28",
+    "title": "宇树科技王兴兴：个人非常看好太空算力",
+    "url": "https://finance.eastmoney.com/a/202612103952163451.html"
    },
    {
     "time": "2026-12-10 11:43:11",
@@ -1154,26 +1174,6 @@
     "time": "2026-12-10 11:28:53",
     "title": "日本一客机机舱内疑似出现烟雾 紧急降落仙台机场",
     "url": "https://finance.eastmoney.com/a/202612103952154618.html"
-   },
-   {
-    "time": "2026-12-10 11:28:42",
-    "title": "博通CFO：公司审慎地向两家客户提供供应商融资 实际需兜底的金额微乎其微",
-    "url": "https://finance.eastmoney.com/a/202612103952154395.html"
-   },
-   {
-    "time": "2026-12-10 11:27:22",
-    "title": "外国企业对特定二次电池及其下游产品和组件提起337调查申请",
-    "url": "https://finance.eastmoney.com/a/202612103952154296.html"
-   },
-   {
-    "time": "2026-12-10 11:26:59",
-    "title": "国家体育总局印发《奥运争光计划纲要（2026-2035年）》",
-    "url": "https://finance.eastmoney.com/a/202612103952154184.html"
-   },
-   {
-    "time": "2026-12-10 11:24:00",
-    "title": "豪威集团：机器人视觉为图像传感器业务重点拓展方向之一",
-    "url": "https://finance.eastmoney.com/a/202612103952153828.html"
    }
   ],
   "sectors": [
@@ -1262,7 +1262,7 @@
       "name": "西安饮食",
       "pct": 10.07,
       "sealTime": "09:31",
-      "theme": "酒店餐饮"
+      "theme": "餐饮+资产出售+中华老字号+国企改革"
      }
     ]
    },
@@ -1279,7 +1279,7 @@
       "name": "诚邦股份",
       "pct": 9.97,
       "sealTime": "09:30",
-      "theme": "半导体"
+      "theme": "半导体存储+企业级SSD+嵌入式存储扩产"
      }
     ]
    },
