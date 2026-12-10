@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-10T04:52:55.523234Z",
+ "syncedAt": "2026-12-10T04:55:16.187488Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -545,7 +545,7 @@
   "updatedAt": "2026-12-10T02:56:47.108Z"
  },
  "watch": {
-  "capturedAt": "2026-12-10T04:52:04.878Z",
+  "capturedAt": "2026-12-10T04:54:12.055Z",
   "downCount": 388,
   "dtCount": 1,
   "earliest": [
@@ -1057,7 +1057,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-10T04:52:01.235Z",
+   "checkedAt": "2026-12-10T04:54:00.214Z",
    "checks": [
     {
      "detail": "半导体 涨停 7 家",
@@ -1100,6 +1100,11 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-10 12:52:22",
+    "title": "《中国RISC-V产业发展研究报告（2026）》发布 RSIC-V正迈向可规模部署",
+    "url": "https://finance.eastmoney.com/a/202612103952175239.html"
+   },
    {
     "time": "2026-12-10 12:47:22",
     "title": "皖通科技等成立新能源科技公司 含云计算相关业务",
@@ -1169,11 +1174,6 @@
     "time": "2026-12-10 12:10:25",
     "title": "港股午评：恒生指数跌0.02% 恒生科技指数涨1.35%",
     "url": "https://finance.eastmoney.com/a/202612103952170647.html"
-   },
-   {
-    "time": "2026-12-10 12:09:52",
-    "title": "加拿大对原产于或进口自中国的钢货架作出双反终裁",
-    "url": "https://finance.eastmoney.com/a/202612103952170774.html"
    }
   ],
   "sectors": [
@@ -1262,7 +1262,7 @@
       "name": "西安饮食",
       "pct": 10.07,
       "sealTime": "09:31",
-      "theme": "酒店餐饮"
+      "theme": "餐饮+资产出售+中华老字号+国企改革"
      }
     ]
    },
@@ -1279,7 +1279,7 @@
       "name": "诚邦股份",
       "pct": 9.97,
       "sealTime": "09:30",
-      "theme": "半导体存储+企业级SSD+嵌入式存储扩产"
+      "theme": "半导体"
      }
     ]
    },
