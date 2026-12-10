@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-10T04:58:50.109004Z",
+ "syncedAt": "2026-12-10T05:00:56.684423Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -545,7 +545,7 @@
   "updatedAt": "2026-12-10T02:56:47.108Z"
  },
  "watch": {
-  "capturedAt": "2026-12-10T04:57:00.018Z",
+  "capturedAt": "2026-12-10T04:59:22.124Z",
   "downCount": 388,
   "dtCount": 1,
   "earliest": [
@@ -1057,7 +1057,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-10T04:56:58.654Z",
+   "checkedAt": "2026-12-10T04:59:05.131Z",
    "checks": [
     {
      "detail": "半导体 涨停 7 家",
@@ -1100,6 +1100,11 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-10 12:55:44",
+    "title": "现货黄金从日内低点反弹至3800美元/盎司 日内下跌0.84%",
+    "url": "https://finance.eastmoney.com/a/202612103952175316.html"
+   },
    {
     "time": "2026-12-10 12:52:22",
     "title": "《中国RISC-V产业发展研究报告（2026）》发布 RSIC-V正迈向可规模部署",
@@ -1169,11 +1174,6 @@
     "time": "2026-12-10 12:14:19",
     "title": "阿里HappyWan发布公告：警惕来源不明的低价促销信息",
     "url": "https://finance.eastmoney.com/a/202612103952171657.html"
-   },
-   {
-    "time": "2026-12-10 12:10:25",
-    "title": "港股午评：恒生指数跌0.02% 恒生科技指数涨1.35%",
-    "url": "https://finance.eastmoney.com/a/202612103952170647.html"
    }
   ],
   "sectors": [
