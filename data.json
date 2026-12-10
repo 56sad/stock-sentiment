@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-10T04:24:11.625369Z",
+ "syncedAt": "2026-12-10T04:25:11.709769Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -545,7 +545,7 @@
   "updatedAt": "2026-12-10T02:56:47.108Z"
  },
  "watch": {
-  "capturedAt": "2026-12-10T04:22:08.416Z",
+  "capturedAt": "2026-12-10T04:24:06.619Z",
   "downCount": 388,
   "dtCount": 1,
   "earliest": [
@@ -1057,7 +1057,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-10T04:22:02.090Z",
+   "checkedAt": "2026-12-10T04:24:04.845Z",
    "checks": [
     {
      "detail": "半导体 涨停 7 家",
@@ -1100,6 +1100,11 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-10 12:19:26",
+    "title": "电科思仪：量子计算方向相关产品以科研机构定制为主 营收占比极小",
+    "url": "https://finance.eastmoney.com/a/202612103952172619.html"
+   },
    {
     "time": "2026-12-10 12:15:57",
     "title": "阿里达摩院首席科学家孟建熠：RISC-V 需要从“初级桌”走向“高级桌”",
@@ -1169,11 +1174,6 @@
     "time": "2026-12-10 11:57:00",
     "title": "广东惠州：“十五五”时期全力发展人工智能与机器人制造产业 推动工业机器人、服务机器人产量稳步提高",
     "url": "https://finance.eastmoney.com/a/202612103952164282.html"
-   },
-   {
-    "time": "2026-12-10 11:54:00",
-    "title": "电科思仪：在量子计算方向具有超导量子比特调控设备的研发和生产能力",
-    "url": "https://finance.eastmoney.com/a/202612103952164152.html"
    }
   ],
   "sectors": [
