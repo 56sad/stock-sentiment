@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-10T03:32:11.534591Z",
+ "syncedAt": "2026-12-10T03:33:04.751824Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -545,7 +545,7 @@
   "updatedAt": "2026-12-10T02:56:47.108Z"
  },
  "watch": {
-  "capturedAt": "2026-12-10T03:30:58.534Z",
+  "capturedAt": "2026-12-10T03:32:11.394Z",
   "downCount": 388,
   "dtCount": 1,
   "earliest": [
@@ -1057,7 +1057,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-10T03:30:57.180Z",
+   "checkedAt": "2026-12-10T03:31:58.763Z",
    "checks": [
     {
      "detail": "半导体 涨停 7 家",
@@ -1100,6 +1100,11 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-10 11:28:42",
+    "title": "博通CFO：公司审慎地向两家客户提供供应商融资 实际需兜底的金额微乎其微",
+    "url": "https://finance.eastmoney.com/a/202612103952154395.html"
+   },
    {
     "time": "2026-12-10 11:27:22",
     "title": "外国企业对特定二次电池及其下游产品和组件提起337调查申请",
@@ -1169,11 +1174,6 @@
     "time": "2026-12-10 11:12:50",
     "title": "沪深两市成交额突破1万亿 较上一日此时放量超1500亿",
     "url": "https://finance.eastmoney.com/a/202612103952148440.html"
-   },
-   {
-    "time": "2026-12-10 11:12:34",
-    "title": "博通CEO陈福阳：2027财年全年各个LPS机房建设正稳步推进 可以匹配我们的业绩预期",
-    "url": "https://finance.eastmoney.com/a/202612103952148596.html"
    }
   ],
   "sectors": [
@@ -1262,7 +1262,7 @@
       "name": "西安饮食",
       "pct": 10.07,
       "sealTime": "09:31",
-      "theme": "餐饮+资产出售+中华老字号+国企改革"
+      "theme": "酒店餐饮"
      }
     ]
    },
