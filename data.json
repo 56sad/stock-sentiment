@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-10T04:40:32.993039Z",
+ "syncedAt": "2026-12-10T04:41:40.896468Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -545,7 +545,7 @@
   "updatedAt": "2026-12-10T02:56:47.108Z"
  },
  "watch": {
-  "capturedAt": "2026-12-10T04:40:08.663Z",
+  "capturedAt": "2026-12-10T04:41:20.606Z",
   "downCount": 388,
   "dtCount": 1,
   "earliest": [
@@ -1057,7 +1057,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-10T04:39:58.771Z",
+   "checkedAt": "2026-12-10T04:41:02.951Z",
    "checks": [
     {
      "detail": "半导体 涨停 7 家",
@@ -1100,6 +1100,16 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-10 12:36:50",
+    "title": "据马来西亚棕榈油局MPOB 马来西亚11月棕榈油产量为1879567吨 环比减少12.73%",
+    "url": "https://finance.eastmoney.com/a/202612103952174724.html"
+   },
+   {
+    "time": "2026-12-10 12:35:00",
+    "title": "香港汇丰银行上调港元最优惠利率至5.125%",
+    "url": "https://finance.eastmoney.com/a/202612103952174648.html"
+   },
    {
     "time": "2026-12-10 12:34:00",
     "title": "张国华调研雄安新区6G产业发展情况并主持召开专题会",
@@ -1164,16 +1174,6 @@
     "time": "2026-12-10 12:03:52",
     "title": "珠海边检总站年查验量提前22天超去年全年",
     "url": "https://finance.eastmoney.com/a/202612103952168424.html"
-   },
-   {
-    "time": "2026-12-10 12:03:00",
-    "title": "威胜控股：附属公司中标巴西智能电表项目 合同金额约3.05亿元",
-    "url": "https://finance.eastmoney.com/a/202612103952169976.html"
-   },
-   {
-    "time": "2026-12-10 12:01:53",
-    "title": "青山纸业：20万吨竹浆技改项目已完成工程测试并进入验收阶段",
-    "url": "https://finance.eastmoney.com/a/202612103952168319.html"
    }
   ],
   "sectors": [
@@ -1279,7 +1279,7 @@
       "name": "诚邦股份",
       "pct": 9.97,
       "sealTime": "09:30",
-      "theme": "半导体存储+企业级SSD+嵌入式存储扩产"
+      "theme": "半导体"
      }
     ]
    },
