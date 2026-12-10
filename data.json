@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-10T04:01:09.986851Z",
+ "syncedAt": "2026-12-10T04:02:06.522027Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -545,7 +545,7 @@
   "updatedAt": "2026-12-10T02:56:47.108Z"
  },
  "watch": {
-  "capturedAt": "2026-12-10T03:59:59.018Z",
+  "capturedAt": "2026-12-10T04:01:03.141Z",
   "downCount": 388,
   "dtCount": 1,
   "earliest": [
@@ -834,7 +834,7 @@
     },
     "reasonCaliber": 3,
     "sector": "IT服务Ⅱ",
-    "themeTag": "华为昇腾+存储设备集采+算力服务+网络安全"
+    "themeTag": null
    },
    {
     "code": "002197",
@@ -1057,7 +1057,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-10T03:59:58.318Z",
+   "checkedAt": "2026-12-10T04:00:58.460Z",
    "checks": [
     {
      "detail": "半导体 涨停 7 家",
@@ -1100,6 +1100,16 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-10 11:58:52",
+    "title": "申万宏源、润置控股等在青岛成立商业投资合伙企业",
+    "url": "https://finance.eastmoney.com/a/202612103952164353.html"
+   },
+   {
+    "time": "2026-12-10 11:57:00",
+    "title": "广东惠州：“十五五”时期全力发展人工智能与机器人制造产业 推动工业机器人、服务机器人产量稳步提高",
+    "url": "https://finance.eastmoney.com/a/202612103952164282.html"
+   },
    {
     "time": "2026-12-10 11:54:00",
     "title": "电科思仪：在量子计算方向具有超导量子比特调控设备的研发和生产能力",
@@ -1164,16 +1174,6 @@
     "time": "2026-12-10 11:33:22",
     "title": "千问办公餐饮版上线",
     "url": "https://finance.eastmoney.com/a/202612103952156362.html"
-   },
-   {
-    "time": "2026-12-10 11:32:18",
-    "title": "国内期货主力合约多数上涨 棕榈油涨超2%",
-    "url": "https://finance.eastmoney.com/a/202612103952156270.html"
-   },
-   {
-    "time": "2026-12-10 11:31:22",
-    "title": "刘译阳：全球光伏贸易壁垒持续升级 保护工具向产业链上游延伸",
-    "url": "https://finance.eastmoney.com/a/202612103952156120.html"
    }
   ],
   "sectors": [
@@ -1262,7 +1262,7 @@
       "name": "西安饮食",
       "pct": 10.07,
       "sealTime": "09:31",
-      "theme": "餐饮+资产出售+中华老字号+国企改革"
+      "theme": "酒店餐饮"
      }
     ]
    },
