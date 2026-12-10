@@ -2,7 +2,8 @@
    不再自行拉行情计算，保证网站数据与空间一模一样（阶段/计数/梯队/板块/消息刺激/
    20 日榜原因/竞价封单/复盘结论/风险标记全部取空间已存结论）。
    data.json 由同步任务（export_data.py）从空间 getState 导出并提交到本仓库，
-   页面每 60 秒重新拉取一次。读取失败时对应卡片显示「数据暂不可用」，不编造数字。
+   页面每 30 秒重新拉取一次（带时间戳参数 + cache: no-store 防 CDN 缓存）。
+   读取失败时保留上一次已渲染数据，对应卡片显示「数据暂不可用」，不编造数字。
    唯一例外：自选股盯盘是访客本地数据（localStorage + 实时行情），与空间互不覆盖。 */
 (function () {
 'use strict';
@@ -503,9 +504,9 @@ document.querySelectorAll('.tabbtn').forEach(function (btn) {
 });
 $('refreshBtn').addEventListener('click', loadAll);
 
-var countdown = 60, timer = null;
+var countdown = 30, timer = null;
 function startCountdown() {
-  countdown = 60;
+  countdown = 30;
   if (timer) clearInterval(timer);
   timer = setInterval(function () {
     countdown--;

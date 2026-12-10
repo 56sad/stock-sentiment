@@ -17,6 +17,7 @@
 空间的 watchlist（自选股）不在导出范围：网站自选股是访客浏览器本地数据，两边互不覆盖。
 """
 import json
+import os
 import pathlib
 import sys
 from datetime import datetime, timezone
@@ -64,7 +65,11 @@ def main() -> int:
         "auctionSeals": data.get("auctionSeals") or [],
     }
     text = json.dumps(out, ensure_ascii=False, indent=1)
-    out_path.write_text(text + "\n", encoding="utf-8")
+    # 原子写：先写同目录临时文件再 os.replace，避免写一半被打断时留下损坏的 data.json
+    # 覆盖线上好数据；校验已在上方完成（数据缺失/不完整时在写盘前就 return 1，不动旧文件）。
+    tmp_path = out_path.with_name(out_path.name + ".tmp")
+    tmp_path.write_text(text + "\n", encoding="utf-8")
+    os.replace(tmp_path, out_path)
 
     seals = out["auctionSeals"]
     slots = ",".join(
