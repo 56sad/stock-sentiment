@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-10T04:36:14.135244Z",
+ "syncedAt": "2026-12-10T04:37:25.500855Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -545,7 +545,7 @@
   "updatedAt": "2026-12-10T02:56:47.108Z"
  },
  "watch": {
-  "capturedAt": "2026-12-10T04:34:59.049Z",
+  "capturedAt": "2026-12-10T04:37:04.579Z",
   "downCount": 388,
   "dtCount": 1,
   "earliest": [
@@ -1057,7 +1057,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-10T04:34:58.241Z",
+   "checkedAt": "2026-12-10T04:36:58.184Z",
    "checks": [
     {
      "detail": "半导体 涨停 7 家",
@@ -1100,6 +1100,11 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-10 12:34:00",
+    "title": "张国华调研雄安新区6G产业发展情况并主持召开专题会",
+    "url": "https://finance.eastmoney.com/a/202612103952174577.html"
+   },
    {
     "time": "2026-12-10 12:28:21",
     "title": "中银香港上调港元最优惠贷款利率至5.125%",
@@ -1169,11 +1174,6 @@
     "time": "2026-12-10 12:01:53",
     "title": "青山纸业：20万吨竹浆技改项目已完成工程测试并进入验收阶段",
     "url": "https://finance.eastmoney.com/a/202612103952168319.html"
-   },
-   {
-    "time": "2026-12-10 12:01:11",
-    "title": "巴克莱预计美联储将在2027年3月再加息25个基点",
-    "url": "https://finance.eastmoney.com/a/202612103952168840.html"
    }
   ],
   "sectors": [
@@ -1279,7 +1279,7 @@
       "name": "诚邦股份",
       "pct": 9.97,
       "sealTime": "09:30",
-      "theme": "半导体存储+企业级SSD+嵌入式存储扩产"
+      "theme": "半导体"
      }
     ]
    },
