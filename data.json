@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-10T03:45:07.859627Z",
+ "syncedAt": "2026-12-10T03:46:09.901819Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -545,7 +545,7 @@
   "updatedAt": "2026-12-10T02:56:47.108Z"
  },
  "watch": {
-  "capturedAt": "2026-12-10T03:44:00.090Z",
+  "capturedAt": "2026-12-10T03:45:13.444Z",
   "downCount": 388,
   "dtCount": 1,
   "earliest": [
@@ -1057,7 +1057,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-10T03:43:58.798Z",
+   "checkedAt": "2026-12-10T03:45:03.980Z",
    "checks": [
     {
      "detail": "半导体 涨停 7 家",
@@ -1100,6 +1100,11 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-10 11:41:58",
+    "title": "全球单月平均气温首次较工业化前高出2摄氏度",
+    "url": "https://finance.eastmoney.com/a/202612103952160635.html"
+   },
    {
     "time": "2026-12-10 11:37:59",
     "title": "博通CEO陈福阳：2027财年大量LPS机房配套基本已经锁定 不会发生大规模延误",
@@ -1169,11 +1174,6 @@
     "time": "2026-12-10 11:19:22",
     "title": "马斯克一周四次为梁杰财发声",
     "url": "https://finance.eastmoney.com/a/202612103952149068.html"
-   },
-   {
-    "time": "2026-12-10 11:19:00",
-    "title": "豪威集团：5000万像素及以上产品手机市场收入占比超70%",
-    "url": "https://finance.eastmoney.com/a/202612103952150084.html"
    }
   ],
   "sectors": [
@@ -1262,7 +1262,7 @@
       "name": "西安饮食",
       "pct": 10.07,
       "sealTime": "09:31",
-      "theme": "餐饮+资产出售+中华老字号+国企改革"
+      "theme": "酒店餐饮"
      }
     ]
    },
@@ -1279,7 +1279,7 @@
       "name": "诚邦股份",
       "pct": 9.97,
       "sealTime": "09:30",
-      "theme": "半导体"
+      "theme": "半导体存储+企业级SSD+嵌入式存储扩产"
      }
     ]
    },
