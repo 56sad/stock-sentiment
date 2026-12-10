@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-10T03:36:04.378763Z",
+ "syncedAt": "2026-12-10T03:37:14.706350Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -545,7 +545,7 @@
   "updatedAt": "2026-12-10T02:56:47.108Z"
  },
  "watch": {
-  "capturedAt": "2026-12-10T03:35:06.030Z",
+  "capturedAt": "2026-12-10T03:36:08.626Z",
   "downCount": 388,
   "dtCount": 1,
   "earliest": [
@@ -1057,7 +1057,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-10T03:35:01.213Z",
+   "checkedAt": "2026-12-10T03:35:58.052Z",
    "checks": [
     {
      "detail": "半导体 涨停 7 家",
@@ -1100,6 +1100,21 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-10 11:33:22",
+    "title": "千问办公餐饮版上线",
+    "url": "https://finance.eastmoney.com/a/202612103952156362.html"
+   },
+   {
+    "time": "2026-12-10 11:32:18",
+    "title": "国内期货主力合约多数上涨 棕榈油涨超2%",
+    "url": "https://finance.eastmoney.com/a/202612103952156270.html"
+   },
+   {
+    "time": "2026-12-10 11:31:22",
+    "title": "刘译阳：全球光伏贸易壁垒持续升级 保护工具向产业链上游延伸",
+    "url": "https://finance.eastmoney.com/a/202612103952156120.html"
+   },
    {
     "time": "2026-12-10 11:28:53",
     "title": "日本一客机机舱内疑似出现烟雾 紧急降落仙台机场",
@@ -1159,21 +1174,6 @@
     "time": "2026-12-10 11:15:50",
     "title": "国际航协称伊朗战事致各航司累计多飞7330万公里",
     "url": "https://finance.eastmoney.com/a/202612103952148950.html"
-   },
-   {
-    "time": "2026-12-10 11:15:22",
-    "title": "戴安娜王妃“复仇礼服”以720万美元拍卖成交 刷新时装服装最高成交价",
-    "url": "https://finance.eastmoney.com/a/202612103952148664.html"
-   },
-   {
-    "time": "2026-12-10 11:14:11",
-    "title": "AI芯片需求再获验证，存储扩产预期升温，科创创业人工智能ETF永赢盘中涨超3%！",
-    "url": "https://finance.eastmoney.com/a/202612103952147314.html"
-   },
-   {
-    "time": "2026-12-10 11:13:22",
-    "title": "万达商管旗下梧州公司转让后完成更名",
-    "url": "https://finance.eastmoney.com/a/202612103952147046.html"
    }
   ],
   "sectors": [
@@ -1279,7 +1279,7 @@
       "name": "诚邦股份",
       "pct": 9.97,
       "sealTime": "09:30",
-      "theme": "半导体"
+      "theme": "半导体存储+企业级SSD+嵌入式存储扩产"
      }
     ]
    },
