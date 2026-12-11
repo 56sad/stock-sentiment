@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-11T04:07:53.522917Z",
+ "syncedAt": "2026-12-11T04:08:52.548904Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -453,7 +453,7 @@
   "updatedAt": "2026-12-11T01:35:29.084Z"
  },
  "watch": {
-  "capturedAt": "2026-12-11T04:07:04.955Z",
+  "capturedAt": "2026-12-11T04:08:11.353Z",
   "downCount": null,
   "dtCount": 6,
   "earliest": [
@@ -958,7 +958,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-11T04:06:59.588Z",
+   "checkedAt": "2026-12-11T04:07:59.963Z",
    "checks": [
     {
      "detail": "电力 涨停 4 家",
@@ -1177,6 +1177,23 @@
       "pct": 9.99,
       "sealTime": "09:25",
       "theme": "综艺+冰雪旅游+乐山机场通航+文旅产业"
+     }
+    ]
+   },
+   {
+    "newsSource": "东方财富网",
+    "newsSummary": "消息面上，IBM周四表示，预计十年内量子业务潜在年收入将达到300亿美元。",
+    "newsTime": "2026-12-11 11:59:48",
+    "newsTitle": "【涨停直击】行业潜力巨大！东信和平走出7天4板",
+    "newsUrl": "https://finance.eastmoney.com/a/202612113953328481.html",
+    "stocks": [
+     {
+      "boards": "3 连板",
+      "code": "002017",
+      "name": "东信和平",
+      "pct": 10,
+      "sealTime": "09:40",
+      "theme": "后量子密码+数字身份安全+央企"
      }
     ]
    },
