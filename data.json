@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-11T01:17:55.021716Z",
+ "syncedAt": "2026-12-11T01:18:53.864483Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -708,6 +708,131 @@
    },
    "totalCount": 10,
    "totalSealYi": 23.97
+  },
+  {
+   "capturedAt": "2026-12-11T01:18:13.257Z",
+   "date": "2026-12-11",
+   "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，腾讯行情）；ST 股（5% 涨停）与北交所不在竞价扫描口径内，09:25 起以涨停池口径为准",
+   "sectorRanking": [
+    {
+     "count": 1,
+     "name": "酒店餐饮",
+     "totalSealYi": 8.54
+    },
+    {
+     "count": 1,
+     "name": "医疗器械",
+     "totalSealYi": 6.43
+    },
+    {
+     "count": 1,
+     "name": "旅游及景区",
+     "totalSealYi": 5.92
+    },
+    {
+     "count": 1,
+     "name": "塑料",
+     "totalSealYi": 3.78
+    },
+    {
+     "count": 1,
+     "name": "普钢",
+     "totalSealYi": 2.45
+    },
+    {
+     "count": 1,
+     "name": "工程机械",
+     "totalSealYi": 1.74
+    },
+    {
+     "count": 1,
+     "name": "电机",
+     "totalSealYi": 1.35
+    }
+   ],
+   "slot": "0920",
+   "slotLabel": "09:20",
+   "source": "auction-scan",
+   "stocks": [
+    {
+     "boards": null,
+     "code": "000721",
+     "name": "西安饮食",
+     "pct": 9.99,
+     "price": 9.14,
+     "sealTime": null,
+     "sealYi": 8.54,
+     "sector": "酒店餐饮"
+    },
+    {
+     "boards": null,
+     "code": "002432",
+     "name": "九安医疗",
+     "pct": 10,
+     "price": 55.01,
+     "sealTime": null,
+     "sealYi": 6.43,
+     "sector": "医疗器械"
+    },
+    {
+     "boards": null,
+     "code": "000888",
+     "name": "峨眉山Ａ",
+     "pct": 9.99,
+     "price": 14.42,
+     "sealTime": null,
+     "sealYi": 5.92,
+     "sector": "旅游及景区"
+    },
+    {
+     "boards": null,
+     "code": "001255",
+     "name": "博菲电气",
+     "pct": 9.99,
+     "price": 30.38,
+     "sealTime": null,
+     "sealYi": 3.78,
+     "sector": "塑料"
+    },
+    {
+     "boards": null,
+     "code": "600126",
+     "name": "杭钢股份",
+     "pct": 10.04,
+     "price": 5.92,
+     "sealTime": null,
+     "sealYi": 2.45,
+     "sector": "普钢"
+    },
+    {
+     "boards": null,
+     "code": "002685",
+     "name": "华东重机",
+     "pct": 10.05,
+     "price": 10.29,
+     "sealTime": null,
+     "sealYi": 1.74,
+     "sector": "工程机械"
+    },
+    {
+     "boards": null,
+     "code": "603370",
+     "name": "华新精科",
+     "pct": 10.01,
+     "price": 30.23,
+     "sealTime": null,
+     "sealYi": 1.35,
+     "sector": "电机"
+    }
+   ],
+   "thresholdYi": 1,
+   "topSector": {
+    "count": 1,
+    "name": "酒店餐饮",
+    "totalSealYi": 8.54
+   },
+   "totalCount": 7,
+   "totalSealYi": 30.21
   }
  ]
 }
