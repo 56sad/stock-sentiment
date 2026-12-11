@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-11T01:26:55.484534Z",
+ "syncedAt": "2026-12-11T01:27:53.417732Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -245,7 +245,7 @@
   "updatedAt": "2026-12-11T01:14:42.152Z"
  },
  "watch": {
-  "capturedAt": "2026-12-11T01:26:06.342Z",
+  "capturedAt": "2026-12-11T01:27:08.194Z",
   "downCount": null,
   "dtCount": 1,
   "earliest": [
@@ -276,7 +276,7 @@
     "amountYi": 0.08,
     "code": "920113",
     "name": "N邦泽",
-    "pct": 45.14,
+    "pct": 45.88,
     "price": 47.44,
     "turnover": 1.93658
    },
@@ -284,7 +284,7 @@
     "amountYi": 0.11,
     "code": "300577",
     "name": "开润股份",
-    "pct": 10.06,
+    "pct": 10.25,
     "price": 22.58,
     "turnover": 0.34704
    },
@@ -295,6 +295,22 @@
     "pct": 10.01,
     "price": 9.67,
     "turnover": 1.27692
+   },
+   {
+    "amountYi": 0.6,
+    "code": "603370",
+    "name": "华新精科",
+    "pct": 10.01,
+    "price": 30.23,
+    "turnover": 2.33986
+   },
+   {
+    "amountYi": 0.35,
+    "code": "003004",
+    "name": "声迅股份",
+    "pct": 10,
+    "price": 44.77,
+    "turnover": 1.15934
    },
    {
     "amountYi": 0.96,
@@ -313,26 +329,18 @@
     "turnover": 0.84087
    },
    {
-    "amountYi": 0.35,
-    "code": "003004",
-    "name": "声迅股份",
-    "pct": 9.98,
-    "price": 44.77,
-    "turnover": 1.15934
-   },
-   {
-    "amountYi": 0.6,
-    "code": "603370",
-    "name": "华新精科",
-    "pct": 9.97,
-    "price": 30.23,
-    "turnover": 2.33986
+    "amountYi": 0.13,
+    "code": "002162",
+    "name": "悦心健康",
+    "pct": 9.83,
+    "price": 3.8,
+    "turnover": 0.36722
    },
    {
     "amountYi": 0.72,
     "code": "002786",
     "name": "银宝山新",
-    "pct": 9.69,
+    "pct": 9.82,
     "price": 8.5,
     "turnover": 1.71359
    },
@@ -340,25 +348,25 @@
     "amountYi": 1.29,
     "code": "002432",
     "name": "九安医疗",
-    "pct": 9.6,
+    "pct": 9.7,
     "price": 54.86,
     "turnover": 0.50368
-   },
-   {
-    "amountYi": 0.13,
-    "code": "002162",
-    "name": "悦心健康",
-    "pct": 9.54,
-    "price": 3.8,
-    "turnover": 0.36722
    },
    {
     "amountYi": 0.24,
     "code": "600749",
     "name": "西藏旅游",
-    "pct": 9.06,
+    "pct": 9.22,
     "price": 14.1,
     "turnover": 0.75329
+   },
+   {
+    "amountYi": 0.24,
+    "code": "002623",
+    "name": "亚玛顿",
+    "pct": 9.19,
+    "price": 20.19,
+    "turnover": 0.61572
    },
    {
     "amountYi": 0.16,
@@ -372,7 +380,7 @@
     "amountYi": 0.54,
     "code": "002123",
     "name": "梦网科技",
-    "pct": 7.87,
+    "pct": 8,
     "price": 8.78,
     "turnover": 0.85499
    },
@@ -380,17 +388,9 @@
     "amountYi": 2.26,
     "code": "002685",
     "name": "华东重机",
-    "pct": 7.7,
+    "pct": 7.81,
     "price": 10.08,
     "turnover": 2.22448
-   },
-   {
-    "amountYi": 0.5,
-    "code": "000978",
-    "name": "桂林旅游",
-    "pct": 7.36,
-    "price": 7.3,
-    "turnover": 1.45964
    }
   ],
   "gainers20": [
@@ -588,12 +588,76 @@
   ],
   "losers": [
    {
+    "amountYi": 0,
+    "code": "600180",
+    "name": "*ST瑞茂",
+    "pct": -10.14,
+    "price": 0.62,
+    "turnover": 0.00254
+   },
+   {
+    "amountYi": 0.01,
+    "code": "000838",
+    "name": "*ST发展",
+    "pct": -10.1,
+    "price": 0.89,
+    "turnover": 0.09579
+   },
+   {
+    "amountYi": 0.01,
+    "code": "603778",
+    "name": "ST国晟",
+    "pct": -10.05,
+    "price": 3.67,
+    "turnover": 0.03806
+   },
+   {
+    "amountYi": 0.12,
+    "code": "001255",
+    "name": "博菲电气",
+    "pct": -9.99,
+    "price": 24.86,
+    "turnover": 0.646
+   },
+   {
     "amountYi": 0.06,
     "code": "920670",
     "name": "数字人",
     "pct": -9.93,
     "price": 11.15,
     "turnover": 0.9129
+   },
+   {
+    "amountYi": 0.04,
+    "code": "002630",
+    "name": "*ST华西",
+    "pct": -9.93,
+    "price": 1.36,
+    "turnover": 0.28221
+   },
+   {
+    "amountYi": 0.02,
+    "code": "600537",
+    "name": "*ST亿晶",
+    "pct": -9.88,
+    "price": 0.73,
+    "turnover": 0.18653
+   },
+   {
+    "amountYi": 0,
+    "code": "603359",
+    "name": "*ST东珠",
+    "pct": -9.84,
+    "price": 0.55,
+    "turnover": 0.04918
+   },
+   {
+    "amountYi": 0.11,
+    "code": "000826",
+    "name": "*ST启环",
+    "pct": -9.72,
+    "price": 0.65,
+    "turnover": 1.16215
    },
    {
     "amountYi": 0.3,
@@ -642,74 +706,10 @@
     "pct": -7.43,
     "price": 16.19,
     "turnover": 0.13866
-   },
-   {
-    "amountYi": 0.38,
-    "code": "000426",
-    "name": "兴业银锡",
-    "pct": -7.34,
-    "price": 20.7,
-    "turnover": 0.10273
-   },
-   {
-    "amountYi": 0.07,
-    "code": "002855",
-    "name": "捷荣技术",
-    "pct": -7.25,
-    "price": 13.3,
-    "turnover": 0.2176
-   },
-   {
-    "amountYi": 0.22,
-    "code": "000603",
-    "name": "盛达资源",
-    "pct": -7.12,
-    "price": 26.46,
-    "turnover": 0.12488
-   },
-   {
-    "amountYi": 0.03,
-    "code": "603838",
-    "name": "四通股份",
-    "pct": -7.07,
-    "price": 11.58,
-    "turnover": 0.08531
-   },
-   {
-    "amountYi": 0.14,
-    "code": "000506",
-    "name": "招金黄金",
-    "pct": -6.87,
-    "price": 13.98,
-    "turnover": 0.10971
-   },
-   {
-    "amountYi": 0.14,
-    "code": "920045",
-    "name": "蘅东光",
-    "pct": -6.73,
-    "price": 331,
-    "turnover": 0.15013
-   },
-   {
-    "amountYi": 0.04,
-    "code": "300991",
-    "name": "创益通",
-    "pct": -6.49,
-    "price": 25.22,
-    "turnover": 0.16005
-   },
-   {
-    "amountYi": 0.74,
-    "code": "301661",
-    "name": "C猎奇",
-    "pct": -6.48,
-    "price": 438.24,
-    "turnover": 1.83919
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-11T01:25:57.981Z",
+   "checkedAt": "2026-12-11T01:26:55.143Z",
    "checks": [
     {
      "detail": "酒店餐饮 涨停 1 家",
@@ -748,6 +748,21 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-11 09:23:40",
+    "title": "ETF两市融资融券余额1275.25亿元 增加20.65亿元",
+    "url": "https://finance.eastmoney.com/a/202612113953241842.html"
+   },
+   {
+    "time": "2026-12-11 09:23:26",
+    "title": "澳大利亚标普/ASX 200指数下跌2% 至8914.10点",
+    "url": "https://finance.eastmoney.com/a/202612113953241964.html"
+   },
+   {
+    "time": "2026-12-11 09:23:23",
+    "title": "港股光通信股走低 东山精密跌超5%",
+    "url": "https://finance.eastmoney.com/a/202612113953241751.html"
+   },
    {
     "time": "2026-12-11 09:22:00",
     "title": "大普微：公司PCIe 6.0主控芯片及企业级SSD产品研发迭代稳步推进",
@@ -807,21 +822,6 @@
     "time": "2026-12-11 09:07:25",
     "title": "富时中国A50指数期货跌幅扩大至1%",
     "url": "https://finance.eastmoney.com/a/202612113953175551.html"
-   },
-   {
-    "time": "2026-12-11 09:05:43",
-    "title": "正泰集团持股浙民投等成立企管合伙企业",
-    "url": "https://finance.eastmoney.com/a/202612113953143975.html"
-   },
-   {
-    "time": "2026-12-11 09:04:39",
-    "title": "布伦特原油期货下跌1.05% 至每桶89.23美元",
-    "url": "https://finance.eastmoney.com/a/202612113953142690.html"
-   },
-   {
-    "time": "2026-12-11 09:03:53",
-    "title": "A股多个指数样本调整 新经济权重抬升",
-    "url": "https://finance.eastmoney.com/a/202612113953140674.html"
    }
   ],
   "sectors": [
