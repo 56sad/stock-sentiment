@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-11T01:25:04.438059Z",
+ "syncedAt": "2026-12-11T01:25:57.788438Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -775,69 +775,54 @@
    "totalSealYi": 11.09
   },
   {
-   "capturedAt": "2026-12-11T01:24:33.954Z",
+   "capturedAt": "2026-12-11T01:25:26.605Z",
    "date": "2026-12-11",
-   "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，腾讯行情）；ST 股（5% 涨停）与北交所不在竞价扫描口径内，09:25 起以涨停池口径为准",
+   "note": "封单额取东方财富涨停池「封板资金」，为 09:25 竞价撮合后涨停价上的封单队列金额",
    "sectorRanking": [
     {
      "count": 1,
      "name": "酒店餐饮",
-     "totalSealYi": 7.59
+     "totalSealYi": 7.27
     },
     {
      "count": 1,
-     "name": "旅游及景区",
-     "totalSealYi": 3.78
-    },
-    {
-     "count": 1,
-     "name": "工程机械",
-     "totalSealYi": 1.72
+     "name": "旅游及景",
+     "totalSealYi": 2.97
     }
    ],
    "slot": "0925",
    "slotLabel": "09:25",
-   "source": "auction-scan",
+   "source": "ztpool",
    "stocks": [
     {
-     "boards": null,
+     "boards": 5,
      "code": "000721",
      "name": "西安饮食",
      "pct": 9.99,
      "price": 9.14,
-     "sealTime": null,
-     "sealYi": 7.59,
+     "sealTime": "09:25",
+     "sealYi": 7.27,
      "sector": "酒店餐饮"
     },
     {
-     "boards": null,
+     "boards": 3,
      "code": "000888",
      "name": "峨眉山Ａ",
      "pct": 9.99,
      "price": 14.42,
-     "sealTime": null,
-     "sealYi": 3.78,
-     "sector": "旅游及景区"
-    },
-    {
-     "boards": null,
-     "code": "002685",
-     "name": "华东重机",
-     "pct": 9.95,
-     "price": 10.28,
-     "sealTime": null,
-     "sealYi": 1.72,
-     "sector": "工程机械"
+     "sealTime": "09:25",
+     "sealYi": 2.97,
+     "sector": "旅游及景"
     }
    ],
    "thresholdYi": 1,
    "topSector": {
     "count": 1,
     "name": "酒店餐饮",
-    "totalSealYi": 7.59
+    "totalSealYi": 7.27
    },
-   "totalCount": 3,
-   "totalSealYi": 13.09
+   "totalCount": 2,
+   "totalSealYi": 10.24
   }
  ]
 }
