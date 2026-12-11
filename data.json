@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-11T04:59:53.056194Z",
+ "syncedAt": "2026-12-11T05:00:53.343272Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -453,7 +453,7 @@
   "updatedAt": "2026-12-11T01:35:29.084Z"
  },
  "watch": {
-  "capturedAt": "2026-12-11T04:59:08.562Z",
+  "capturedAt": "2026-12-11T05:00:06.036Z",
   "downCount": null,
   "dtCount": 6,
   "earliest": [
@@ -639,10 +639,10 @@
   "gainers20": [
    {
     "code": "301661",
-    "gain20": 368.56,
+    "gain20": 369.61,
     "name": "C猎奇",
-    "pctToday": -2.48,
-    "price": 456.99,
+    "pctToday": -2.26,
+    "price": 458.01,
     "rank": 1,
     "reason": null,
     "reasonCaliber": 3,
@@ -651,10 +651,10 @@
    },
    {
     "code": "688845",
-    "gain20": 184.93,
+    "gain20": 185.37,
     "name": "傲拓科技",
-    "pctToday": 2.27,
-    "price": 51.8,
+    "pctToday": 2.43,
+    "price": 51.88,
     "rank": 2,
     "reason": null,
     "reasonCaliber": 3,
@@ -663,10 +663,10 @@
    },
    {
     "code": "301391",
-    "gain20": 133.5,
+    "gain20": 133.38,
     "name": "卡莱特",
-    "pctToday": -2.88,
-    "price": 79.25,
+    "pctToday": -2.93,
+    "price": 79.21,
     "rank": 3,
     "reason": null,
     "reasonCaliber": 3,
@@ -675,10 +675,10 @@
    },
    {
     "code": "000158",
-    "gain20": 115.89,
+    "gain20": 120.45,
     "name": "常山北明",
-    "pctToday": -4.8,
-    "price": 24.18,
+    "pctToday": -2.8,
+    "price": 24.69,
     "rank": 4,
     "reason": null,
     "reasonCaliber": 3,
@@ -687,10 +687,10 @@
    },
    {
     "code": "002642",
-    "gain20": 106.11,
+    "gain20": 106.7,
     "name": "荣联科技",
-    "pctToday": 1.07,
-    "price": 14.16,
+    "pctToday": 1.36,
+    "price": 14.2,
     "rank": 5,
     "reason": {
      "date": "2026-11-30 14:17:42",
@@ -711,10 +711,10 @@
    },
    {
     "code": "688489",
-    "gain20": 102.88,
+    "gain20": 103.02,
     "name": "三未信安",
-    "pctToday": 1.46,
-    "price": 45.75,
+    "pctToday": 1.53,
+    "price": 45.78,
     "rank": 6,
     "reason": {
      "date": "2026-11-30 09:55:28",
@@ -733,60 +733,36 @@
     "themeTag": null
    },
    {
-    "code": "002268",
-    "gain20": 84.58,
-    "name": "电科网安",
-    "pctToday": 4.36,
-    "price": 24.42,
-    "rank": 7,
-    "reason": null,
-    "reasonCaliber": 3,
-    "sector": "计算机设备",
-    "themeTag": null
-   },
-   {
     "code": "301316",
-    "gain20": 84.4,
+    "gain20": 86.97,
     "name": "慧博云通",
-    "pctToday": -13.2,
-    "price": 57.46,
-    "rank": 8,
+    "pctToday": -11.99,
+    "price": 58.26,
+    "rank": 7,
     "reason": null,
     "reasonCaliber": 3,
     "sector": "IT服务Ⅱ",
     "themeTag": null
    },
    {
-    "code": "002197",
-    "gain20": 78.62,
-    "name": "证通电子",
-    "pctToday": -7.09,
-    "price": 10.36,
-    "rank": 9,
-    "reason": {
-     "date": "2026-11-30 14:17:42",
-     "drivers": [
-      "外部驱动",
-      "行业变化"
-     ],
-     "followUp": null,
-     "reportCount": 1,
-     "summary": "消息面上，华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
-     "title": "【涨停直击】算力概念活跃，证通电子4连板，荣联科技7天5板",
-     "trigger": "华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
-     "url": "http://finance.eastmoney.com/a/202611303942781691.html"
-    },
+    "code": "002268",
+    "gain20": 84.2,
+    "name": "电科网安",
+    "pctToday": 4.15,
+    "price": 24.37,
+    "rank": 8,
+    "reason": null,
     "reasonCaliber": 3,
     "sector": "计算机设备",
     "themeTag": null
    },
    {
     "code": "002685",
-    "gain20": 77.44,
+    "gain20": 78.7,
     "name": "华东重机",
-    "pctToday": 5.13,
-    "price": 9.83,
-    "rank": 10,
+    "pctToday": 5.88,
+    "price": 9.9,
+    "rank": 9,
     "reason": {
      "date": "2026-11-13 09:31:24",
      "drivers": [
@@ -806,6 +782,30 @@
     },
     "reasonCaliber": 3,
     "sector": "工程机械",
+    "themeTag": null
+   },
+   {
+    "code": "002197",
+    "gain20": 77.59,
+    "name": "证通电子",
+    "pctToday": -7.62,
+    "price": 10.3,
+    "rank": 10,
+    "reason": {
+     "date": "2026-11-30 14:17:42",
+     "drivers": [
+      "外部驱动",
+      "行业变化"
+     ],
+     "followUp": null,
+     "reportCount": 1,
+     "summary": "消息面上，华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
+     "title": "【涨停直击】算力概念活跃，证通电子4连板，荣联科技7天5板",
+     "trigger": "华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
+     "url": "http://finance.eastmoney.com/a/202611303942781691.html"
+    },
+    "reasonCaliber": 3,
+    "sector": "计算机设备",
     "themeTag": null
    }
   ],
@@ -958,7 +958,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-11T04:59:02.812Z",
+   "checkedAt": "2026-12-11T05:00:00.295Z",
    "checks": [
     {
      "detail": "电力 涨停 4 家",
