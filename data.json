@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-11T01:34:54.088605Z",
+ "syncedAt": "2026-12-11T01:35:58.159258Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -9,12 +9,12 @@
    "capitalGuess": "混合 / 不明显",
    "cycleBasis": [
     "情绪阶段（六分法）规则判断为「混沌」，对应复盘框架的「混沌期」：板块轮动加快，市场缩量震荡",
-    "上证指数当日下跌 0.99%",
-    "涨停 3 家 / 跌停 1 家",
+    "上证指数当日下跌 1.25%",
+    "涨停 15 家 / 跌停 1 家",
     "最高连板 5 板",
-    "昨日涨停今日平均 +1.64%",
+    "昨日涨停今日平均 +1.71%",
     "指标未给出一致方向，轮动与分化为主",
-    "两市成交额约 197 亿，较上一交易日缩量 98.8%"
+    "两市成交额约 1,889 亿，较上一交易日缩量 88.7%"
    ],
    "cycleLabel": "混沌期",
    "dtRepair": null,
@@ -30,14 +30,14 @@
     "lbc": 4,
     "name": "利君股份",
     "note": "2026-11-27 的最高标。远端老龙头今日无明显异动",
-    "pct": -2.2346368715083815
+    "pct": -1.815642458100557
    },
-   "generatedAt": "2026-12-11T01:28:11.267Z",
+   "generatedAt": "2026-12-11T01:35:29.084Z",
    "lossBasis": [
     "跌停 1 家（上一交易日 1 家）"
    ],
    "lossLevel": "弱",
-   "mainlineNote": "未形成单一主线：涨停最集中的是酒店餐饮（1 家），占比不足以定性为主线，按板块轮动看待。板块与个股的关系按课程：龙头带动板块多是短线，板块带着个股走、个股轮流当龙头才走得远；补涨龙结束往往提前预示整个板块结束。",
+   "mainlineNote": "未形成单一主线：涨停最集中的是电力（3 家），占比不足以定性为主线，按板块轮动看待。板块与个股的关系按课程：龙头带动板块多是短线，板块带着个股走、个股轮流当龙头才走得远；补涨龙结束往往提前预示整个板块结束。",
    "midMark": {
     "code": "000721",
     "lbc": 4,
@@ -53,17 +53,17 @@
     "pct": null
    },
    "predictionBasis": [
-    "上证指数当日下跌 0.99%",
-    "涨停 3 家 / 跌停 1 家",
+    "上证指数当日下跌 1.25%",
+    "涨停 15 家 / 跌停 1 家",
     "最高连板 5 板",
-    "昨日涨停今日平均 +1.64%",
+    "昨日涨停今日平均 +1.71%",
     "指标未给出一致方向，轮动与分化为主"
    ],
    "predictionText": "混沌次日大概率延续轮动：无主线时降低频率，只看独立走强的涨价题材或抱团方向，不追高、不打非核心板。",
    "profitBasis": [
-    "昨日涨停今日平均溢价 +1.64%",
-    "昨日涨停晋级率 3.4%",
-    "涨停 3 家"
+    "昨日涨停今日平均溢价 +1.71%",
+    "昨日涨停晋级率 8.5%",
+    "涨停 15 家"
    ],
    "profitLevel": "弱",
    "riskFlags": [
@@ -77,13 +77,13 @@
      "hit": false,
      "key": "rf-premium",
      "label": "涨停无溢价",
-     "note": "昨日涨停今日平均 +1.64%，接力资金不赚钱"
+     "note": "昨日涨停今日平均 +1.71%，接力资金不赚钱"
     },
     {
      "hit": false,
      "key": "rf-zb",
      "label": "炸板率过高",
-     "note": "炸板率 0%（炸板 0 家）"
+     "note": "炸板率 17%（炸板 3 家）"
     },
     {
      "hit": true,
@@ -107,7 +107,7 @@
      "hit": false,
      "key": "rf-index",
      "label": "指数放量下跌",
-     "note": "上证 -0.99%，量能 缩小 98.8%"
+     "note": "上证 -1.25%，量能 缩小 88.7%"
     },
     {
      "hit": false,
@@ -118,254 +118,14 @@
    ],
    "watchPoints": [
     "跌停家数：今日 1 家，明日收敛到 5 家以下才算止血，继续放大则退潮延续",
-    "涨停溢价：明日看今日 3 家涨停票的平均溢价能否为正（今日口径为 +1.64%）",
+    "涨停溢价：明日看今日 15 家涨停票的平均溢价能否为正（今日口径为 +1.71%）",
     "最高标 西安饮食（5 板）：能否继续晋级，出现大负反馈则高位整体降级",
-    "量能：两市成交额能否维持在 197 亿附近，缩量反弹按反抽处理",
-    "主线观察：酒店餐饮 涨停家数（今日 1 家）能否维持或扩散，补涨龙结束往往是板块结束的前兆"
+    "量能：两市成交额能否维持在 1,889 亿附近，缩量反弹按反抽处理",
+    "主线观察：电力 涨停家数（今日 3 家）能否维持或扩散，补涨龙结束往往是板块结束的前兆"
    ]
   },
   "capitalType": null,
   "date": "2026-12-11",
-  "downCount": null,
-  "dtCount": 1,
-  "earliest": [
-   {
-    "code": "000721",
-    "lbc": 5,
-    "name": "西安饮食",
-    "sector": "酒店餐饮",
-    "time": "09:25"
-   },
-   {
-    "code": "000888",
-    "lbc": 3,
-    "name": "峨眉山Ａ",
-    "sector": "旅游及景",
-    "time": "09:25"
-   },
-   {
-    "code": "003032",
-    "lbc": 1,
-    "name": "传智教育",
-    "sector": "教育",
-    "time": "09:25"
-   }
-  ],
-  "fetchedAt": "2026-12-11T01:28:11.267Z",
-  "gainers20": [],
-  "hasMainline": null,
-  "indices": [
-   {
-    "amountYi": 95,
-    "name": "上证指数",
-    "pct": -0.99,
-    "price": 3616.7025
-   },
-   {
-    "amountYi": 102,
-    "name": "深证成指",
-    "pct": -2.07,
-    "price": 10571.947
-   },
-   {
-    "amountYi": 41,
-    "name": "创业板指",
-    "pct": -2.78,
-    "price": 2274.199
-   },
-   {
-    "amountYi": 58,
-    "name": "沪深300",
-    "pct": -1.01,
-    "price": 3976.2306
-   }
-  ],
-  "ladder": [
-   {
-    "boards": 5,
-    "count": 1
-   },
-   {
-    "boards": 3,
-    "count": 1
-   },
-   {
-    "boards": 1,
-    "count": 1
-   }
-  ],
-  "leaderCode": "000721",
-  "leaderLb": 5,
-  "leaderName": "西安饮食",
-  "lossEffect": null,
-  "mainlineNote": null,
-  "maxLb": 5,
-  "news": [
-   {
-    "time": "2026-12-11 09:25:42",
-    "title": "港股存储芯片股走低 澜起科技跌近5%",
-    "url": "https://finance.eastmoney.com/a/202612113953242133.html"
-   },
-   {
-    "time": "2026-12-11 09:23:40",
-    "title": "ETF两市融资融券余额1275.25亿元 增加20.65亿元",
-    "url": "https://finance.eastmoney.com/a/202612113953241842.html"
-   },
-   {
-    "time": "2026-12-11 09:23:26",
-    "title": "澳大利亚标普/ASX 200指数下跌2% 至8914.10点",
-    "url": "https://finance.eastmoney.com/a/202612113953241964.html"
-   },
-   {
-    "time": "2026-12-11 09:23:23",
-    "title": "港股光通信股走低 东山精密跌超5%",
-    "url": "https://finance.eastmoney.com/a/202612113953241751.html"
-   },
-   {
-    "time": "2026-12-11 09:23:00",
-    "title": "英思特：人形机器人领域相关产品的部分项目已实现量产供应 收入规模较去年有较大提升",
-    "url": "https://finance.eastmoney.com/a/202612113953242017.html"
-   },
-   {
-    "time": "2026-12-11 09:22:00",
-    "title": "大普微：公司PCIe 6.0主控芯片及企业级SSD产品研发迭代稳步推进",
-    "url": "https://finance.eastmoney.com/a/202612113953241586.html"
-   },
-   {
-    "time": "2026-12-11 09:21:50",
-    "title": "港股开盘：恒生指数跌1.7% 恒生科技指数跌2.34%",
-    "url": "https://finance.eastmoney.com/a/202612113953240821.html"
-   },
-   {
-    "time": "2026-12-11 09:21:15",
-    "title": "央行今日进行2560亿元人民币隔夜逆回购操作，操作利率为1.25%",
-    "url": "https://finance.eastmoney.com/a/202612113953240757.html"
-   },
-   {
-    "time": "2026-12-11 09:19:50",
-    "title": "刘成任海南省旅游投资集团总经理",
-    "url": "https://finance.eastmoney.com/a/202612113953237872.html"
-   },
-   {
-    "time": "2026-12-11 09:19:43",
-    "title": "亨通光电成立光芯互联科技子公司",
-    "url": "https://finance.eastmoney.com/a/202612113953238063.html"
-   },
-   {
-    "time": "2026-12-11 09:17:00",
-    "title": "中国能建西北院中标三峡集团内蒙古新能源基地光热项目常规岛标段",
-    "url": "https://finance.eastmoney.com/a/202612113953238166.html"
-   },
-   {
-    "time": "2026-12-11 09:16:17",
-    "title": "沪锡主力合约下跌4%",
-    "url": "https://finance.eastmoney.com/a/202612113953226722.html"
-   },
-   {
-    "time": "2026-12-11 09:15:42",
-    "title": "人民币兑美元中间价报6.7088 下调35点",
-    "url": "https://finance.eastmoney.com/a/202612113953222397.html"
-   },
-   {
-    "time": "2026-12-11 09:14:16",
-    "title": "12月10日股票型ETF份额变动前三",
-    "url": "https://finance.eastmoney.com/a/202612113953223838.html"
-   },
-   {
-    "time": "2026-12-11 09:10:12",
-    "title": "黄金连续主力合约日内跌3% 现报789.96元/克",
-    "url": "https://finance.eastmoney.com/a/202612113953184075.html"
-   }
-  ],
-  "premiumPct": 1.64,
-  "profitEffect": null,
-  "promotionRate": 3.4,
-  "sectors": [
-   {
-    "leaderCode": "000721",
-    "leaderLb": 5,
-    "leaderName": "西安饮食",
-    "name": "酒店餐饮",
-    "zt": 1
-   },
-   {
-    "leaderCode": "000888",
-    "leaderLb": 3,
-    "leaderName": "峨眉山Ａ",
-    "name": "旅游及景",
-    "zt": 1
-   },
-   {
-    "leaderCode": "003032",
-    "leaderLb": 1,
-    "leaderName": "传智教育",
-    "name": "教育",
-    "zt": 1
-   }
-  ],
-  "stimulus": [
-   {
-    "newsSource": "东方财富网",
-    "newsSummary": "消息面上，近期文旅市场存在多重利好。",
-    "newsTime": "2026-12-10 10:36:52",
-    "newsTitle": "板块异动 | 旅游及酒店板块一度领涨 西安饮食、桂林旅游等多股涨停",
-    "newsUrl": "https://finance.eastmoney.com/a/202612103952134993.html",
-    "stocks": [
-     {
-      "boards": "5 连板",
-      "code": "000721",
-      "name": "西安饮食",
-      "pct": 9.99,
-      "sealTime": "09:25",
-      "theme": "酒店餐饮"
-     }
-    ]
-   },
-   {
-    "newsSource": "东方财富网",
-    "newsSummary": "消息面上，在线旅游平台同程旅行8日发布的《2027元旦假期旅行趋势预测报告》显示，目前，该平台上“元旦”“跨年”等关键词搜索热度环比增长284%。",
-    "newsTime": "2026-12-10 09:39:07",
-    "newsTitle": "旅游酒店概念延续强势 峨眉山A二连板",
-    "newsUrl": "https://finance.eastmoney.com/a/202612103952095168.html",
-    "stocks": [
-     {
-      "boards": "3 连板",
-      "code": "000888",
-      "name": "峨眉山A",
-      "pct": 9.99,
-      "sealTime": "09:25",
-      "theme": "旅游及景"
-     }
-    ]
-   }
-  ],
-  "suggestedStage": "混沌",
-  "suggestionBasis": [
-   "上证指数当日下跌 0.99%",
-   "涨停 3 家 / 跌停 1 家",
-   "最高连板 5 板",
-   "昨日涨停今日平均 +1.64%",
-   "指标未给出一致方向，轮动与分化为主"
-  ],
-  "upCount": null,
-  "userNote": null,
-  "userStage": null,
-  "volumeNote": null,
-  "zbCount": 0,
-  "ztCount": 3
- },
- "review": {
-  "date": "2026-12-11",
-  "marketNews": "【消息刺激拉升】「板块异动 | 旅游及酒店板块一度领涨 西安饮食、桂林旅游等多股涨停」（2026-12-10 10:36:52，东方财富网）带动西安饮食 +9.99%（5 连板）。刺激消息：消息面上，近期文旅市场存在多重利好。\n【消息刺激拉升】「旅游酒店概念延续强势 峨眉山A二连板」（2026-12-10 09:39:07，东方财富网）带动峨眉山A +9.99%（3 连板）。刺激消息：消息面上，在线旅游平台同程旅行8日发布的《2027元旦假期旅行趋势预测报告》显示，目前，该平台上“元旦”“跨年”等关键词搜索热度环比增长284%。\n【消息面扫描】当日快讯标题未见针对个股的特停 / 问询类条目（仅按标题关键词扫描，不能替代交易所公告）\n【消息面扫描】政策 / 利好类快讯 1 条：「央行今日进行2560亿元人民币隔夜逆回购操作，操作利率为1.25%」——利好落地后看次日是高开兑现还是放量承接，利好兑现日防冲高回落\n【消息面扫描】外围相关快讯 4 条：「港股存储芯片股走低 澜起科技跌近5%」「澳大利亚标普/ASX 200指数下跌2% 至8914.10点」——港股、A50、美股等外在影响需在次日开盘前再确认",
-  "marketStructure": "【大盘周期】混沌期。情绪阶段（六分法）规则判断为「混沌」，对应复盘框架的「混沌期」：板块轮动加快，市场缩量震荡；上证指数当日下跌 0.99%；涨停 3 家 / 跌停 1 家；最高连板 5 板；昨日涨停今日平均 +1.64%；指标未给出一致方向，轮动与分化为主；两市成交额约 197 亿，较上一交易日缩量 98.8%。\n【指数与量能】上证指数 -0.99%，深证成指 -2.07%，创业板指 -2.78%，沪深300 -1.01%；两市成交额约 197 亿。",
-  "riskNote": "【亏钱效应】判定为「弱」。跌停 1 家（上一交易日 1 家）。\n【自动风险标记】命中 1/8 项：连板梯队断层（最高 5 板，但中间板位缺位，资金不敢接力）。\n【资金生态】混合 / 不明显：溢价、晋级率与广度未给出单一资金主体的典型特征，按混合处理。\n【次日推演】混沌次日大概率延续轮动：无主线时降低频率，只看独立走强的涨价题材或抱团方向，不追高、不打非核心板。\n【明日观察点】跌停家数：今日 1 家，明日收敛到 5 家以下才算止血，继续放大则退潮延续；涨停溢价：明日看今日 3 家涨停票的平均溢价能否为正（今日口径为 +1.64%）；最高标 西安饮食（5 板）：能否继续晋级，出现大负反馈则高位整体降级；量能：两市成交额能否维持在 197 亿附近，缩量反弹按反抽处理；主线观察：酒店餐饮 涨停家数（今日 1 家）能否维持或扩散，补涨龙结束往往是板块结束的前兆。",
-  "sectorNote": "【板块涨停分布】酒店餐饮 1 家涨停（最高 5 板 西安饮食）；旅游及景 1 家涨停（最高 3 板 峨眉山Ａ）；教育 1 家涨停（最高 1 板 传智教育）。\n【主线判断】未形成单一主线：涨停最集中的是酒店餐饮（1 家），占比不足以定性为主线，按板块轮动看待。板块与个股的关系按课程：龙头带动板块多是短线，板块带着个股走、个股轮流当龙头才走得远；补涨龙结束往往提前预示整个板块结束。\n【共振】指数与最强板块未形成明确共振，按轮动看待。\n【机会·板块赚钱效应】赚钱效应判定为「弱」：昨日涨停今日平均溢价 +1.64%；昨日涨停晋级率 3.4%；涨停 3 家。",
-  "source": "auto",
-  "stockNote": "【近端情绪标】西安饮食（000721） 5 连板——今日最高标（总龙头候选），5 连板；它的高度、形态与监管处境决定当下市场环境，市场会模仿其形态、炒作相似名称\n【中端情绪标】西安饮食（000721） 4 连板 今日 +9.99%——昨日最高标今日再度涨停，老龙头走出二波迹象\n【远端情绪标】利君股份（002651） 4 连板 今日 -2.23%——2026-11-27 的最高标。远端老龙头今日无明显异动\n【最早涨停】西安饮食 09:25 封板（5 板，酒店餐饮）；峨眉山Ａ 09:25 封板（3 板，旅游及景）；传智教育 09:25 封板（1 板，教育）——最早封板的方向往往是当日资金最坚决的选择。",
-  "updatedAt": "2026-12-11T01:28:11.267Z"
- },
- "watch": {
-  "capturedAt": "2026-12-11T01:33:58.351Z",
   "downCount": null,
   "dtCount": 1,
   "earliest": [
@@ -412,509 +172,79 @@
     "time": "09:30"
    },
    {
-    "code": "002786",
-    "lbc": 4,
-    "name": "银宝山新",
-    "sector": "专用设备",
-    "time": "09:30"
-   },
-   {
     "code": "002432",
     "lbc": 1,
     "name": "九安医疗",
     "sector": "医疗器械",
     "time": "09:30"
-   }
-  ],
-  "gainers": [
-   {
-    "amountYi": 0.98,
-    "code": "920113",
-    "name": "N邦泽",
-    "pct": 50,
-    "price": 48.78,
-    "turnover": 23.57014
    },
    {
-    "amountYi": 0.97,
-    "code": "300577",
-    "name": "开润股份",
-    "pct": 16.6,
-    "price": 23.88,
-    "turnover": 2.87048
-   },
-   {
-    "amountYi": 0.67,
-    "code": "002162",
-    "name": "悦心健康",
-    "pct": 10.12,
-    "price": 3.81,
-    "turnover": 1.904
-   },
-   {
-    "amountYi": 0.36,
-    "code": "003037",
-    "name": "三和管桩",
-    "pct": 10.11,
-    "price": 5.23,
-    "turnover": 1.19042
-   },
-   {
-    "amountYi": 2.37,
     "code": "600571",
+    "lbc": 1,
     "name": "信雅达",
-    "pct": 10.05,
-    "price": 11.94,
-    "turnover": 4.42604
-   },
-   {
-    "amountYi": 2.04,
-    "code": "605179",
-    "name": "一鸣食品",
-    "pct": 10.02,
-    "price": 23.71,
-    "turnover": 2.19201
-   },
-   {
-    "amountYi": 0.73,
-    "code": "003032",
-    "name": "传智教育",
-    "pct": 10.01,
-    "price": 9.67,
-    "turnover": 2.65198
-   },
-   {
-    "amountYi": 1.38,
-    "code": "603370",
-    "name": "华新精科",
-    "pct": 10.01,
-    "price": 30.23,
-    "turnover": 5.40917
-   },
-   {
-    "amountYi": 0.16,
-    "code": "600719",
-    "name": "大连热电",
-    "pct": 10,
-    "price": 6.16,
-    "turnover": 0.68614
-   },
-   {
-    "amountYi": 0.37,
-    "code": "003039",
-    "name": "顺控发展",
-    "pct": 10,
-    "price": 11.99,
-    "turnover": 0.51961
-   },
-   {
-    "amountYi": 7.63,
-    "code": "002432",
-    "name": "九安医疗",
-    "pct": 10,
-    "price": 55.01,
-    "turnover": 2.98769
-   },
-   {
-    "amountYi": 1.76,
-    "code": "000888",
-    "name": "峨眉山Ａ",
-    "pct": 9.99,
-    "price": 14.42,
-    "turnover": 2.31084
-   },
-   {
-    "amountYi": 1.06,
-    "code": "600356",
-    "name": "恒丰纸业",
-    "pct": 9.99,
-    "price": 12.22,
-    "turnover": 2.96302
-   },
-   {
-    "amountYi": 0.81,
-    "code": "000721",
-    "name": "西安饮食",
-    "pct": 9.99,
-    "price": 9.14,
-    "turnover": 1.71906
-   },
-   {
-    "amountYi": 1.56,
-    "code": "000030",
-    "name": "富奥股份",
-    "pct": 9.97,
-    "price": 4.08,
-    "turnover": 2.29706
+    "sector": "IT服务Ⅱ",
+    "time": "09:31"
    }
   ],
-  "gainers20": [
-   {
-    "code": "301661",
-    "gain20": 350.01,
-    "name": "C猎奇",
-    "pctToday": -6.34,
-    "price": 438.89,
-    "rank": 1,
-    "reason": null,
-    "reasonCaliber": 3,
-    "sector": "专用设备",
-    "themeTag": null
-   },
-   {
-    "code": "688845",
-    "gain20": 182.18,
-    "name": "傲拓科技",
-    "pctToday": 1.28,
-    "price": 51.3,
-    "rank": 2,
-    "reason": null,
-    "reasonCaliber": 3,
-    "sector": "自动化设备",
-    "themeTag": null
-   },
-   {
-    "code": "301391",
-    "gain20": 136.3,
-    "name": "卡莱特",
-    "pctToday": -1.72,
-    "price": 80.2,
-    "rank": 3,
-    "reason": null,
-    "reasonCaliber": 3,
-    "sector": "计算机设备",
-    "themeTag": null
-   },
-   {
-    "code": "000158",
-    "gain20": 133.21,
-    "name": "常山北明",
-    "pctToday": 2.83,
-    "price": 26.12,
-    "rank": 4,
-    "reason": null,
-    "reasonCaliber": 3,
-    "sector": "IT服务Ⅱ",
-    "themeTag": null
-   },
-   {
-    "code": "002642",
-    "gain20": 117.9,
-    "name": "荣联科技",
-    "pctToday": 6.85,
-    "price": 14.97,
-    "rank": 5,
-    "reason": {
-     "date": "2026-11-30 14:17:42",
-     "drivers": [
-      "外部驱动",
-      "行业变化"
-     ],
-     "followUp": null,
-     "reportCount": 1,
-     "summary": "消息面上，华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
-     "title": "【涨停直击】算力概念活跃，证通电子4连板，荣联科技7天5板",
-     "trigger": "华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
-     "url": "http://finance.eastmoney.com/a/202611303942781691.html"
-    },
-    "reasonCaliber": 3,
-    "sector": "IT服务Ⅱ",
-    "themeTag": null
-   },
-   {
-    "code": "301316",
-    "gain20": 104.75,
-    "name": "慧博云通",
-    "pctToday": -3.63,
-    "price": 63.8,
-    "rank": 6,
-    "reason": null,
-    "reasonCaliber": 3,
-    "sector": "IT服务Ⅱ",
-    "themeTag": null
-   },
-   {
-    "code": "688489",
-    "gain20": 104.66,
-    "name": "三未信安",
-    "pctToday": 2.35,
-    "price": 46.15,
-    "rank": 7,
-    "reason": {
-     "date": "2026-11-30 09:55:28",
-     "drivers": [
-      "行业变化"
-     ],
-     "followUp": null,
-     "reportCount": 2,
-     "summary": "消息面上，据媒体报道，多位顶尖专家认为，前沿AI公司可能已经在密码学领域取得尚未公开的重大突破，最快或在几个月内冲击现有加密体系。",
-     "title": "网络安全概念震荡走高 三未信安20cm涨停",
-     "trigger": "据媒体报道，多位顶尖专家认为，前沿AI公司可能已经在密码学领域取得尚未公开的重大突破，最快或在几个月内冲击现有加密体系。",
-     "url": "http://finance.eastmoney.com/a/202611303942635726.html"
-    },
-    "reasonCaliber": 3,
-    "sector": "计算机设备",
-    "themeTag": null
-   },
-   {
-    "code": "688820",
-    "gain20": 95.01,
-    "name": "盛合晶微",
-    "pctToday": -0.1,
-    "price": 167.36,
-    "rank": 8,
-    "reason": {
-     "date": "2026-12-08 10:08:16",
-     "drivers": [
-      "行业变化"
-     ],
-     "followUp": null,
-     "reportCount": 1,
-     "summary": "消息面上，英特尔晶圆代工业务已完成三星电子、SK海力士和美光三家厂商高带宽内存（HBM）的认证，并开始量产一款9倍掩模版尺寸的AI芯片封装。",
-     "title": "先进封装概念探底回升 盛合晶微涨超10%",
-     "trigger": "英特尔晶圆代工业务已完成三星电子、SK海力士和美光三家厂商高带宽内存（HBM）的认证，并开始量产一款9倍掩模版尺寸的AI芯片封装。",
-     "url": "https://finance.eastmoney.com/a/202612083949839628.html"
-    },
-    "reasonCaliber": 3,
-    "sector": "半导体",
-    "themeTag": null
-   },
-   {
-    "code": "600410",
-    "gain20": 94.97,
-    "name": "华胜天成",
-    "pctToday": 0.18,
-    "price": 27.88,
-    "rank": 9,
-    "reason": {
-     "date": "2026-11-17 09:39:40",
-     "drivers": [
-      "行业变化"
-     ],
-     "followUp": null,
-     "reportCount": 1,
-     "summary": "消息面上，从CloudRobo具身世界模型发布会获悉，华为昇腾云已覆盖80%的中国具身智能企业，重点高校基本实现全覆盖。",
-     "title": "华为算力概念局部异动 华胜天成、真视通双双涨停",
-     "trigger": "从CloudRobo具身世界模型发布会获悉，华为昇腾云已覆盖80%的中国具身智能企业，重点高校基本实现全覆盖。",
-     "url": "http://finance.eastmoney.com/a/202611173932696687.html"
-    },
-    "reasonCaliber": 3,
-    "sector": "IT服务Ⅱ",
-    "themeTag": null
-   },
-   {
-    "code": "002197",
-    "gain20": 89.14,
-    "name": "证通电子",
-    "pctToday": -1.61,
-    "price": 10.97,
-    "rank": 10,
-    "reason": {
-     "date": "2026-11-30 14:17:42",
-     "drivers": [
-      "外部驱动",
-      "行业变化"
-     ],
-     "followUp": null,
-     "reportCount": 1,
-     "summary": "消息面上，华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
-     "title": "【涨停直击】算力概念活跃，证通电子4连板，荣联科技7天5板",
-     "trigger": "华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
-     "url": "http://finance.eastmoney.com/a/202611303942781691.html"
-    },
-    "reasonCaliber": 3,
-    "sector": "计算机设备",
-    "themeTag": null
-   }
-  ],
+  "fetchedAt": "2026-12-11T01:35:29.084Z",
+  "gainers20": [],
+  "hasMainline": null,
   "indices": [
    {
-    "amountYi": 728,
-    "name": "上证指数",
-    "pct": -1.2,
-    "price": 3608.7299
-   },
-   {
     "amountYi": 864,
+    "name": "上证指数",
+    "pct": -1.25,
+    "price": 3607.1546
+   },
+   {
+    "amountYi": 1025,
     "name": "深证成指",
-    "pct": -2.15,
-    "price": 10563.21
+    "pct": -2.21,
+    "price": 10556.298
    },
    {
-    "amountYi": 365,
+    "amountYi": 436,
     "name": "创业板指",
-    "pct": -3.06,
-    "price": 2267.827
+    "pct": -3.09,
+    "price": 2266.975
    },
    {
-    "amountYi": 377,
+    "amountYi": 444,
     "name": "沪深300",
     "pct": -1.38,
-    "price": 3961.5381
+    "price": 3961.389
    }
   ],
-  "losers": [
+  "ladder": [
    {
-    "amountYi": 0,
-    "code": "600180",
-    "name": "*ST瑞茂",
-    "pct": -10.14,
-    "price": 0.62,
-    "turnover": 0.03904
+    "boards": 5,
+    "count": 1
    },
    {
-    "amountYi": 0.02,
-    "code": "000838",
-    "name": "*ST发展",
-    "pct": -10.1,
-    "price": 0.89,
-    "turnover": 0.17333
+    "boards": 3,
+    "count": 2
    },
    {
-    "amountYi": 0.02,
-    "code": "603778",
-    "name": "ST国晟",
-    "pct": -10.05,
-    "price": 3.67,
-    "turnover": 0.06446
+    "boards": 2,
+    "count": 2
    },
    {
-    "amountYi": 0.35,
-    "code": "001255",
-    "name": "博菲电气",
-    "pct": -9.99,
-    "price": 24.86,
-    "turnover": 1.81483
-   },
-   {
-    "amountYi": 0.08,
-    "code": "002630",
-    "name": "*ST华西",
-    "pct": -9.93,
-    "price": 1.36,
-    "turnover": 0.52247
-   },
-   {
-    "amountYi": 0.04,
-    "code": "600537",
-    "name": "*ST亿晶",
-    "pct": -9.88,
-    "price": 0.73,
-    "turnover": 0.42367
-   },
-   {
-    "amountYi": 0,
-    "code": "603359",
-    "name": "*ST东珠",
-    "pct": -9.84,
-    "price": 0.55,
-    "turnover": 0.11643
-   },
-   {
-    "amountYi": 0.1,
-    "code": "688066",
-    "name": "*ST航图",
-    "pct": -9.61,
-    "price": 1.88,
-    "turnover": 1.67985
-   },
-   {
-    "amountYi": 0.69,
-    "code": "002855",
-    "name": "捷荣技术",
-    "pct": -9.13,
-    "price": 13.03,
-    "turnover": 2.14712
-   },
-   {
-    "amountYi": 0.31,
-    "code": "920670",
-    "name": "数字人",
-    "pct": -8.64,
-    "price": 11.31,
-    "turnover": 4.95384
-   },
-   {
-    "amountYi": 6.62,
-    "code": "688498",
-    "name": "源杰科技",
-    "pct": -8.03,
-    "price": 696.99,
-    "turnover": 0.76307
-   },
-   {
-    "amountYi": 0.69,
-    "code": "300135",
-    "name": "宝利国际",
-    "pct": -7.97,
-    "price": 3.35,
-    "turnover": 2.17011
-   },
-   {
-    "amountYi": 0.23,
-    "code": "603838",
-    "name": "四通股份",
-    "pct": -7.95,
-    "price": 11.46,
-    "turnover": 0.63684
-   },
-   {
-    "amountYi": 3.1,
-    "code": "000426",
-    "name": "兴业银锡",
-    "pct": -7.74,
-    "price": 20.61,
-    "turnover": 0.84637
-   },
-   {
-    "amountYi": 1.66,
-    "code": "300139",
-    "name": "晓程科技",
-    "pct": -7.6,
-    "price": 34.64,
-    "turnover": 2.06256
+    "boards": 1,
+    "count": 10
    }
   ],
-  "mainline": {
-   "checkedAt": "2026-12-11T01:33:57.033Z",
-   "checks": [
-    {
-     "detail": "电力 涨停 2 家",
-     "key": "sector-zt",
-     "label": "板块涨停家数 ≥ 5 家",
-     "passed": false
-    },
-    {
-     "detail": "2 / 15 家，占 13.3%",
-     "key": "share",
-     "label": "占当日涨停比例 ≥ 25%",
-     "passed": false
-    },
-    {
-     "detail": "板块最高 廊坊发展（600149）1 板",
-     "key": "leader",
-     "label": "板块有连板龙头（≥ 2 板）",
-     "passed": false
-    },
-    {
-     "detail": "上证 -1.20% · 沪深300 -1.38%",
-     "key": "resonance",
-     "label": "指数共振（指数不跌或上涨家数占优）",
-     "passed": false
-    }
-   ],
-   "firstTriggeredAt": null,
-   "leaderCode": "600149",
-   "leaderLb": 1,
-   "leaderName": "廊坊发展",
-   "resonance": [],
-   "sectorName": "电力",
-   "sectorZt": 2,
-   "sharePct": 13.3,
-   "totalZt": 15,
-   "triggered": false
-  },
+  "leaderCode": "000721",
+  "leaderLb": 5,
+  "leaderName": "西安饮食",
+  "lossEffect": null,
+  "mainlineNote": null,
+  "maxLb": 5,
   "news": [
+   {
+    "time": "2026-12-11 09:32:45",
+    "title": "利率债修复延续！连续9日吸金近8亿，511580今起简称变更为“国债ETF招商”，国债底色更清晰",
+    "url": "https://finance.eastmoney.com/a/202612113953248628.html"
+   },
    {
     "time": "2026-12-11 09:31:50",
     "title": "旅游及酒店板块高开 西安饮食8天6板",
@@ -984,11 +314,769 @@
     "time": "2026-12-11 09:21:15",
     "title": "央行今日进行2560亿元人民币隔夜逆回购操作，操作利率为1.25%",
     "url": "https://finance.eastmoney.com/a/202612113953240757.html"
+   }
+  ],
+  "premiumPct": 1.71,
+  "profitEffect": null,
+  "promotionRate": 8.5,
+  "sectors": [
+   {
+    "leaderCode": "600149",
+    "leaderLb": 1,
+    "leaderName": "廊坊发展",
+    "name": "电力",
+    "zt": 3
    },
    {
-    "time": "2026-12-11 09:19:50",
-    "title": "刘成任海南省旅游投资集团总经理",
-    "url": "https://finance.eastmoney.com/a/202612113953237872.html"
+    "leaderCode": "000721",
+    "leaderLb": 5,
+    "leaderName": "西安饮食",
+    "name": "酒店餐饮",
+    "zt": 1
+   },
+   {
+    "leaderCode": "000888",
+    "leaderLb": 3,
+    "leaderName": "峨眉山Ａ",
+    "name": "旅游及景",
+    "zt": 1
+   },
+   {
+    "leaderCode": "603370",
+    "leaderLb": 3,
+    "leaderName": "华新精科",
+    "name": "电机Ⅱ",
+    "zt": 1
+   },
+   {
+    "leaderCode": "000030",
+    "leaderLb": 2,
+    "leaderName": "富奥股份",
+    "name": "汽车零部",
+    "zt": 1
+   },
+   {
+    "leaderCode": "605179",
+    "leaderLb": 2,
+    "leaderName": "一鸣食品",
+    "name": "饮料乳品",
+    "zt": 1
+   },
+   {
+    "leaderCode": "003032",
+    "leaderLb": 1,
+    "leaderName": "传智教育",
+    "name": "教育",
+    "zt": 1
+   },
+   {
+    "leaderCode": "002162",
+    "leaderLb": 1,
+    "leaderName": "悦心健康",
+    "name": "家居用品",
+    "zt": 1
+   },
+   {
+    "leaderCode": "002432",
+    "leaderLb": 1,
+    "leaderName": "九安医疗",
+    "name": "医疗器械",
+    "zt": 1
+   },
+   {
+    "leaderCode": "600571",
+    "leaderLb": 1,
+    "leaderName": "信雅达",
+    "name": "IT服务Ⅱ",
+    "zt": 1
+   }
+  ],
+  "stimulus": [
+   {
+    "newsSource": "东方财富网",
+    "newsSummary": "消息面上，近期文旅市场存在多重利好。",
+    "newsTime": "2026-12-10 10:36:52",
+    "newsTitle": "板块异动 | 旅游及酒店板块一度领涨 西安饮食、桂林旅游等多股涨停",
+    "newsUrl": "https://finance.eastmoney.com/a/202612103952134993.html",
+    "stocks": [
+     {
+      "boards": "5 连板",
+      "code": "000721",
+      "name": "西安饮食",
+      "pct": 9.99,
+      "sealTime": "09:25",
+      "theme": "酒店餐饮"
+     }
+    ]
+   },
+   {
+    "newsSource": "东方财富网",
+    "newsSummary": "消息面上，在线旅游平台同程旅行8日发布的《2027元旦假期旅行趋势预测报告》显示，目前，该平台上“元旦”“跨年”等关键词搜索热度环比增长284%。",
+    "newsTime": "2026-12-10 09:39:07",
+    "newsTitle": "旅游酒店概念延续强势 峨眉山A二连板",
+    "newsUrl": "https://finance.eastmoney.com/a/202612103952095168.html",
+    "stocks": [
+     {
+      "boards": "3 连板",
+      "code": "000888",
+      "name": "峨眉山A",
+      "pct": 9.99,
+      "sealTime": "09:25",
+      "theme": "旅游及景"
+     }
+    ]
+   }
+  ],
+  "suggestedStage": "混沌",
+  "suggestionBasis": [
+   "上证指数当日下跌 1.25%",
+   "涨停 15 家 / 跌停 1 家",
+   "最高连板 5 板",
+   "昨日涨停今日平均 +1.71%",
+   "指标未给出一致方向，轮动与分化为主"
+  ],
+  "upCount": null,
+  "userNote": null,
+  "userStage": null,
+  "volumeNote": null,
+  "zbCount": 3,
+  "ztCount": 15
+ },
+ "review": {
+  "date": "2026-12-11",
+  "marketNews": "【消息刺激拉升】「板块异动 | 旅游及酒店板块一度领涨 西安饮食、桂林旅游等多股涨停」（2026-12-10 10:36:52，东方财富网）带动西安饮食 +9.99%（5 连板）。刺激消息：消息面上，近期文旅市场存在多重利好。\n【消息刺激拉升】「旅游酒店概念延续强势 峨眉山A二连板」（2026-12-10 09:39:07，东方财富网）带动峨眉山A +9.99%（3 连板）。刺激消息：消息面上，在线旅游平台同程旅行8日发布的《2027元旦假期旅行趋势预测报告》显示，目前，该平台上“元旦”“跨年”等关键词搜索热度环比增长284%。\n【消息面扫描】当日快讯标题未见针对个股的特停 / 问询类条目（仅按标题关键词扫描，不能替代交易所公告）\n【消息面扫描】政策 / 利好类快讯 1 条：「央行今日进行2560亿元人民币隔夜逆回购操作，操作利率为1.25%」——利好落地后看次日是高开兑现还是放量承接，利好兑现日防冲高回落\n【消息面扫描】外围相关快讯 4 条：「港股存储芯片股走低 澜起科技跌近5%」「澳大利亚标普/ASX 200指数下跌2% 至8914.10点」——港股、A50、美股等外在影响需在次日开盘前再确认",
+  "marketStructure": "【大盘周期】混沌期。情绪阶段（六分法）规则判断为「混沌」，对应复盘框架的「混沌期」：板块轮动加快，市场缩量震荡；上证指数当日下跌 1.25%；涨停 15 家 / 跌停 1 家；最高连板 5 板；昨日涨停今日平均 +1.71%；指标未给出一致方向，轮动与分化为主；两市成交额约 1,889 亿，较上一交易日缩量 88.7%。\n【指数与量能】上证指数 -1.25%，深证成指 -2.21%，创业板指 -3.09%，沪深300 -1.38%；两市成交额约 1,889 亿。",
+  "riskNote": "【亏钱效应】判定为「弱」。跌停 1 家（上一交易日 1 家）。\n【自动风险标记】命中 1/8 项：连板梯队断层（最高 5 板，但中间板位缺位，资金不敢接力）。\n【资金生态】混合 / 不明显：溢价、晋级率与广度未给出单一资金主体的典型特征，按混合处理。\n【次日推演】混沌次日大概率延续轮动：无主线时降低频率，只看独立走强的涨价题材或抱团方向，不追高、不打非核心板。\n【明日观察点】跌停家数：今日 1 家，明日收敛到 5 家以下才算止血，继续放大则退潮延续；涨停溢价：明日看今日 15 家涨停票的平均溢价能否为正（今日口径为 +1.71%）；最高标 西安饮食（5 板）：能否继续晋级，出现大负反馈则高位整体降级；量能：两市成交额能否维持在 1,889 亿附近，缩量反弹按反抽处理；主线观察：电力 涨停家数（今日 3 家）能否维持或扩散，补涨龙结束往往是板块结束的前兆。",
+  "sectorNote": "【板块涨停分布】电力 3 家涨停（最高 1 板 廊坊发展）；酒店餐饮 1 家涨停（最高 5 板 西安饮食）；旅游及景 1 家涨停（最高 3 板 峨眉山Ａ）；电机Ⅱ 1 家涨停（最高 3 板 华新精科）；汽车零部 1 家涨停（最高 2 板 富奥股份）。\n【主线判断】未形成单一主线：涨停最集中的是电力（3 家），占比不足以定性为主线，按板块轮动看待。板块与个股的关系按课程：龙头带动板块多是短线，板块带着个股走、个股轮流当龙头才走得远；补涨龙结束往往提前预示整个板块结束。\n【共振】指数与最强板块未形成明确共振，按轮动看待。\n【机会·板块赚钱效应】赚钱效应判定为「弱」：昨日涨停今日平均溢价 +1.71%；昨日涨停晋级率 8.5%；涨停 15 家。",
+  "source": "auto",
+  "stockNote": "【近端情绪标】西安饮食（000721） 5 连板——今日最高标（总龙头候选），5 连板；它的高度、形态与监管处境决定当下市场环境，市场会模仿其形态、炒作相似名称\n【中端情绪标】西安饮食（000721） 4 连板 今日 +9.99%——昨日最高标今日再度涨停，老龙头走出二波迹象\n【远端情绪标】利君股份（002651） 4 连板 今日 -1.82%——2026-11-27 的最高标。远端老龙头今日无明显异动\n【最早涨停】西安饮食 09:25 封板（5 板，酒店餐饮）；峨眉山Ａ 09:25 封板（3 板，旅游及景）；传智教育 09:25 封板（1 板，教育）——最早封板的方向往往是当日资金最坚决的选择。",
+  "updatedAt": "2026-12-11T01:35:29.084Z"
+ },
+ "watch": {
+  "capturedAt": "2026-12-11T01:35:02.681Z",
+  "downCount": null,
+  "dtCount": 1,
+  "earliest": [
+   {
+    "code": "000721",
+    "lbc": 5,
+    "name": "西安饮食",
+    "sector": "酒店餐饮",
+    "time": "09:25"
+   },
+   {
+    "code": "000888",
+    "lbc": 3,
+    "name": "峨眉山Ａ",
+    "sector": "旅游及景",
+    "time": "09:25"
+   },
+   {
+    "code": "003032",
+    "lbc": 1,
+    "name": "传智教育",
+    "sector": "教育",
+    "time": "09:25"
+   },
+   {
+    "code": "000030",
+    "lbc": 2,
+    "name": "富奥股份",
+    "sector": "汽车零部",
+    "time": "09:30"
+   },
+   {
+    "code": "002162",
+    "lbc": 1,
+    "name": "悦心健康",
+    "sector": "家居用品",
+    "time": "09:30"
+   },
+   {
+    "code": "603370",
+    "lbc": 3,
+    "name": "华新精科",
+    "sector": "电机Ⅱ",
+    "time": "09:30"
+   },
+   {
+    "code": "002786",
+    "lbc": 4,
+    "name": "银宝山新",
+    "sector": "专用设备",
+    "time": "09:30"
+   },
+   {
+    "code": "002432",
+    "lbc": 1,
+    "name": "九安医疗",
+    "sector": "医疗器械",
+    "time": "09:30"
+   }
+  ],
+  "gainers": [
+   {
+    "amountYi": 1.08,
+    "code": "920113",
+    "name": "N邦泽",
+    "pct": 45.91,
+    "price": 47.45,
+    "turnover": 25.96633
+   },
+   {
+    "amountYi": 1.08,
+    "code": "300577",
+    "name": "开润股份",
+    "pct": 12.79,
+    "price": 23.1,
+    "turnover": 3.20904
+   },
+   {
+    "amountYi": 0.42,
+    "code": "301287",
+    "name": "康力源",
+    "pct": 11.39,
+    "price": 40.98,
+    "turnover": 6.19534
+   },
+   {
+    "amountYi": 0.67,
+    "code": "002162",
+    "name": "悦心健康",
+    "pct": 10.12,
+    "price": 3.81,
+    "turnover": 1.92856
+   },
+   {
+    "amountYi": 0.44,
+    "code": "003037",
+    "name": "三和管桩",
+    "pct": 10.11,
+    "price": 5.23,
+    "turnover": 1.44998
+   },
+   {
+    "amountYi": 2.44,
+    "code": "600571",
+    "name": "信雅达",
+    "pct": 10.05,
+    "price": 11.94,
+    "turnover": 4.54809
+   },
+   {
+    "amountYi": 2.06,
+    "code": "605179",
+    "name": "一鸣食品",
+    "pct": 10.02,
+    "price": 23.71,
+    "turnover": 2.22002
+   },
+   {
+    "amountYi": 0.83,
+    "code": "001258",
+    "name": "立新能源",
+    "pct": 10.01,
+    "price": 8.79,
+    "turnover": 1.06068
+   },
+   {
+    "amountYi": 0.74,
+    "code": "003032",
+    "name": "传智教育",
+    "pct": 10.01,
+    "price": 9.67,
+    "turnover": 2.68696
+   },
+   {
+    "amountYi": 1.39,
+    "code": "603370",
+    "name": "华新精科",
+    "pct": 10.01,
+    "price": 30.23,
+    "turnover": 5.4267
+   },
+   {
+    "amountYi": 0.2,
+    "code": "600719",
+    "name": "大连热电",
+    "pct": 10,
+    "price": 6.16,
+    "turnover": 0.8498
+   },
+   {
+    "amountYi": 0.4,
+    "code": "003039",
+    "name": "顺控发展",
+    "pct": 10,
+    "price": 11.99,
+    "turnover": 0.54949
+   },
+   {
+    "amountYi": 8,
+    "code": "002432",
+    "name": "九安医疗",
+    "pct": 10,
+    "price": 55.01,
+    "turnover": 3.13046
+   },
+   {
+    "amountYi": 1.78,
+    "code": "000888",
+    "name": "峨眉山Ａ",
+    "pct": 9.99,
+    "price": 14.42,
+    "turnover": 2.33923
+   },
+   {
+    "amountYi": 0.82,
+    "code": "000721",
+    "name": "西安饮食",
+    "pct": 9.99,
+    "price": 9.14,
+    "turnover": 1.75888
+   }
+  ],
+  "gainers20": [
+   {
+    "code": "301661",
+    "gain20": 348.59,
+    "name": "C猎奇",
+    "pctToday": -6.64,
+    "price": 437.51,
+    "rank": 1,
+    "reason": null,
+    "reasonCaliber": 3,
+    "sector": "专用设备",
+    "themeTag": null
+   },
+   {
+    "code": "688845",
+    "gain20": 188.5,
+    "name": "傲拓科技",
+    "pctToday": 3.55,
+    "price": 52.45,
+    "rank": 2,
+    "reason": null,
+    "reasonCaliber": 3,
+    "sector": "自动化设备",
+    "themeTag": null
+   },
+   {
+    "code": "301391",
+    "gain20": 141.57,
+    "name": "卡莱特",
+    "pctToday": 0.48,
+    "price": 81.99,
+    "rank": 3,
+    "reason": null,
+    "reasonCaliber": 3,
+    "sector": "计算机设备",
+    "themeTag": null
+   },
+   {
+    "code": "000158",
+    "gain20": 130.45,
+    "name": "常山北明",
+    "pctToday": 1.61,
+    "price": 25.81,
+    "rank": 4,
+    "reason": null,
+    "reasonCaliber": 3,
+    "sector": "IT服务Ⅱ",
+    "themeTag": null
+   },
+   {
+    "code": "002642",
+    "gain20": 114.56,
+    "name": "荣联科技",
+    "pctToday": 5.21,
+    "price": 14.74,
+    "rank": 5,
+    "reason": {
+     "date": "2026-11-30 14:17:42",
+     "drivers": [
+      "外部驱动",
+      "行业变化"
+     ],
+     "followUp": null,
+     "reportCount": 1,
+     "summary": "消息面上，华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
+     "title": "【涨停直击】算力概念活跃，证通电子4连板，荣联科技7天5板",
+     "trigger": "华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
+     "url": "http://finance.eastmoney.com/a/202611303942781691.html"
+    },
+    "reasonCaliber": 3,
+    "sector": "IT服务Ⅱ",
+    "themeTag": null
+   },
+   {
+    "code": "301316",
+    "gain20": 102.86,
+    "name": "慧博云通",
+    "pctToday": -4.52,
+    "price": 63.21,
+    "rank": 6,
+    "reason": null,
+    "reasonCaliber": 3,
+    "sector": "IT服务Ⅱ",
+    "themeTag": null
+   },
+   {
+    "code": "688489",
+    "gain20": 100.89,
+    "name": "三未信安",
+    "pctToday": 0.47,
+    "price": 45.3,
+    "rank": 7,
+    "reason": {
+     "date": "2026-11-30 09:55:28",
+     "drivers": [
+      "行业变化"
+     ],
+     "followUp": null,
+     "reportCount": 2,
+     "summary": "消息面上，据媒体报道，多位顶尖专家认为，前沿AI公司可能已经在密码学领域取得尚未公开的重大突破，最快或在几个月内冲击现有加密体系。",
+     "title": "网络安全概念震荡走高 三未信安20cm涨停",
+     "trigger": "据媒体报道，多位顶尖专家认为，前沿AI公司可能已经在密码学领域取得尚未公开的重大突破，最快或在几个月内冲击现有加密体系。",
+     "url": "http://finance.eastmoney.com/a/202611303942635726.html"
+    },
+    "reasonCaliber": 3,
+    "sector": "计算机设备",
+    "themeTag": null
+   },
+   {
+    "code": "688820",
+    "gain20": 96.21,
+    "name": "盛合晶微",
+    "pctToday": 0.51,
+    "price": 168.39,
+    "rank": 8,
+    "reason": {
+     "date": "2026-12-08 10:08:16",
+     "drivers": [
+      "行业变化"
+     ],
+     "followUp": null,
+     "reportCount": 1,
+     "summary": "消息面上，英特尔晶圆代工业务已完成三星电子、SK海力士和美光三家厂商高带宽内存（HBM）的认证，并开始量产一款9倍掩模版尺寸的AI芯片封装。",
+     "title": "先进封装概念探底回升 盛合晶微涨超10%",
+     "trigger": "英特尔晶圆代工业务已完成三星电子、SK海力士和美光三家厂商高带宽内存（HBM）的认证，并开始量产一款9倍掩模版尺寸的AI芯片封装。",
+     "url": "https://finance.eastmoney.com/a/202612083949839628.html"
+    },
+    "reasonCaliber": 3,
+    "sector": "半导体",
+    "themeTag": null
+   },
+   {
+    "code": "600410",
+    "gain20": 93.5,
+    "name": "华胜天成",
+    "pctToday": -0.57,
+    "price": 27.67,
+    "rank": 9,
+    "reason": {
+     "date": "2026-11-17 09:39:40",
+     "drivers": [
+      "行业变化"
+     ],
+     "followUp": null,
+     "reportCount": 1,
+     "summary": "消息面上，从CloudRobo具身世界模型发布会获悉，华为昇腾云已覆盖80%的中国具身智能企业，重点高校基本实现全覆盖。",
+     "title": "华为算力概念局部异动 华胜天成、真视通双双涨停",
+     "trigger": "从CloudRobo具身世界模型发布会获悉，华为昇腾云已覆盖80%的中国具身智能企业，重点高校基本实现全覆盖。",
+     "url": "http://finance.eastmoney.com/a/202611173932696687.html"
+    },
+    "reasonCaliber": 3,
+    "sector": "IT服务Ⅱ",
+    "themeTag": null
+   },
+   {
+    "code": "002197",
+    "gain20": 86.21,
+    "name": "证通电子",
+    "pctToday": -3.14,
+    "price": 10.8,
+    "rank": 10,
+    "reason": {
+     "date": "2026-11-30 14:17:42",
+     "drivers": [
+      "外部驱动",
+      "行业变化"
+     ],
+     "followUp": null,
+     "reportCount": 1,
+     "summary": "消息面上，华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
+     "title": "【涨停直击】算力概念活跃，证通电子4连板，荣联科技7天5板",
+     "trigger": "华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
+     "url": "http://finance.eastmoney.com/a/202611303942781691.html"
+    },
+    "reasonCaliber": 3,
+    "sector": "计算机设备",
+    "themeTag": null
+   }
+  ],
+  "indices": [
+   {
+    "amountYi": 825,
+    "name": "上证指数",
+    "pct": -1.21,
+    "price": 3608.5713
+   },
+   {
+    "amountYi": 979,
+    "name": "深证成指",
+    "pct": -2.14,
+    "price": 10563.855
+   },
+   {
+    "amountYi": 417,
+    "name": "创业板指",
+    "pct": -3.04,
+    "price": 2268.162
+   },
+   {
+    "amountYi": 427,
+    "name": "沪深300",
+    "pct": -1.39,
+    "price": 3961.2124
+   }
+  ],
+  "losers": [
+   {
+    "amountYi": 0.11,
+    "code": "688066",
+    "name": "*ST航图",
+    "pct": -12.02,
+    "price": 1.83,
+    "turnover": 1.89698
+   },
+   {
+    "amountYi": 0,
+    "code": "600180",
+    "name": "*ST瑞茂",
+    "pct": -10.14,
+    "price": 0.62,
+    "turnover": 0.03934
+   },
+   {
+    "amountYi": 0.02,
+    "code": "000838",
+    "name": "*ST发展",
+    "pct": -10.1,
+    "price": 0.89,
+    "turnover": 0.17692
+   },
+   {
+    "amountYi": 0.02,
+    "code": "603778",
+    "name": "ST国晟",
+    "pct": -10.05,
+    "price": 3.67,
+    "turnover": 0.06729
+   },
+   {
+    "amountYi": 0.35,
+    "code": "001255",
+    "name": "博菲电气",
+    "pct": -9.99,
+    "price": 24.86,
+    "turnover": 1.84721
+   },
+   {
+    "amountYi": 0.09,
+    "code": "002630",
+    "name": "*ST华西",
+    "pct": -9.93,
+    "price": 1.36,
+    "turnover": 0.59836
+   },
+   {
+    "amountYi": 0.04,
+    "code": "600537",
+    "name": "*ST亿晶",
+    "pct": -9.88,
+    "price": 0.73,
+    "turnover": 0.46657
+   },
+   {
+    "amountYi": 0,
+    "code": "603359",
+    "name": "*ST东珠",
+    "pct": -9.84,
+    "price": 0.55,
+    "turnover": 0.12031
+   },
+   {
+    "amountYi": 0.34,
+    "code": "920670",
+    "name": "数字人",
+    "pct": -9.05,
+    "price": 11.26,
+    "turnover": 5.45374
+   },
+   {
+    "amountYi": 0.76,
+    "code": "300135",
+    "name": "宝利国际",
+    "pct": -8.52,
+    "price": 3.33,
+    "turnover": 2.39178
+   },
+   {
+    "amountYi": 7.91,
+    "code": "688498",
+    "name": "源杰科技",
+    "pct": -8.42,
+    "price": 694.01,
+    "turnover": 0.91401
+   },
+   {
+    "amountYi": 3.53,
+    "code": "000426",
+    "name": "兴业银锡",
+    "pct": -8.01,
+    "price": 20.55,
+    "turnover": 0.96404
+   },
+   {
+    "amountYi": 1.79,
+    "code": "000603",
+    "name": "盛达资源",
+    "pct": -7.86,
+    "price": 26.25,
+    "turnover": 1.01585
+   },
+   {
+    "amountYi": 0.76,
+    "code": "002855",
+    "name": "捷荣技术",
+    "pct": -7.67,
+    "price": 13.24,
+    "turnover": 2.34613
+   },
+   {
+    "amountYi": 0.26,
+    "code": "603838",
+    "name": "四通股份",
+    "pct": -7.63,
+    "price": 11.5,
+    "turnover": 0.7115
+   }
+  ],
+  "mainline": {
+   "checkedAt": "2026-12-11T01:34:57.872Z",
+   "checks": [
+    {
+     "detail": "电力 涨停 3 家",
+     "key": "sector-zt",
+     "label": "板块涨停家数 ≥ 5 家",
+     "passed": false
+    },
+    {
+     "detail": "3 / 16 家，占 18.8%",
+     "key": "share",
+     "label": "占当日涨停比例 ≥ 25%",
+     "passed": false
+    },
+    {
+     "detail": "板块最高 廊坊发展（600149）1 板",
+     "key": "leader",
+     "label": "板块有连板龙头（≥ 2 板）",
+     "passed": false
+    },
+    {
+     "detail": "上证 -1.21% · 沪深300 -1.39%",
+     "key": "resonance",
+     "label": "指数共振（指数不跌或上涨家数占优）",
+     "passed": false
+    }
+   ],
+   "firstTriggeredAt": null,
+   "leaderCode": "600149",
+   "leaderLb": 1,
+   "leaderName": "廊坊发展",
+   "resonance": [],
+   "sectorName": "电力",
+   "sectorZt": 3,
+   "sharePct": 18.8,
+   "totalZt": 16,
+   "triggered": false
+  },
+  "news": [
+   {
+    "time": "2026-12-11 09:32:45",
+    "title": "利率债修复延续！连续9日吸金近8亿，511580今起简称变更为“国债ETF招商”，国债底色更清晰",
+    "url": "https://finance.eastmoney.com/a/202612113953248628.html"
+   },
+   {
+    "time": "2026-12-11 09:31:50",
+    "title": "旅游及酒店板块高开 西安饮食8天6板",
+    "url": "https://finance.eastmoney.com/a/202612113953247946.html"
+   },
+   {
+    "time": "2026-12-11 09:30:11",
+    "title": "乾照光电：已攻克空间柔性砷化镓太阳电池抗辐照等关键技术",
+    "url": "https://finance.eastmoney.com/a/202612113953247576.html"
+   },
+   {
+    "time": "2026-12-11 09:29:54",
+    "title": "黄金概念大幅低开 晓程科技跌近10%",
+    "url": "https://finance.eastmoney.com/a/202612113953247721.html"
+   },
+   {
+    "time": "2026-12-11 09:25:59",
+    "title": "创业板指低开2.78%",
+    "url": "https://finance.eastmoney.com/a/202612113953242575.html"
+   },
+   {
+    "time": "2026-12-11 09:25:42",
+    "title": "港股存储芯片股走低 澜起科技跌近5%",
+    "url": "https://finance.eastmoney.com/a/202612113953242133.html"
+   },
+   {
+    "time": "2026-12-11 09:24:00",
+    "title": "英思特：在新能源汽车领域量产项目已切入雨刮电机、汽车雷达、磁吸仓储盒等",
+    "url": "https://finance.eastmoney.com/a/202612113953242479.html"
+   },
+   {
+    "time": "2026-12-11 09:24:00",
+    "title": "北京文化：封神三及封神天下项目正在后期制作中",
+    "url": "https://finance.eastmoney.com/a/202612113953242368.html"
+   },
+   {
+    "time": "2026-12-11 09:23:40",
+    "title": "ETF两市融资融券余额1275.25亿元 增加20.65亿元",
+    "url": "https://finance.eastmoney.com/a/202612113953241842.html"
+   },
+   {
+    "time": "2026-12-11 09:23:26",
+    "title": "澳大利亚标普/ASX 200指数下跌2% 至8914.10点",
+    "url": "https://finance.eastmoney.com/a/202612113953241964.html"
+   },
+   {
+    "time": "2026-12-11 09:23:23",
+    "title": "港股光通信股走低 东山精密跌超5%",
+    "url": "https://finance.eastmoney.com/a/202612113953241751.html"
+   },
+   {
+    "time": "2026-12-11 09:23:00",
+    "title": "英思特：人形机器人领域相关产品的部分项目已实现量产供应 收入规模较去年有较大提升",
+    "url": "https://finance.eastmoney.com/a/202612113953242017.html"
+   },
+   {
+    "time": "2026-12-11 09:22:00",
+    "title": "大普微：公司PCIe 6.0主控芯片及企业级SSD产品研发迭代稳步推进",
+    "url": "https://finance.eastmoney.com/a/202612113953241586.html"
+   },
+   {
+    "time": "2026-12-11 09:21:50",
+    "title": "港股开盘：恒生指数跌1.7% 恒生科技指数跌2.34%",
+    "url": "https://finance.eastmoney.com/a/202612113953240821.html"
+   },
+   {
+    "time": "2026-12-11 09:21:15",
+    "title": "央行今日进行2560亿元人民币隔夜逆回购操作，操作利率为1.25%",
+    "url": "https://finance.eastmoney.com/a/202612113953240757.html"
    }
   ],
   "sectors": [
@@ -997,7 +1085,7 @@
     "leaderLb": 1,
     "leaderName": "廊坊发展",
     "name": "电力",
-    "zt": 2
+    "zt": 3
    },
    {
     "leaderCode": "000721",
@@ -1103,7 +1191,7 @@
   "upCount": null,
   "watchQuotes": [],
   "zbCount": 2,
-  "ztCount": 15
+  "ztCount": 16
  },
  "auctionDate": "2026-12-11",
  "auctionSeals": [
