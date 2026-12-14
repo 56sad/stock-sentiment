@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-14T01:43:54.921636Z",
+ "syncedAt": "2026-12-14T01:44:56.666711Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -540,7 +540,7 @@
   "updatedAt": "2026-12-11T07:25:37.963Z"
  },
  "watch": {
-  "capturedAt": "2026-12-14T01:43:00.049Z",
+  "capturedAt": "2026-12-14T01:44:01.536Z",
   "downCount": null,
   "dtCount": 3,
   "earliest": [
@@ -603,100 +603,92 @@
   ],
   "gainers": [
    {
-    "amountYi": 1.38,
+    "amountYi": 1.4,
     "code": "300977",
     "name": "深圳瑞捷",
     "pct": 20.02,
     "price": 20.98,
-    "turnover": 7.1588
+    "turnover": 7.26946
    },
    {
-    "amountYi": 2.28,
+    "amountYi": 2.29,
     "code": "300533",
     "name": "冰川网络",
     "pct": 20,
     "price": 15.48,
-    "turnover": 6.63535
+    "turnover": 6.6845
    },
    {
-    "amountYi": 2.5,
+    "amountYi": 2.51,
     "code": "301287",
     "name": "康力源",
     "pct": 20,
     "price": 52.98,
-    "turnover": 28.48221
+    "turnover": 28.63336
    },
    {
-    "amountYi": 1.48,
+    "amountYi": 1.5,
     "code": "301172",
     "name": "君逸数码",
     "pct": 19.99,
     "price": 16.93,
-    "turnover": 5.63981
+    "turnover": 5.68347
    },
    {
-    "amountYi": 2.31,
+    "amountYi": 2.34,
     "code": "300949",
     "name": "奥雅股份",
-    "pct": 15.84,
-    "price": 61.94,
-    "turnover": 7.62239
+    "pct": 15.3,
+    "price": 61.65,
+    "turnover": 7.74001
    },
    {
-    "amountYi": 1.71,
-    "code": "300258",
-    "name": "精锻科技",
-    "pct": 11.88,
-    "price": 9.51,
-    "turnover": 3.15081
-   },
-   {
-    "amountYi": 0.25,
-    "code": "920790",
-    "name": "联迪信息",
-    "pct": 11.65,
-    "price": 19.74,
-    "turnover": 2.41909
-   },
-   {
-    "amountYi": 3.04,
+    "amountYi": 3.28,
     "code": "300473",
     "name": "德尔股份",
-    "pct": 11.33,
-    "price": 52.49,
-    "turnover": 3.89565
+    "pct": 14.13,
+    "price": 53.81,
+    "turnover": 4.20114
    },
    {
-    "amountYi": 2.02,
+    "amountYi": 1.76,
+    "code": "300258",
+    "name": "精锻科技",
+    "pct": 12.94,
+    "price": 9.6,
+    "turnover": 3.23728
+   },
+   {
+    "amountYi": 2.2,
     "code": "300508",
     "name": "维宏股份",
-    "pct": 10.97,
-    "price": 47.05,
-    "turnover": 5.29267
+    "pct": 12.17,
+    "price": 47.56,
+    "turnover": 5.76617
    },
    {
-    "amountYi": 0.38,
-    "code": "688157",
-    "name": "松井股份",
-    "pct": 10.97,
-    "price": 17,
-    "turnover": 1.20985
-   },
-   {
-    "amountYi": 12.94,
+    "amountYi": 13.26,
     "code": "300766",
     "name": "每日互动",
-    "pct": 10.44,
-    "price": 26.77,
-    "turnover": 13.28394
+    "pct": 12.09,
+    "price": 27.17,
+    "turnover": 13.61207
    },
    {
-    "amountYi": 2.14,
+    "amountYi": 0.39,
+    "code": "688157",
+    "name": "松井股份",
+    "pct": 10.44,
+    "price": 16.92,
+    "turnover": 1.23947
+   },
+   {
+    "amountYi": 2.2,
     "code": "688433",
     "name": "华曙高科",
-    "pct": 10.19,
-    "price": 55.02,
-    "turnover": 0.93354
+    "pct": 10.25,
+    "price": 55.05,
+    "turnover": 0.96217
    },
    {
     "amountYi": 1.07,
@@ -704,7 +696,7 @@
     "name": "首开股份",
     "pct": 10.08,
     "price": 2.62,
-    "turnover": 1.59586
+    "turnover": 1.60282
    },
    {
     "amountYi": 0.29,
@@ -712,24 +704,32 @@
     "name": "大连热电",
     "pct": 10.07,
     "price": 6.78,
-    "turnover": 1.05272
+    "turnover": 1.05868
    },
    {
-    "amountYi": 2.59,
+    "amountYi": 2.6,
     "code": "003032",
     "name": "传智教育",
     "pct": 10.03,
     "price": 10.64,
-    "turnover": 8.85534
+    "turnover": 8.87354
+   },
+   {
+    "amountYi": 2.12,
+    "code": "603103",
+    "name": "横店影视",
+    "pct": 10.03,
+    "price": 20.41,
+    "turnover": 1.67955
    }
   ],
   "gainers20": [
    {
     "code": "301661",
-    "gain20": 353.57,
+    "gain20": 352.05,
     "name": "C猎奇",
-    "pctToday": -4.02,
-    "price": 442.37,
+    "pctToday": -4.34,
+    "price": 440.88,
     "rank": 1,
     "reason": null,
     "reasonCaliber": 3,
@@ -738,10 +738,10 @@
    },
    {
     "code": "688845",
-    "gain20": 183.28,
+    "gain20": 184.27,
     "name": "傲拓科技",
-    "pctToday": -0.98,
-    "price": 51.5,
+    "pctToday": -0.63,
+    "price": 51.68,
     "rank": 2,
     "reason": null,
     "reasonCaliber": 3,
@@ -750,10 +750,10 @@
    },
    {
     "code": "301391",
-    "gain20": 142.44,
+    "gain20": 138.43,
     "name": "卡莱特",
-    "pctToday": -7.54,
-    "price": 78.55,
+    "pctToday": -9.07,
+    "price": 77.25,
     "rank": 3,
     "reason": null,
     "reasonCaliber": 3,
@@ -762,10 +762,10 @@
    },
    {
     "code": "000158",
-    "gain20": 123.64,
+    "gain20": 123.28,
     "name": "常山北明",
-    "pctToday": 3.65,
-    "price": 24.69,
+    "pctToday": 3.48,
+    "price": 24.65,
     "rank": 4,
     "reason": null,
     "reasonCaliber": 3,
@@ -773,36 +773,12 @@
     "themeTag": null
    },
    {
-    "code": "002642",
-    "gain20": 101.79,
-    "name": "荣联科技",
-    "pctToday": -4.78,
-    "price": 13.54,
-    "rank": 5,
-    "reason": {
-     "date": "2026-11-30 14:17:42",
-     "drivers": [
-      "外部驱动",
-      "行业变化"
-     ],
-     "followUp": null,
-     "reportCount": 1,
-     "summary": "消息面上，华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
-     "title": "【涨停直击】算力概念活跃，证通电子4连板，荣联科技7天5板",
-     "trigger": "华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
-     "url": "http://finance.eastmoney.com/a/202611303942781691.html"
-    },
-    "reasonCaliber": 3,
-    "sector": "IT服务Ⅱ",
-    "themeTag": null
-   },
-   {
     "code": "688489",
-    "gain20": 101.58,
+    "gain20": 102.53,
     "name": "三未信安",
-    "pctToday": -4.3,
-    "price": 44.69,
-    "rank": 6,
+    "pctToday": -3.85,
+    "price": 44.9,
+    "rank": 5,
     "reason": {
      "date": "2026-11-30 09:55:28",
      "drivers": [
@@ -821,22 +797,46 @@
    },
    {
     "code": "301316",
-    "gain20": 100.63,
+    "gain20": 100.77,
     "name": "慧博云通",
-    "pctToday": 4.82,
-    "price": 60.19,
-    "rank": 7,
+    "pctToday": 4.89,
+    "price": 60.23,
+    "rank": 6,
     "reason": null,
     "reasonCaliber": 3,
     "sector": "IT服务Ⅱ",
     "themeTag": null
    },
    {
+    "code": "002642",
+    "gain20": 99.7,
+    "name": "荣联科技",
+    "pctToday": -5.77,
+    "price": 13.4,
+    "rank": 7,
+    "reason": {
+     "date": "2026-11-30 14:17:42",
+     "drivers": [
+      "外部驱动",
+      "行业变化"
+     ],
+     "followUp": null,
+     "reportCount": 1,
+     "summary": "消息面上，华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
+     "title": "【涨停直击】算力概念活跃，证通电子4连板，荣联科技7天5板",
+     "trigger": "华为云灵衢昇腾950智算集群服务于11月30日正式面向海外商用。",
+     "url": "http://finance.eastmoney.com/a/202611303942781691.html"
+    },
+    "reasonCaliber": 3,
+    "sector": "IT服务Ⅱ",
+    "themeTag": null
+   },
+   {
     "code": "688820",
-    "gain20": 97.93,
+    "gain20": 96.51,
     "name": "盛合晶微",
-    "pctToday": 1.91,
-    "price": 155,
+    "pctToday": 1.18,
+    "price": 153.89,
     "rank": 8,
     "reason": {
      "date": "2026-12-08 10:08:16",
@@ -856,10 +856,10 @@
    },
    {
     "code": "002268",
-    "gain20": 90.91,
+    "gain20": 92.28,
     "name": "电科网安",
-    "pctToday": 1.67,
-    "price": 24.99,
+    "pctToday": 2.4,
+    "price": 25.17,
     "rank": 9,
     "reason": null,
     "reasonCaliber": 3,
@@ -868,10 +868,10 @@
    },
    {
     "code": "002197",
-    "gain20": 89.82,
+    "gain20": 87.14,
     "name": "证通电子",
-    "pctToday": -0.19,
-    "price": 10.63,
+    "pctToday": -1.6,
+    "price": 10.48,
     "rank": 10,
     "reason": {
      "date": "2026-11-30 14:17:42",
@@ -893,46 +893,38 @@
   ],
   "indices": [
    {
-    "amountYi": 1527,
+    "amountYi": 1588,
     "name": "上证指数",
-    "pct": 0.39,
-    "price": 3643.0849
+    "pct": 0.41,
+    "price": 3643.8025
    },
    {
-    "amountYi": 1809,
+    "amountYi": 1883,
     "name": "深证成指",
-    "pct": 1.29,
-    "price": 10822.707
+    "pct": 1.32,
+    "price": 10825.215
    },
    {
-    "amountYi": 776,
+    "amountYi": 806,
     "name": "创业板指",
-    "pct": 0.75,
-    "price": 2334.349
+    "pct": 0.84,
+    "price": 2336.358
    },
    {
-    "amountYi": 786,
+    "amountYi": 817,
     "name": "沪深300",
-    "pct": 0.5,
-    "price": 4009.5645
+    "pct": 0.53,
+    "price": 4010.9028
    }
   ],
   "losers": [
    {
-    "amountYi": 0.6,
+    "amountYi": 0.62,
     "code": "920113",
     "name": "邦泽创科",
-    "pct": -16.04,
-    "price": 37,
-    "turnover": 18.97854
-   },
-   {
-    "amountYi": 1.32,
-    "code": "688651",
-    "name": "盛邦安全",
-    "pct": -10.5,
-    "price": 25.4,
-    "turnover": 10.34297
+    "pct": -16.25,
+    "price": 36.91,
+    "turnover": 19.59185
    },
    {
     "amountYi": 0.03,
@@ -940,7 +932,7 @@
     "name": "*ST华西",
     "pct": -10.29,
     "price": 1.22,
-    "turnover": 0.25959
+    "turnover": 0.26335
    },
    {
     "amountYi": 0.06,
@@ -948,23 +940,23 @@
     "name": "*ST发展",
     "pct": -10.11,
     "price": 0.8,
-    "turnover": 0.6337
+    "turnover": 0.63511
    },
    {
-    "amountYi": 2.29,
+    "amountYi": 2.3,
     "code": "603778",
     "name": "ST国晟",
     "pct": -10.08,
     "price": 3.3,
-    "turnover": 10.59462
+    "turnover": 10.64882
    },
    {
-    "amountYi": 0.1,
+    "amountYi": 0.11,
     "code": "605255",
     "name": "天普股份",
     "pct": -10.01,
     "price": 50.9,
-    "turnover": 0.15178
+    "turnover": 0.15782
    },
    {
     "amountYi": 0.25,
@@ -972,23 +964,23 @@
     "name": "华升股份",
     "pct": -10,
     "price": 6.84,
-    "turnover": 0.90537
+    "turnover": 0.92211
    },
    {
-    "amountYi": 4.15,
+    "amountYi": 4.2,
     "code": "603232",
     "name": "格尔软件",
     "pct": -9.98,
     "price": 20.75,
-    "turnover": 8.3674
+    "turnover": 8.47674
    },
    {
-    "amountYi": 1.28,
+    "amountYi": 1.34,
     "code": "001255",
     "name": "博菲电气",
     "pct": -9.77,
     "price": 22.43,
-    "turnover": 7.3327
+    "turnover": 7.67642
    },
    {
     "amountYi": 0,
@@ -996,7 +988,23 @@
     "name": "*ST瑞茂",
     "pct": -9.68,
     "price": 0.56,
-    "turnover": 0.02321
+    "turnover": 0.02351
+   },
+   {
+    "amountYi": 1.37,
+    "code": "688651",
+    "name": "盛邦安全",
+    "pct": -9.41,
+    "price": 25.71,
+    "turnover": 10.79835
+   },
+   {
+    "amountYi": 2.93,
+    "code": "002786",
+    "name": "银宝山新",
+    "pct": -9.25,
+    "price": 7.16,
+    "turnover": 8.19304
    },
    {
     "amountYi": 0.09,
@@ -1004,15 +1012,7 @@
     "name": "*ST启环",
     "pct": -9.23,
     "price": 0.59,
-    "turnover": 1.10155
-   },
-   {
-    "amountYi": 2.88,
-    "code": "002786",
-    "name": "银宝山新",
-    "pct": -9.12,
-    "price": 7.17,
-    "turnover": 8.06396
+    "turnover": 1.10543
    },
    {
     "amountYi": 0.01,
@@ -1020,27 +1020,27 @@
     "name": "*ST东珠",
     "pct": -9.09,
     "price": 0.5,
-    "turnover": 0.2386
+    "turnover": 0.23925
    },
    {
-    "amountYi": 0.85,
+    "amountYi": 0.86,
     "code": "600537",
     "name": "*ST亿晶",
     "pct": -8.99,
     "price": 0.81,
-    "turnover": 8.88664
+    "turnover": 8.96823
    },
    {
-    "amountYi": 3.44,
+    "amountYi": 3.57,
     "code": "003029",
     "name": "吉大正元",
-    "pct": -8.8,
-    "price": 23.63,
-    "turnover": 8.06063
+    "pct": -8.84,
+    "price": 23.62,
+    "turnover": 8.3655
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-14T01:42:58.665Z",
+   "checkedAt": "2026-12-14T01:43:58.433Z",
    "checks": [
     {
      "detail": "游戏Ⅱ 涨停 5 家",
@@ -1061,7 +1061,7 @@
      "passed": false
     },
     {
-     "detail": "上证 +0.39% · 沪深300 +0.50%",
+     "detail": "上证 +0.41% · 沪深300 +0.53%",
      "key": "resonance",
      "label": "指数共振（指数不跌或上涨家数占优）",
      "passed": true
@@ -1072,8 +1072,8 @@
    "leaderLb": 1,
    "leaderName": "浙数文化",
    "resonance": [
-    "上证指数不跌（+0.39%）",
-    "沪深300 不跌（+0.50%）"
+    "上证指数不跌（+0.41%）",
+    "沪深300 不跌（+0.53%）"
    ],
    "sectorName": "游戏Ⅱ",
    "sectorZt": 5,
@@ -1086,6 +1086,11 @@
     "time": "2026-12-14 09:39:25",
     "title": "深成指、创业板指双双涨逾1%",
     "url": "https://finance.eastmoney.com/a/202612143954485858.html"
+   },
+   {
+    "time": "2026-12-14 09:39:22",
+    "title": "华为算力概念震荡走强 恒为科技等多股涨停",
+    "url": "https://finance.eastmoney.com/a/202612143954489640.html"
    },
    {
     "time": "2026-12-14 09:39:13",
@@ -1151,11 +1156,6 @@
     "time": "2026-12-14 09:24:31",
     "title": "大渡河双江口水电站全容量投产 年均发电约77亿度",
     "url": "https://finance.eastmoney.com/a/202612143954474922.html"
-   },
-   {
-    "time": "2026-12-14 09:24:27",
-    "title": "贵州茅台退出摩根大盘成长主动ETF（581000）前十大重仓股",
-    "url": "https://finance.eastmoney.com/a/202612143954474819.html"
    }
   ],
   "sectors": [
