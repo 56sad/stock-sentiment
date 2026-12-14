@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-14T03:41:01.812493Z",
+ "syncedAt": "2026-12-14T03:42:00.308575Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -540,7 +540,7 @@
   "updatedAt": "2026-12-11T07:25:37.963Z"
  },
  "watch": {
-  "capturedAt": "2026-12-14T03:40:04.311Z",
+  "capturedAt": "2026-12-14T03:41:03.384Z",
   "downCount": 1903,
   "dtCount": 4,
   "earliest": [
@@ -1040,7 +1040,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-14T03:39:58.588Z",
+   "checkedAt": "2026-12-14T03:40:58.263Z",
    "checks": [
     {
      "detail": "电力 涨停 8 家",
@@ -1296,7 +1296,7 @@
       "name": "望变电气",
       "pct": 10,
       "sealTime": "09:49",
-      "theme": "重卡超充+数据中心变压器+取向硅钢"
+      "theme": "数据中心变压器+重卡超充+取向硅钢"
      }
     ]
    },
