@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-14T01:30:00.026287Z",
+ "syncedAt": "2026-12-14T01:30:59.285965Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -540,7 +540,7 @@
   "updatedAt": "2026-12-11T07:25:37.963Z"
  },
  "watch": {
-  "capturedAt": "2026-12-14T01:29:01.865Z",
+  "capturedAt": "2026-12-14T01:30:00.744Z",
   "downCount": null,
   "dtCount": 2,
   "earliest": [
@@ -762,10 +762,10 @@
    },
    {
     "code": "002642",
-    "gain20": 125.04,
+    "gain20": 122.06,
     "name": "荣联科技",
-    "pctToday": 6.19,
-    "price": 15.1,
+    "pctToday": 4.78,
+    "price": 14.9,
     "rank": 4,
     "reason": {
      "date": "2026-11-30 14:17:42",
@@ -786,10 +786,10 @@
    },
    {
     "code": "000158",
-    "gain20": 118.57,
+    "gain20": 119.2,
     "name": "常山北明",
-    "pctToday": 1.3,
-    "price": 24.13,
+    "pctToday": 1.6,
+    "price": 24.2,
     "rank": 5,
     "reason": null,
     "reasonCaliber": 3,
@@ -833,10 +833,10 @@
    },
    {
     "code": "688820",
-    "gain20": 101.89,
+    "gain20": 101.25,
     "name": "盛合晶微",
-    "pctToday": 3.94,
-    "price": 158.1,
+    "pctToday": 3.62,
+    "price": 157.6,
     "rank": 8,
     "reason": {
      "date": "2026-12-08 10:08:16",
@@ -856,10 +856,10 @@
    },
    {
     "code": "002197",
-    "gain20": 94.82,
+    "gain20": 95.89,
     "name": "证通电子",
-    "pctToday": 2.44,
-    "price": 10.91,
+    "pctToday": 3,
+    "price": 10.97,
     "rank": 9,
     "reason": {
      "date": "2026-11-30 14:17:42",
@@ -880,10 +880,10 @@
    },
    {
     "code": "002268",
-    "gain20": 90.68,
+    "gain20": 90.45,
     "name": "电科网安",
-    "pctToday": 1.55,
-    "price": 24.96,
+    "pctToday": 1.42,
+    "price": 24.93,
     "rank": 10,
     "reason": null,
     "reasonCaliber": 3,
@@ -1040,7 +1040,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-14T01:28:57.233Z",
+   "checkedAt": "2026-12-14T01:29:59.353Z",
    "checks": [
     {
      "detail": "IT服务Ⅱ 涨停 2 家",
@@ -1083,6 +1083,11 @@
   },
   "news": [
    {
+    "time": "2026-12-14 09:27:57",
+    "title": "中国囤的黄金，要世界第三了",
+    "url": "https://finance.eastmoney.com/a/202612143954472765.html"
+   },
+   {
     "time": "2026-12-14 09:26:37",
     "title": "A股开盘：三大指数集体高开",
     "url": "https://finance.eastmoney.com/a/202612143954474738.html"
@@ -1111,6 +1116,11 @@
     "time": "2026-12-14 09:22:22",
     "title": "央行今日进行3190亿元人民币隔夜逆回购操作",
     "url": "https://finance.eastmoney.com/a/202612143954472552.html"
+   },
+   {
+    "time": "2026-12-14 09:21:40",
+    "title": "荣盛发展：法院受理预重整 指定清算组担任临时管理人",
+    "url": "https://finance.eastmoney.com/a/202612143954473610.html"
    },
    {
     "time": "2026-12-14 09:21:00",
@@ -1146,16 +1156,6 @@
     "time": "2026-12-14 09:10:27",
     "title": "两部门针对甘肃会宁5.8级地震启动国家地震灾害三级应急响应",
     "url": "https://finance.eastmoney.com/a/202612143954467172.html"
-   },
-   {
-    "time": "2026-12-14 09:08:22",
-    "title": "微软Azure存储服务故障持续恢复，约一半受影响虚拟机已恢复",
-    "url": "https://finance.eastmoney.com/a/202612143954466053.html"
-   },
-   {
-    "time": "2026-12-14 09:08:20",
-    "title": "公司和华为公司是否有业务往来？金安国纪回应",
-    "url": "https://finance.eastmoney.com/a/202612143954465315.html"
    }
   ],
   "sectors": [
