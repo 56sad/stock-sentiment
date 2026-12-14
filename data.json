@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-14T01:24:58.663001Z",
+ "syncedAt": "2026-12-14T01:25:59.664521Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -1361,6 +1361,126 @@
    "topSector": null,
    "totalCount": 0,
    "totalSealYi": 0
+  },
+  {
+   "capturedAt": "2026-12-14T01:25:26.525Z",
+   "date": "2026-12-14",
+   "note": "封单额取东方财富涨停池「封板资金」，为 09:25 竞价撮合后涨停价上的封单队列金额",
+   "sectorRanking": [
+    {
+     "count": 2,
+     "name": "IT服务",
+     "totalSealYi": 33.21
+    },
+    {
+     "count": 1,
+     "name": "医疗器械",
+     "totalSealYi": 7.41
+    },
+    {
+     "count": 1,
+     "name": "其他电源",
+     "totalSealYi": 5.31
+    },
+    {
+     "count": 1,
+     "name": "普钢",
+     "totalSealYi": 3.58
+    },
+    {
+     "count": 1,
+     "name": "酒店餐饮",
+     "totalSealYi": 2.72
+    },
+    {
+     "count": 1,
+     "name": "化学原料",
+     "totalSealYi": 1.63
+    }
+   ],
+   "slot": "0925",
+   "slotLabel": "09:25",
+   "source": "ztpool",
+   "stocks": [
+    {
+     "boards": 3,
+     "code": "600797",
+     "name": "浙大网新",
+     "pct": 9.96,
+     "price": 8.94,
+     "sealTime": "09:25",
+     "sealYi": 31.88,
+     "sector": "IT服务"
+    },
+    {
+     "boards": 2,
+     "code": "002432",
+     "name": "九安医疗",
+     "pct": 10,
+     "price": 60.51,
+     "sealTime": "09:25",
+     "sealYi": 7.41,
+     "sector": "医疗器械"
+    },
+    {
+     "boards": 1,
+     "code": "002364",
+     "name": "中恒电气",
+     "pct": 10,
+     "price": 23.64,
+     "sealTime": "09:25",
+     "sealYi": 5.31,
+     "sector": "其他电源"
+    },
+    {
+     "boards": 2,
+     "code": "600126",
+     "name": "杭钢股份",
+     "pct": 9.97,
+     "price": 6.51,
+     "sealTime": "09:25",
+     "sealYi": 3.58,
+     "sector": "普钢"
+    },
+    {
+     "boards": 6,
+     "code": "000721",
+     "name": "西安饮食",
+     "pct": 9.96,
+     "price": 10.05,
+     "sealTime": "09:25",
+     "sealYi": 2.72,
+     "sector": "酒店餐饮"
+    },
+    {
+     "boards": 2,
+     "code": "000818",
+     "name": "航锦科技",
+     "pct": 9.98,
+     "price": 11.35,
+     "sealTime": "09:25",
+     "sealYi": 1.63,
+     "sector": "化学原料"
+    },
+    {
+     "boards": 2,
+     "code": "600571",
+     "name": "信雅达",
+     "pct": 9.97,
+     "price": 13.13,
+     "sealTime": "09:25",
+     "sealYi": 1.33,
+     "sector": "IT服务"
+    }
+   ],
+   "thresholdYi": 1,
+   "topSector": {
+    "count": 2,
+    "name": "IT服务",
+    "totalSealYi": 33.21
+   },
+   "totalCount": 7,
+   "totalSealYi": 53.86
   }
  ]
 }
