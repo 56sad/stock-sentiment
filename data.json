@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-14T01:27:03.258039Z",
+ "syncedAt": "2026-12-14T01:28:08.777599Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -540,9 +540,9 @@
   "updatedAt": "2026-12-11T07:25:37.963Z"
  },
  "watch": {
-  "capturedAt": "2026-12-14T01:26:24.788Z",
+  "capturedAt": "2026-12-14T01:27:03.783Z",
   "downCount": null,
-  "dtCount": null,
+  "dtCount": 2,
   "earliest": [
    {
     "code": "000721",
@@ -603,10 +603,18 @@
   ],
   "gainers": [
    {
+    "amountYi": 0.12,
+    "code": "688253",
+    "name": "英诺特",
+    "pct": 18.43,
+    "price": 68.69,
+    "turnover": 0.12253
+   },
+   {
     "amountYi": 0.13,
     "code": "301287",
     "name": "康力源",
-    "pct": 14.59,
+    "pct": 14.75,
     "price": 50.66,
     "turnover": 1.56721
    },
@@ -633,6 +641,14 @@
     "pct": 10.07,
     "price": 6.78,
     "turnover": 0.2545
+   },
+   {
+    "amountYi": 1.39,
+    "code": "300766",
+    "name": "每日互动",
+    "pct": 10.03,
+    "price": 26.67,
+    "turnover": 1.45177
    },
    {
     "amountYi": 0.26,
@@ -665,14 +681,6 @@
     "pct": 10,
     "price": 36.97,
     "turnover": 0.19792
-   },
-   {
-    "amountYi": 1.39,
-    "code": "300766",
-    "name": "每日互动",
-    "pct": 9.98,
-    "price": 26.67,
-    "turnover": 1.45177
    },
    {
     "amountYi": 0.32,
@@ -713,14 +721,6 @@
     "pct": 9.96,
     "price": 10.05,
     "turnover": 2.98733
-   },
-   {
-    "amountYi": 1.35,
-    "code": "000409",
-    "name": "云鼎科技",
-    "pct": 9.78,
-    "price": 11.12,
-    "turnover": 2.04796
    }
   ],
   "gainers20": [
@@ -930,9 +930,33 @@
     "amountYi": 0.37,
     "code": "300300",
     "name": "海峡创新",
-    "pct": -10.72,
+    "pct": -10.61,
     "price": 8.09,
     "turnover": 0.68273
+   },
+   {
+    "amountYi": 0.01,
+    "code": "002630",
+    "name": "*ST华西",
+    "pct": -10.29,
+    "price": 1.22,
+    "turnover": 0.09011
+   },
+   {
+    "amountYi": 0.06,
+    "code": "600537",
+    "name": "*ST亿晶",
+    "pct": -10.11,
+    "price": 0.8,
+    "turnover": 0.60026
+   },
+   {
+    "amountYi": 0.02,
+    "code": "000838",
+    "name": "*ST发展",
+    "pct": -10.11,
+    "price": 0.8,
+    "turnover": 0.27482
    },
    {
     "amountYi": 0.34,
@@ -943,12 +967,52 @@
     "turnover": 1.96819
    },
    {
+    "amountYi": 0.03,
+    "code": "605255",
+    "name": "天普股份",
+    "pct": -10.01,
+    "price": 50.9,
+    "turnover": 0.03819
+   },
+   {
+    "amountYi": 0.06,
+    "code": "600156",
+    "name": "华升股份",
+    "pct": -10,
+    "price": 6.84,
+    "turnover": 0.22797
+   },
+   {
     "amountYi": 0.31,
     "code": "600749",
     "name": "西藏旅游",
     "pct": -9.98,
     "price": 12.26,
     "turnover": 1.10153
+   },
+   {
+    "amountYi": 0,
+    "code": "600180",
+    "name": "*ST瑞茂",
+    "pct": -9.68,
+    "price": 0.56,
+    "turnover": 0.00539
+   },
+   {
+    "amountYi": 0.03,
+    "code": "000826",
+    "name": "*ST启环",
+    "pct": -9.23,
+    "price": 0.59,
+    "turnover": 0.4042
+   },
+   {
+    "amountYi": 0,
+    "code": "603359",
+    "name": "*ST东珠",
+    "pct": -9.09,
+    "price": 0.5,
+    "turnover": 0.08178
    },
    {
     "amountYi": 0.01,
@@ -970,77 +1034,13 @@
     "amountYi": 0.07,
     "code": "002855",
     "name": "捷荣技术",
-    "pct": -5.96,
+    "pct": -5.89,
     "price": 12.15,
     "turnover": 0.22057
-   },
-   {
-    "amountYi": 0.09,
-    "code": "000430",
-    "name": "张家界",
-    "pct": -5.91,
-    "price": 6.22,
-    "turnover": 0.38979
-   },
-   {
-    "amountYi": 0.41,
-    "code": "000525",
-    "name": "红太阳",
-    "pct": -5.69,
-    "price": 5.8,
-    "turnover": 0.64053
-   },
-   {
-    "amountYi": 0.23,
-    "code": "300741",
-    "name": "华宝股份",
-    "pct": -5.48,
-    "price": 24,
-    "turnover": 0.15575
-   },
-   {
-    "amountYi": 0.24,
-    "code": "600280",
-    "name": "中央商场",
-    "pct": -5.29,
-    "price": 3.4,
-    "turnover": 0.6294
-   },
-   {
-    "amountYi": 0.45,
-    "code": "603778",
-    "name": "ST国晟",
-    "pct": -4.9,
-    "price": 3.5,
-    "turnover": 1.99366
-   },
-   {
-    "amountYi": 0.1,
-    "code": "600706",
-    "name": "曲江文旅",
-    "pct": -4.89,
-    "price": 7.2,
-    "turnover": 0.54257
-   },
-   {
-    "amountYi": 0.44,
-    "code": "002786",
-    "name": "银宝山新",
-    "pct": -4.82,
-    "price": 7.51,
-    "turnover": 1.20172
-   },
-   {
-    "amountYi": 0.35,
-    "code": "301391",
-    "name": "卡莱特",
-    "pct": -4.8,
-    "price": 80.89,
-    "turnover": 0.46405
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-14T01:26:13.698Z",
+   "checkedAt": "2026-12-14T01:26:58.632Z",
    "checks": [
     {
      "detail": "IT服务Ⅱ 涨停 2 家",
@@ -1082,6 +1082,11 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-14 09:24:21",
+    "title": "什么信号？“抛售美国”叙事退潮 华尔街大行集体看好美元强势延续！",
+    "url": "https://finance.eastmoney.com/a/202612143954466133.html"
+   },
    {
     "time": "2026-12-14 09:22:22",
     "title": "央行今日进行3190亿元人民币隔夜逆回购操作",
@@ -1151,11 +1156,6 @@
     "time": "2026-12-14 09:06:42",
     "title": "华电国际在湖南成立能源公司，注册资本16亿元",
     "url": "https://finance.eastmoney.com/a/202612143954465274.html"
-   },
-   {
-    "time": "2026-12-14 09:06:00",
-    "title": "蔚来：截至12月14日全国建成10054座充换电站",
-    "url": "https://finance.eastmoney.com/a/202612143954465131.html"
    }
   ],
   "sectors": [
@@ -1238,23 +1238,6 @@
       "pct": 9.96,
       "sealTime": "09:25",
       "theme": "酒店餐饮"
-     }
-    ]
-   },
-   {
-    "newsSource": "东方财富网",
-    "newsSummary": "消息面上，MiniMax日前开源M4模型，已在昇腾950DT和阿里平头哥真武M890超节点上完成推理部署，全国产SSD方案可降低约99.4%成本。",
-    "newsTime": "2026-12-11 09:44:14",
-    "newsTitle": "华为算力概念震荡回升 云鼎科技直线涨停",
-    "newsUrl": "https://finance.eastmoney.com/a/202612113953258843.html",
-    "stocks": [
-     {
-      "boards": null,
-      "code": "000409",
-      "name": "云鼎科技",
-      "pct": 9.78,
-      "sealTime": null,
-      "theme": ""
      }
     ]
    }
