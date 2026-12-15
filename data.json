@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-15T01:30:03.650573Z",
+ "syncedAt": "2026-12-15T01:31:06.826187Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -245,7 +245,7 @@
   "updatedAt": "2026-12-15T01:16:12.012Z"
  },
  "watch": {
-  "capturedAt": "2026-12-15T01:29:01.469Z",
+  "capturedAt": "2026-12-15T01:30:08.143Z",
   "downCount": null,
   "dtCount": 3,
   "earliest": [
@@ -417,10 +417,10 @@
   "gainers20": [
    {
     "code": "301661",
-    "gain20": 349.99,
+    "gain20": 353.2,
     "name": "猎奇智能",
-    "pctToday": -0.09,
-    "price": 438.88,
+    "pctToday": 0.62,
+    "price": 442.01,
     "rank": 1,
     "reason": null,
     "reasonCaliber": 3,
@@ -429,10 +429,10 @@
    },
    {
     "code": "688845",
-    "gain20": 169.53,
+    "gain20": 167.88,
     "name": "傲拓科技",
-    "pctToday": -0.93,
-    "price": 49,
+    "pctToday": -1.54,
+    "price": 48.7,
     "rank": 2,
     "reason": null,
     "reasonCaliber": 3,
@@ -441,10 +441,10 @@
    },
    {
     "code": "000158",
-    "gain20": 122.57,
+    "gain20": 119.56,
     "name": "常山北明",
-    "pctToday": -0.12,
-    "price": 25.15,
+    "pctToday": -1.47,
+    "price": 24.81,
     "rank": 3,
     "reason": null,
     "reasonCaliber": 3,
@@ -453,10 +453,10 @@
    },
    {
     "code": "688489",
-    "gain20": 112.11,
+    "gain20": 110.98,
     "name": "三未信安",
-    "pctToday": -1.18,
-    "price": 46.77,
+    "pctToday": -1.71,
+    "price": 46.52,
     "rank": 4,
     "reason": {
      "date": "2026-11-30 09:55:28",
@@ -476,10 +476,10 @@
    },
    {
     "code": "002642",
-    "gain20": 103.18,
+    "gain20": 106.06,
     "name": "荣联科技",
-    "pctToday": -2.97,
-    "price": 13.41,
+    "pctToday": -1.59,
+    "price": 13.6,
     "rank": 5,
     "reason": {
      "date": "2026-11-30 14:17:42",
@@ -500,10 +500,10 @@
    },
    {
     "code": "002268",
-    "gain20": 95.6,
+    "gain20": 95.83,
     "name": "电科网安",
-    "pctToday": -1.48,
-    "price": 25.35,
+    "pctToday": -1.36,
+    "price": 25.38,
     "rank": 6,
     "reason": null,
     "reasonCaliber": 3,
@@ -512,10 +512,10 @@
    },
    {
     "code": "301391",
-    "gain20": 89.84,
+    "gain20": 88.91,
     "name": "卡莱特",
-    "pctToday": -1.46,
-    "price": 73.81,
+    "pctToday": -1.94,
+    "price": 73.45,
     "rank": 7,
     "reason": null,
     "reasonCaliber": 3,
@@ -524,10 +524,10 @@
    },
    {
     "code": "000721",
-    "gain20": 83.71,
+    "gain20": 81.46,
     "name": "西安饮食",
-    "pctToday": 5.47,
-    "price": 10.6,
+    "pctToday": 4.18,
+    "price": 10.47,
     "rank": 8,
     "reason": {
      "date": "2026-12-07 09:42:28",
@@ -552,10 +552,10 @@
    },
    {
     "code": "301316",
-    "gain20": 77.51,
+    "gain20": 77.35,
     "name": "慧博云通",
-    "pctToday": -3.85,
-    "price": 57.69,
+    "pctToday": -3.93,
+    "price": 57.64,
     "rank": 9,
     "reason": null,
     "reasonCaliber": 3,
@@ -564,10 +564,10 @@
    },
    {
     "code": "000555",
-    "gain20": 77.38,
+    "gain20": 76.83,
     "name": "神州信息",
-    "pctToday": 6.67,
-    "price": 16,
+    "pctToday": 6.33,
+    "price": 15.95,
     "rank": 10,
     "reason": {
      "date": "2026-12-03 11:26:16",
@@ -736,7 +736,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-15T01:28:58.265Z",
+   "checkedAt": "2026-12-15T01:30:02.781Z",
    "checks": [
     {
      "detail": "电力 涨停 3 家",
