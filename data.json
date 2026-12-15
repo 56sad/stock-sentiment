@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-15T07:06:04.460615Z",
+ "syncedAt": "2026-12-15T07:07:00.885201Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -527,7 +527,7 @@
   "updatedAt": "2026-12-15T06:05:34.783Z"
  },
  "watch": {
-  "capturedAt": "2026-12-15T07:05:13.586Z",
+  "capturedAt": "2026-12-15T07:06:08.262Z",
   "downCount": 3260,
   "dtCount": 31,
   "earliest": [
@@ -1020,7 +1020,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-15T07:05:02.771Z",
+   "checkedAt": "2026-12-15T07:06:03.613Z",
    "checks": [
     {
      "detail": "半导体 涨停 5 家",
@@ -1029,7 +1029,7 @@
      "passed": true
     },
     {
-     "detail": "5 / 40 家，占 12.5%",
+     "detail": "5 / 41 家，占 12.2%",
      "key": "share",
      "label": "占当日涨停比例 ≥ 25%",
      "passed": false
@@ -1054,11 +1054,16 @@
    "resonance": [],
    "sectorName": "半导体",
    "sectorZt": 5,
-   "sharePct": 12.5,
-   "totalZt": 40,
+   "sharePct": 12.2,
+   "totalZt": 41,
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-15 15:02:51",
+    "title": "英国11月失业率为4.42%",
+    "url": "https://finance.eastmoney.com/a/202612153955697715.html"
+   },
    {
     "time": "2026-12-15 15:01:05",
     "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》",
@@ -1128,11 +1133,6 @@
     "time": "2026-12-15 14:50:54",
     "title": "巴西终止对印度农机轮胎反倾销调查",
     "url": "https://finance.eastmoney.com/a/202612153955689969.html"
-   },
-   {
-    "time": "2026-12-15 14:49:01",
-    "title": "红果短剧试推“1.9元免广告1天”选项 折算每月花费近60元",
-    "url": "https://finance.eastmoney.com/a/202612153955688491.html"
    }
   ],
   "sectors": [
@@ -1142,6 +1142,13 @@
     "leaderName": "电科芯片",
     "name": "半导体",
     "zt": 5
+   },
+   {
+    "leaderCode": "603370",
+    "leaderLb": 5,
+    "leaderName": "华新精科",
+    "name": "电机Ⅱ",
+    "zt": 4
    },
    {
     "leaderCode": "600376",
@@ -1155,13 +1162,6 @@
     "leaderLb": 1,
     "leaderName": "浙江荣泰",
     "name": "汽车零部",
-    "zt": 3
-   },
-   {
-    "leaderCode": "003021",
-    "leaderLb": 1,
-    "leaderName": "兆威机电",
-    "name": "电机Ⅱ",
     "zt": 3
    },
    {
@@ -1314,8 +1314,8 @@
   "tradeDate": "2026-12-15",
   "upCount": 2146,
   "watchQuotes": [],
-  "zbCount": 28,
-  "ztCount": 40
+  "zbCount": 27,
+  "ztCount": 41
  },
  "auctionDate": "2026-12-15",
  "auctionSeals": [
