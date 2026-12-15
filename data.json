@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-15T04:16:00.291645Z",
+ "syncedAt": "2026-12-15T04:17:03.132649Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -507,7 +507,7 @@
   "updatedAt": "2026-12-15T01:56:52.963Z"
  },
  "watch": {
-  "capturedAt": "2026-12-15T04:15:13.392Z",
+  "capturedAt": "2026-12-15T04:16:10.048Z",
   "downCount": null,
   "dtCount": 20,
   "earliest": [
@@ -1000,7 +1000,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-15T04:15:04.614Z",
+   "checkedAt": "2026-12-15T04:16:00.763Z",
    "checks": [
     {
      "detail": "电机Ⅱ 涨停 3 家",
@@ -1039,6 +1039,11 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-15 12:12:13",
+    "title": "日本30年期国债收益率下跌3个基点至3.78%",
+    "url": "https://finance.eastmoney.com/a/202612153955620981.html"
+   },
    {
     "time": "2026-12-15 12:10:11",
     "title": "港股午评：恒生指数跌1.24% 恒生科技指数跌1.56%",
@@ -1108,11 +1113,6 @@
     "time": "2026-12-15 11:35:51",
     "title": "LV发力高端户外赛道",
     "url": "https://finance.eastmoney.com/a/202612153955610517.html"
-   },
-   {
-    "time": "2026-12-15 11:35:01",
-    "title": "中国稀土集团增资至约94.7亿 增幅约9365%",
-    "url": "https://finance.eastmoney.com/a/202612153955610431.html"
    }
   ],
   "sectors": [
