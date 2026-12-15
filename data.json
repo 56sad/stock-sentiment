@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-15T01:27:05.515885Z",
+ "syncedAt": "2026-12-15T01:27:57.734325Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -245,7 +245,7 @@
   "updatedAt": "2026-12-15T01:16:12.012Z"
  },
  "watch": {
-  "capturedAt": "2026-12-15T01:26:01.293Z",
+  "capturedAt": "2026-12-15T01:27:05.873Z",
   "downCount": null,
   "dtCount": 3,
   "earliest": [
@@ -318,6 +318,14 @@
     "turnover": 0.86397
    },
    {
+    "amountYi": 0.09,
+    "code": "001259",
+    "name": "利仁科技",
+    "pct": 10.01,
+    "price": 40.67,
+    "turnover": 0.48754
+   },
+   {
     "amountYi": 0.14,
     "code": "605580",
     "name": "恒盛能源",
@@ -326,12 +334,12 @@
     "turnover": 0.29211
    },
    {
-    "amountYi": 0.09,
-    "code": "001259",
-    "name": "利仁科技",
+    "amountYi": 2.02,
+    "code": "002364",
+    "name": "中恒电气",
     "pct": 9.98,
-    "price": 40.67,
-    "turnover": 0.48754
+    "price": 26,
+    "turnover": 1.39409
    },
    {
     "amountYi": 0.53,
@@ -350,42 +358,34 @@
     "turnover": 1.30705
    },
    {
-    "amountYi": 2.02,
-    "code": "002364",
-    "name": "中恒电气",
-    "pct": 9.94,
-    "price": 26,
-    "turnover": 1.39409
-   },
-   {
     "amountYi": 0.09,
     "code": "920725",
     "name": "惠丰钻石",
-    "pct": 9.58,
+    "pct": 9.62,
     "price": 58.6,
     "turnover": 0.34064
-   },
-   {
-    "amountYi": 0.14,
-    "code": "600173",
-    "name": "卧龙新能",
-    "pct": 8.51,
-    "price": 6,
-    "turnover": 0.34434
    },
    {
     "amountYi": 0.32,
     "code": "600376",
     "name": "首开股份",
-    "pct": 8.4,
+    "pct": 8.78,
     "price": 2.85,
     "turnover": 0.43464
+   },
+   {
+    "amountYi": 0.14,
+    "code": "600173",
+    "name": "卧龙新能",
+    "pct": 8.7,
+    "price": 6,
+    "turnover": 0.34434
    },
    {
     "amountYi": 0.51,
     "code": "603191",
     "name": "望变电气",
-    "pct": 7.02,
+    "pct": 7.17,
     "price": 14.5,
     "turnover": 1.06163
    },
@@ -393,25 +393,25 @@
     "amountYi": 1.9,
     "code": "000555",
     "name": "神州信息",
-    "pct": 6.6,
+    "pct": 6.67,
     "price": 16,
     "turnover": 1.21765
+   },
+   {
+    "amountYi": 0.35,
+    "code": "001896",
+    "name": "豫能控股",
+    "pct": 5.98,
+    "price": 9.93,
+    "turnover": 0.22803
    },
    {
     "amountYi": 0.36,
     "code": "600172",
     "name": "黄河旋风",
-    "pct": 5.85,
+    "pct": 5.95,
     "price": 10.5,
     "turnover": 0.26873
-   },
-   {
-    "amountYi": 0.97,
-    "code": "000888",
-    "name": "峨眉山Ａ",
-    "pct": 5.79,
-    "price": 15.91,
-    "turnover": 1.16171
    }
   ],
   "gainers20": [
@@ -615,6 +615,14 @@
   ],
   "losers": [
    {
+    "amountYi": 0,
+    "code": "688130",
+    "name": "*ST晶华",
+    "pct": -20.01,
+    "price": 11.43,
+    "turnover": 0.02254
+   },
+   {
     "amountYi": 0.07,
     "code": "688511",
     "name": "天微电子",
@@ -631,6 +639,22 @@
     "turnover": 1.11613
    },
    {
+    "amountYi": 0.29,
+    "code": "000656",
+    "name": "金科股份",
+    "pct": -10.26,
+    "price": 0.7,
+    "turnover": 0.43666
+   },
+   {
+    "amountYi": 0.01,
+    "code": "000826",
+    "name": "*ST启环",
+    "pct": -10.17,
+    "price": 0.53,
+    "turnover": 0.16859
+   },
+   {
     "amountYi": 0.02,
     "code": "002514",
     "name": "*ST宝馨",
@@ -639,10 +663,50 @@
     "turnover": 0.22019
    },
    {
+    "amountYi": 0.03,
+    "code": "600537",
+    "name": "*ST亿晶",
+    "pct": -10,
+    "price": 0.72,
+    "turnover": 0.40415
+   },
+   {
+    "amountYi": 0.13,
+    "code": "605255",
+    "name": "天普股份",
+    "pct": -10,
+    "price": 45.81,
+    "turnover": 0.20547
+   },
+   {
+    "amountYi": 0.01,
+    "code": "000838",
+    "name": "*ST发展",
+    "pct": -10,
+    "price": 0.72,
+    "turnover": 0.08102
+   },
+   {
+    "amountYi": 0.09,
+    "code": "600156",
+    "name": "华升股份",
+    "pct": -9.94,
+    "price": 6.16,
+    "turnover": 0.34923
+   },
+   {
+    "amountYi": 0.01,
+    "code": "002630",
+    "name": "*ST华西",
+    "pct": -9.84,
+    "price": 1.1,
+    "turnover": 0.05465
+   },
+   {
     "amountYi": 0.24,
     "code": "002771",
     "name": "真视通",
-    "pct": -6.84,
+    "pct": -6.78,
     "price": 15.4,
     "turnover": 0.87058
    },
@@ -658,7 +722,7 @@
     "amountYi": 0.18,
     "code": "605179",
     "name": "一鸣食品",
-    "pct": -6.06,
+    "pct": -6.02,
     "price": 24.51,
     "turnover": 0.18065
    },
@@ -666,77 +730,13 @@
     "amountYi": 0.15,
     "code": "002786",
     "name": "银宝山新",
-    "pct": -6.06,
+    "pct": -5.91,
     "price": 6.68,
     "turnover": 0.46775
-   },
-   {
-    "amountYi": 0.07,
-    "code": "603729",
-    "name": "ST龙韵",
-    "pct": -5.94,
-    "price": 8.72,
-    "turnover": 0.83817
-   },
-   {
-    "amountYi": 0.11,
-    "code": "300577",
-    "name": "开润股份",
-    "pct": -5.85,
-    "price": 22.55,
-    "turnover": 0.34795
-   },
-   {
-    "amountYi": 0.18,
-    "code": "002123",
-    "name": "梦网科技",
-    "pct": -5.7,
-    "price": 7.8,
-    "turnover": 0.31767
-   },
-   {
-    "amountYi": 0.06,
-    "code": "301172",
-    "name": "君逸数码",
-    "pct": -5.29,
-    "price": 15.4,
-    "turnover": 0.24979
-   },
-   {
-    "amountYi": 0.26,
-    "code": "002197",
-    "name": "证通电子",
-    "pct": -4.9,
-    "price": 9.12,
-    "turnover": 0.53396
-   },
-   {
-    "amountYi": 0.05,
-    "code": "300427",
-    "name": "红相股份",
-    "pct": -4.76,
-    "price": 5.6,
-    "turnover": 0.16236
-   },
-   {
-    "amountYi": 0.04,
-    "code": "603421",
-    "name": "鼎信通讯",
-    "pct": -4.74,
-    "price": 5.63,
-    "turnover": 0.09594
-   },
-   {
-    "amountYi": 0.1,
-    "code": "603890",
-    "name": "春秋电子",
-    "pct": -4.69,
-    "price": 12.8,
-    "turnover": 0.157
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-15T01:25:57.804Z",
+   "checkedAt": "2026-12-15T01:26:57.049Z",
    "checks": [
     {
      "detail": "电力 涨停 3 家",
@@ -775,6 +775,11 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-15 09:25:38",
+    "title": "A股开盘：三大指数集体低开",
+    "url": "https://finance.eastmoney.com/a/202612153955534856.html"
+   },
    {
     "time": "2026-12-15 09:21:49",
     "title": "中望软件成立智能科技公司，含多项AI业务",
@@ -844,11 +849,6 @@
     "time": "2026-12-15 09:08:46",
     "title": "赛力斯发布物理AI品牌AIROB 首款消费级机器人12月17日亮相",
     "url": "https://finance.eastmoney.com/a/202612153955456422.html"
-   },
-   {
-    "time": "2026-12-15 09:06:12",
-    "title": "SpaceX星舰第16次试飞再次挑战回收助推器和飞船",
-    "url": "https://finance.eastmoney.com/a/202612153955425986.html"
    }
   ],
   "sectors": [
@@ -935,7 +935,7 @@
       "boards": null,
       "code": "002364",
       "name": "中恒电气",
-      "pct": 9.94,
+      "pct": 9.98,
       "sealTime": null,
       "theme": ""
      }
