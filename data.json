@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-16T04:50:19.885415Z",
+ "syncedAt": "2026-12-16T04:55:17.239671Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -245,7 +245,7 @@
   "updatedAt": "2026-12-16T01:21:58.755Z"
  },
  "watch": {
-  "capturedAt": "2026-12-16T04:49:18.825Z",
+  "capturedAt": "2026-12-16T04:54:12.061Z",
   "downCount": 3118,
   "dtCount": 13,
   "earliest": [
@@ -733,7 +733,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-16T04:49:06.538Z",
+   "checkedAt": "2026-12-16T04:54:02.879Z",
    "checks": [
     {
      "detail": "半导体 涨停 5 家",
@@ -775,6 +775,11 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-16 12:50:46",
+    "title": "OpenAI最强AI模型再秀惊人能力 GPT-6.3 Astra实测20分钟还原碎纸文件",
+    "url": "https://finance.eastmoney.com/a/202612163956750239.html"
+   },
    {
     "time": "2026-12-16 12:46:34",
     "title": "我国设置国家高原病医学中心",
@@ -844,11 +849,6 @@
     "time": "2026-12-16 12:09:38",
     "title": "字节发布视频生成模型Seedance2.6 Seedance3.0将于明年发布",
     "url": "https://finance.eastmoney.com/a/202612163956742810.html"
-   },
-   {
-    "time": "2026-12-16 12:04:14",
-    "title": "科大讯飞申请讯飞智牧等饲料种籽类商标",
-    "url": "https://finance.eastmoney.com/a/202612163956742045.html"
    }
   ],
   "sectors": [
