@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-17T06:11:01.226553Z",
+ "syncedAt": "2026-12-17T06:20:38.515899Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -504,7 +504,7 @@
   "updatedAt": "2026-12-17T01:33:04.430Z"
  },
  "watch": {
-  "capturedAt": "2026-12-17T06:10:02.245Z",
+  "capturedAt": "2026-12-17T06:20:01.323Z",
   "downCount": null,
   "dtCount": 5,
   "earliest": [
@@ -572,7 +572,7 @@
     "name": "慧为智能",
     "pct": 30,
     "price": 19.24,
-    "turnover": 20.63088
+    "turnover": 20.70947
    },
    {
     "amountYi": 2.88,
@@ -580,39 +580,39 @@
     "name": "统联精密",
     "pct": 20.02,
     "price": 27.1,
-    "turnover": 6.96474
+    "turnover": 6.96714
    },
    {
-    "amountYi": 1.42,
+    "amountYi": 1.43,
     "code": "301602",
     "name": "超研股份",
     "pct": 20.02,
     "price": 14.57,
-    "turnover": 4.94293
+    "turnover": 4.95281
    },
    {
-    "amountYi": 3.75,
+    "amountYi": 3.76,
     "code": "300608",
     "name": "思特奇",
     "pct": 20,
     "price": 12.9,
-    "turnover": 9.69278
+    "turnover": 9.70901
    },
    {
-    "amountYi": 22.58,
+    "amountYi": 22.64,
     "code": "300638",
     "name": "广和通",
     "pct": 19.99,
     "price": 21.25,
-    "turnover": 20.60055
+    "turnover": 20.65103
    },
    {
-    "amountYi": 2.85,
+    "amountYi": 2.91,
     "code": "301210",
     "name": "金杨精密",
     "pct": 19.99,
     "price": 34.76,
-    "turnover": 14.38146
+    "turnover": 14.66048
    },
    {
     "amountYi": 0.66,
@@ -620,80 +620,80 @@
     "name": "ST新元",
     "pct": 19.92,
     "price": 5.72,
-    "turnover": 4.62135
+    "turnover": 4.62256
    },
    {
-    "amountYi": 3.3,
-    "code": "300840",
-    "name": "酷特智能",
-    "pct": 15.92,
-    "price": 16.89,
-    "turnover": 11.62381
-   },
-   {
-    "amountYi": 4.47,
-    "code": "688315",
-    "name": "诺禾致源",
-    "pct": 15.72,
-    "price": 19.21,
-    "turnover": 5.82191
-   },
-   {
-    "amountYi": 9.18,
-    "code": "301252",
-    "name": "同星科技",
-    "pct": 14.85,
-    "price": 64.8,
-    "turnover": 10.86512
-   },
-   {
-    "amountYi": 5.04,
+    "amountYi": 5.19,
     "code": "688651",
     "name": "盛邦安全",
-    "pct": 14.37,
-    "price": 30.4,
-    "turnover": 36.22503
+    "pct": 15.88,
+    "price": 30.8,
+    "turnover": 37.2734
    },
    {
-    "amountYi": 7.76,
-    "code": "300461",
-    "name": "田中精机",
-    "pct": 13.01,
-    "price": 51.6,
-    "turnover": 10.87259
+    "amountYi": 3.35,
+    "code": "300840",
+    "name": "酷特智能",
+    "pct": 15.44,
+    "price": 16.82,
+    "turnover": 11.77146
    },
    {
-    "amountYi": 23.31,
+    "amountYi": 4.52,
+    "code": "688315",
+    "name": "诺禾致源",
+    "pct": 14.52,
+    "price": 19.01,
+    "turnover": 5.88181
+   },
+   {
+    "amountYi": 9.25,
+    "code": "301252",
+    "name": "同星科技",
+    "pct": 14.3,
+    "price": 64.49,
+    "turnover": 10.94143
+   },
+   {
+    "amountYi": 23.66,
     "code": "300369",
     "name": "绿盟科技",
-    "pct": 13,
-    "price": 15.21,
-    "turnover": 18.61975
+    "pct": 12.7,
+    "price": 15.17,
+    "turnover": 18.90334
    },
    {
-    "amountYi": 7.12,
-    "code": "300990",
-    "name": "同飞股份",
-    "pct": 12.47,
-    "price": 79.63,
-    "turnover": 11.2814
+    "amountYi": 7.89,
+    "code": "300461",
+    "name": "田中精机",
+    "pct": 12.51,
+    "price": 51.37,
+    "turnover": 11.0506
    },
    {
-    "amountYi": 13.35,
+    "amountYi": 0.99,
+    "code": "300419",
+    "name": "ST浩丰",
+    "pct": 11.85,
+    "price": 3.87,
+    "turnover": 7.28588
+   },
+   {
+    "amountYi": 13.88,
     "code": "300224",
     "name": "正海磁材",
     "pct": 11.71,
     "price": 15.07,
-    "turnover": 9.85612
+    "turnover": 10.23408
    }
   ],
   "gainers20": [
    {
     "code": "301661",
-    "gain20": 444.77,
+    "gain20": 450.58,
     "name": "猎奇智能",
-    "pctToday": -4.44,
-    "price": 531.31,
+    "pctToday": -3.42,
+    "price": 536.98,
     "rank": 1,
     "reason": null,
     "reasonCaliber": 3,
@@ -702,10 +702,10 @@
    },
    {
     "code": "688845",
-    "gain20": 168.54,
+    "gain20": 170.08,
     "name": "傲拓科技",
-    "pctToday": -2.75,
-    "price": 48.82,
+    "pctToday": -2.19,
+    "price": 49.1,
     "rank": 2,
     "reason": null,
     "reasonCaliber": 3,
@@ -714,10 +714,10 @@
    },
    {
     "code": "688489",
-    "gain20": 121.48,
+    "gain20": 120.31,
     "name": "三未信安",
-    "pctToday": 9.28,
-    "price": 47.33,
+    "pctToday": 8.7,
+    "price": 47.08,
     "rank": 3,
     "reason": {
      "date": "2026-11-30 09:55:28",
@@ -749,10 +749,10 @@
    },
    {
     "code": "301316",
-    "gain20": 108.3,
+    "gain20": 107.47,
     "name": "慧博云通",
-    "pctToday": -0.71,
-    "price": 60.24,
+    "pctToday": -1.1,
+    "price": 60,
     "rank": 5,
     "reason": null,
     "reasonCaliber": 3,
@@ -761,10 +761,10 @@
    },
    {
     "code": "002086",
-    "gain20": 107.04,
+    "gain20": 106.16,
     "name": "东方海洋",
-    "pctToday": 1.15,
-    "price": 7.06,
+    "pctToday": 0.72,
+    "price": 7.03,
     "rank": 6,
     "reason": {
      "date": "2026-11-26 09:40:36",
@@ -784,10 +784,10 @@
    },
    {
     "code": "301252",
-    "gain20": 104,
+    "gain20": 102.83,
     "name": "同星科技",
-    "pctToday": 14.84,
-    "price": 64.79,
+    "pctToday": 14.18,
+    "price": 64.42,
     "rank": 7,
     "reason": {
      "date": "2026-11-23 13:21:28",
@@ -808,10 +808,10 @@
    },
    {
     "code": "603926",
-    "gain20": 87.71,
+    "gain20": 86.79,
     "name": "铁流股份",
-    "pctToday": 4.47,
-    "price": 26.43,
+    "pctToday": 3.95,
+    "price": 26.3,
     "rank": 8,
     "reason": null,
     "reasonCaliber": 3,
@@ -820,10 +820,10 @@
    },
    {
     "code": "603232",
-    "gain20": 81.05,
+    "gain20": 81.22,
     "name": "格尔软件",
-    "pctToday": 7.85,
-    "price": 21.98,
+    "pctToday": 7.95,
+    "price": 22,
     "rank": 9,
     "reason": {
      "date": "2026-12-04 09:26:50",
@@ -874,28 +874,28 @@
   ],
   "indices": [
    {
-    "amountYi": 5179,
+    "amountYi": 5308,
     "name": "上证指数",
-    "pct": -0.03,
-    "price": 3620.8969
+    "pct": -0.14,
+    "price": 3617.0972
    },
    {
-    "amountYi": 6080,
+    "amountYi": 6223,
     "name": "深证成指",
-    "pct": 0.36,
-    "price": 10844.729
+    "pct": 0.23,
+    "price": 10831.575
    },
    {
-    "amountYi": 2858,
+    "amountYi": 2924,
     "name": "创业板指",
-    "pct": 0.57,
-    "price": 2372.616
+    "pct": 0.43,
+    "price": 2369.461
    },
    {
-    "amountYi": 3260,
+    "amountYi": 3343,
     "name": "沪深300",
-    "pct": 0.01,
-    "price": 3995.4931
+    "pct": -0.08,
+    "price": 3991.8521
    }
   ],
   "losers": [
@@ -905,7 +905,7 @@
     "name": "ST南都",
     "pct": -20.11,
     "price": 1.39,
-    "turnover": 10.22517
+    "turnover": 10.2562
    },
    {
     "amountYi": 0.02,
@@ -913,15 +913,15 @@
     "name": "*ST晶华",
     "pct": -20.02,
     "price": 7.31,
-    "turnover": 0.34668
+    "turnover": 0.35799
    },
    {
-    "amountYi": 3.23,
+    "amountYi": 3.39,
     "code": "300949",
     "name": "奥雅股份",
-    "pct": -12.11,
-    "price": 42.98,
-    "turnover": 14.4892
+    "pct": -13.44,
+    "price": 42.33,
+    "turnover": 15.22391
    },
    {
     "amountYi": 0.01,
@@ -929,7 +929,7 @@
     "name": "*ST启环",
     "pct": -10.42,
     "price": 0.43,
-    "turnover": 0.09841
+    "turnover": 0.0999
    },
    {
     "amountYi": 0.5,
@@ -937,7 +937,7 @@
     "name": "ST龙元",
     "pct": -10.28,
     "price": 0.96,
-    "turnover": 3.30003
+    "turnover": 3.30647
    },
    {
     "amountYi": 1.17,
@@ -945,23 +945,23 @@
     "name": "福星股份",
     "pct": -10.28,
     "price": 0.96,
-    "turnover": 7.60214
+    "turnover": 7.6222
    },
    {
-    "amountYi": 0.63,
+    "amountYi": 0.65,
     "code": "002431",
     "name": "ST棕榈",
     "pct": -10.28,
     "price": 0.96,
-    "turnover": 3.57019
+    "turnover": 3.68026
    },
    {
-    "amountYi": 0.65,
+    "amountYi": 0.66,
     "code": "002542",
     "name": "*ST中岩",
     "pct": -10.26,
     "price": 1.4,
-    "turnover": 2.55447
+    "turnover": 2.58085
    },
    {
     "amountYi": 0.25,
@@ -969,15 +969,15 @@
     "name": "ST云网",
     "pct": -10.24,
     "price": 1.14,
-    "turnover": 2.59669
+    "turnover": 2.61457
    },
    {
-    "amountYi": 0.47,
+    "amountYi": 0.48,
     "code": "002193",
     "name": "ST如意",
     "pct": -10.1,
     "price": 2.67,
-    "turnover": 6.66563
+    "turnover": 6.79566
    },
    {
     "amountYi": 0.04,
@@ -985,7 +985,7 @@
     "name": "*ST华西",
     "pct": -10.1,
     "price": 0.89,
-    "turnover": 0.36765
+    "turnover": 0.3724
    },
    {
     "amountYi": 0.28,
@@ -993,7 +993,7 @@
     "name": "建研院",
     "pct": -10.02,
     "price": 4.13,
-    "turnover": 1.34976
+    "turnover": 1.3667
    },
    {
     "amountYi": 0.58,
@@ -1001,7 +1001,7 @@
     "name": "*ST海利",
     "pct": -10,
     "price": 2.61,
-    "turnover": 3.30851
+    "turnover": 3.331
    },
    {
     "amountYi": 0.35,
@@ -1009,19 +1009,19 @@
     "name": "ST雪发",
     "pct": -10,
     "price": 3.87,
-    "turnover": 1.60307
+    "turnover": 1.60676
    },
    {
-    "amountYi": 0.45,
+    "amountYi": 0.46,
     "code": "002501",
     "name": "*ST利源",
     "pct": -10,
     "price": 0.72,
-    "turnover": 1.76239
+    "turnover": 1.77037
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-17T06:10:00.906Z",
+   "checkedAt": "2026-12-17T06:19:59.578Z",
    "checks": [
     {
      "detail": "通信设备 涨停 5 家",
@@ -1042,19 +1042,17 @@
      "passed": true
     },
     {
-     "detail": "上证 -0.03% · 沪深300 +0.01%",
+     "detail": "上证 -0.14% · 沪深300 -0.08%",
      "key": "resonance",
      "label": "指数共振（指数不跌或上涨家数占优）",
-     "passed": true
+     "passed": false
     }
    ],
    "firstTriggeredAt": null,
    "leaderCode": "000586",
    "leaderLb": 2,
    "leaderName": "汇源通信",
-   "resonance": [
-    "沪深300 不跌（+0.01%）"
-   ],
+   "resonance": [],
    "sectorName": "通信设备",
    "sectorZt": 5,
    "sharePct": 11.1,
@@ -1062,6 +1060,46 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-17 14:16:00",
+    "title": "260万辆新能源车到脱保期！电池“换不起修不了”困局求解",
+    "url": "https://finance.eastmoney.com/a/202612173957568758.html"
+   },
+   {
+    "time": "2026-12-17 14:13:53",
+    "title": "《核技术应用产业发展指导意见》印发 加快培育壮大科技领军企业",
+    "url": "https://finance.eastmoney.com/a/202612173957859633.html"
+   },
+   {
+    "time": "2026-12-17 14:13:39",
+    "title": "现货白银日内涨超2%",
+    "url": "https://finance.eastmoney.com/a/202612173957858640.html"
+   },
+   {
+    "time": "2026-12-17 14:13:00",
+    "title": "十三部门：推动西北地区在辐射源应用、核医学诊疗等优势领域培育产业增长点",
+    "url": "https://finance.eastmoney.com/a/202612173957859486.html"
+   },
+   {
+    "time": "2026-12-17 14:12:25",
+    "title": "海光信息副总裁应志伟：国产算力要提高“有效供给”",
+    "url": "https://finance.eastmoney.com/a/202612173957825520.html"
+   },
+   {
+    "time": "2026-12-17 14:12:00",
+    "title": "开普勒机器人接入OpenAI GPT-6.3 Astra 具身智能能力实现较大提升",
+    "url": "https://finance.eastmoney.com/a/202612173957858225.html"
+   },
+   {
+    "time": "2026-12-17 14:11:03",
+    "title": "小鹏汽车成被执行人 执行标的超565万元",
+    "url": "https://finance.eastmoney.com/a/202612173957851691.html"
+   },
+   {
+    "time": "2026-12-17 14:09:25",
+    "title": "美国四州起诉Anthropic等AI巨头 指控高风险技术或威胁公共安全",
+    "url": "https://finance.eastmoney.com/a/202612173957842279.html"
+   },
    {
     "time": "2026-12-17 14:05:45",
     "title": "十三部门印发指导意见 推动核技术多点赋能实体经济与民生领域",
@@ -1096,46 +1134,6 @@
     "time": "2026-12-17 13:55:52",
     "title": "印尼2026年1-10月天然橡胶出口到中国同比下降55%",
     "url": "https://finance.eastmoney.com/a/202612173957851361.html"
-   },
-   {
-    "time": "2026-12-17 13:55:09",
-    "title": "雷柏科技成立昭元创新科技公司，含大数据服务业务",
-    "url": "https://finance.eastmoney.com/a/202612173957851062.html"
-   },
-   {
-    "time": "2026-12-17 13:53:39",
-    "title": "意大利多个知名景点将涨价",
-    "url": "https://finance.eastmoney.com/a/202612173957848553.html"
-   },
-   {
-    "time": "2026-12-17 13:53:00",
-    "title": "上海：鼓励金融机构围绕消费者购买人工智能产品的金融需求开发相关金融产品和服务",
-    "url": "https://finance.eastmoney.com/a/202612173957849642.html"
-   },
-   {
-    "time": "2026-12-17 13:50:47",
-    "title": "曼恩斯特新设能源投资公司，含新能源汽车业务",
-    "url": "https://finance.eastmoney.com/a/202612173957848456.html"
-   },
-   {
-    "time": "2026-12-17 13:49:09",
-    "title": "AI“鬼故事”：大多收入来自循环融资 芯片、大模型和云厂商无一例外！",
-    "url": "https://finance.eastmoney.com/a/202612173957829812.html"
-   },
-   {
-    "time": "2026-12-17 13:48:00",
-    "title": "上海：加快养老机器人、陪伴机器人、人工智能生活助手等智能服务应用",
-    "url": "https://finance.eastmoney.com/a/202612173957848391.html"
-   },
-   {
-    "time": "2026-12-17 13:48:00",
-    "title": "上海：加速推动多模态智能体与AI手机、服务器、消费级机器人、AI眼镜等智能终端深度融合应用",
-    "url": "https://finance.eastmoney.com/a/202612173957847413.html"
-   },
-   {
-    "time": "2026-12-17 13:48:00",
-    "title": "上海：力争到2028年上海“人工智能+消费”规模显著提升",
-    "url": "https://finance.eastmoney.com/a/202612173957847338.html"
    }
   ],
   "sectors": [
@@ -1308,7 +1306,7 @@
   "tradeDate": "2026-12-17",
   "upCount": null,
   "watchQuotes": [],
-  "zbCount": 26,
+  "zbCount": 27,
   "ztCount": 45
  },
  "auctionDate": "2026-12-17",
