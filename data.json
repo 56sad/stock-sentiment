@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-17T04:20:38.524358Z",
+ "syncedAt": "2026-12-17T04:25:09.239887Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -504,7 +504,7 @@
   "updatedAt": "2026-12-17T01:33:04.430Z"
  },
  "watch": {
-  "capturedAt": "2026-12-17T04:20:08.099Z",
+  "capturedAt": "2026-12-17T04:24:10.686Z",
   "downCount": 2645,
   "dtCount": 6,
   "earliest": [
@@ -1009,7 +1009,7 @@
    }
   ],
   "mainline": {
-   "checkedAt": "2026-12-17T04:20:02.565Z",
+   "checkedAt": "2026-12-17T04:23:57.516Z",
    "checks": [
     {
      "detail": "通信设备 涨停 5 家",
@@ -1050,6 +1050,16 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-17 12:17:51",
+    "title": "日经225指数扩大涨幅",
+    "url": "https://finance.eastmoney.com/a/202612173957819314.html"
+   },
+   {
+    "time": "2026-12-17 12:17:28",
+    "title": "12月17日午间新闻精选",
+    "url": "https://finance.eastmoney.com/a/202612173957819429.html"
+   },
    {
     "time": "2026-12-17 12:14:51",
     "title": "美国警方截获两辆被盗半挂卡车 追回价值超2亿美元英伟达芯片",
@@ -1114,16 +1124,6 @@
     "time": "2026-12-17 11:39:44",
     "title": "午间涨跌停股分析：39只涨停股、20只跌停股，网络安全概念震荡反弹，二六三8天6板，中安科、太极股份涨停",
     "url": "https://finance.eastmoney.com/a/202612173957812123.html"
-   },
-   {
-    "time": "2026-12-17 11:35:22",
-    "title": "布伦特原油突破88美元/桶",
-    "url": "https://finance.eastmoney.com/a/202612173957807637.html"
-   },
-   {
-    "time": "2026-12-17 11:32:48",
-    "title": "ETF午盘：能源化工ETF建信领涨4.82% 半导体设备ETF万家领跌1.93%",
-    "url": "https://finance.eastmoney.com/a/202612173957807462.html"
    }
   ],
   "sectors": [
