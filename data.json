@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-17T01:11:12.985781Z",
+ "syncedAt": "2026-12-17T01:21:05.795206Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -1260,57 +1260,229 @@
   "zbCount": 21,
   "ztCount": 32
  },
- "auctionDate": "2026-12-16",
+ "auctionDate": "2026-12-17",
  "auctionSeals": [
   {
-   "capturedAt": "2026-12-16T01:25:27.469Z",
-   "date": "2026-12-16",
-   "note": "封单额取东方财富涨停池「封板资金」，为 09:25 竞价撮合后涨停价上的封单队列金额",
+   "capturedAt": "2026-12-17T01:15:28.264Z",
+   "date": "2026-12-17",
+   "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；新浪全市场扫描筛选（含 ST 与北交所），板块经东方财富行业分类补查；个别股票板块未取到，归入「未知板块」，不参与最强板块判定",
    "sectorRanking": [
     {
-     "count": 1,
-     "name": "摩托车及",
-     "totalSealYi": 1.69
-    },
-    {
-     "count": 1,
-     "name": "房地产开",
-     "totalSealYi": 1.49
+     "count": 14,
+     "name": "未知板块",
+     "totalSealYi": 53.11
     }
    ],
-   "slot": "0925",
-   "slotLabel": "09:25",
-   "source": "ztpool",
+   "slot": "0915",
+   "slotLabel": "09:15",
+   "source": "auction-scan",
    "stocks": [
     {
-     "boards": 1,
+     "boards": null,
      "code": "601777",
      "name": "千里科技",
-     "pct": 10.06,
-     "price": 6.78,
-     "sealTime": "09:25",
-     "sealYi": 1.69,
-     "sector": "摩托车及"
+     "pct": 10.03,
+     "price": 7.46,
+     "sealTime": null,
+     "sealYi": 13.66,
+     "sector": "未知板块"
     },
     {
-     "boards": 3,
+     "boards": null,
+     "code": "002045",
+     "name": "国光电器",
+     "pct": 9.97,
+     "price": 12.24,
+     "sealTime": null,
+     "sealYi": 7.45,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "600877",
+     "name": "电科芯片",
+     "pct": 10.04,
+     "price": 13.7,
+     "sealTime": null,
+     "sealYi": 5.46,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "002641",
+     "name": "公元股份",
+     "pct": 9.92,
+     "price": 3.88,
+     "sealTime": null,
+     "sealYi": 4.32,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
      "code": "600376",
      "name": "首开股份",
-     "pct": 10.07,
-     "price": 3.17,
-     "sealTime": "09:25",
-     "sealYi": 1.49,
-     "sector": "房地产开"
+     "pct": 10.09,
+     "price": 3.49,
+     "sealTime": null,
+     "sealYi": 3.34,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "002009",
+     "name": "天奇股份",
+     "pct": 9.99,
+     "price": 19.16,
+     "sealTime": null,
+     "sealYi": 3.21,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "300337",
+     "name": "银邦股份",
+     "pct": 20.05,
+     "price": 9.1,
+     "sealTime": null,
+     "sealYi": 2.53,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "000586",
+     "name": "汇源通信",
+     "pct": 9.96,
+     "price": 11.26,
+     "sealTime": null,
+     "sealYi": 2.33,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "603687",
+     "name": "大胜达",
+     "pct": 10.02,
+     "price": 14.06,
+     "sealTime": null,
+     "sealYi": 2.17,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "002133",
+     "name": "广宇集团",
+     "pct": 10.11,
+     "price": 3.05,
+     "sealTime": null,
+     "sealYi": 2.06,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "603686",
+     "name": "福龙马",
+     "pct": 9.98,
+     "price": 14.77,
+     "sealTime": null,
+     "sealYi": 2.06,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "002212",
+     "name": "天融信",
+     "pct": 10.04,
+     "price": 7.67,
+     "sealTime": null,
+     "sealYi": 1.79,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "001208",
+     "name": "华菱线缆",
+     "pct": 9.96,
+     "price": 12.36,
+     "sealTime": null,
+     "sealYi": 1.62,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "603183",
+     "name": "建研院",
+     "pct": 10.02,
+     "price": 5.05,
+     "sealTime": null,
+     "sealYi": 1.11,
+     "sector": "未知板块"
     }
    ],
    "thresholdYi": 1,
-   "topSector": {
-    "count": 1,
-    "name": "摩托车及",
-    "totalSealYi": 1.69
-   },
-   "totalCount": 2,
-   "totalSealYi": 3.18
+   "topSector": null,
+   "totalCount": 14,
+   "totalSealYi": 53.11
+  },
+  {
+   "capturedAt": "2026-12-17T01:20:22.959Z",
+   "date": "2026-12-17",
+   "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；新浪全市场扫描筛选（含 ST 与北交所），板块经东方财富行业分类补查；个别股票板块未取到，归入「未知板块」，不参与最强板块判定",
+   "sectorRanking": [
+    {
+     "count": 4,
+     "name": "未知板块",
+     "totalSealYi": 15.15
+    }
+   ],
+   "slot": "0920",
+   "slotLabel": "09:20",
+   "source": "auction-scan",
+   "stocks": [
+    {
+     "boards": null,
+     "code": "601777",
+     "name": "千里科技",
+     "pct": 10.03,
+     "price": 7.46,
+     "sealTime": null,
+     "sealYi": 7.07,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "600877",
+     "name": "电科芯片",
+     "pct": 10.04,
+     "price": 13.7,
+     "sealTime": null,
+     "sealYi": 4.74,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "002641",
+     "name": "公元股份",
+     "pct": 9.92,
+     "price": 3.88,
+     "sealTime": null,
+     "sealYi": 2.19,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "000586",
+     "name": "汇源通信",
+     "pct": 9.96,
+     "price": 11.26,
+     "sealTime": null,
+     "sealYi": 1.15,
+     "sector": "未知板块"
+    }
+   ],
+   "thresholdYi": 1,
+   "topSector": null,
+   "totalCount": 4,
+   "totalSealYi": 15.15
   }
  ]
 }
