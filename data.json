@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-18T01:26:05.140738Z",
+ "syncedAt": "2026-12-18T01:29:04.977113Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -554,18 +554,161 @@
   "updatedAt": "2026-12-17T07:30:21.088Z"
  },
  "watch": {
-  "capturedAt": "2026-12-18T01:25:09.319Z",
+  "capturedAt": "2026-12-18T01:27:58.107Z",
   "downCount": null,
-  "dtCount": 0,
-  "earliest": [],
-  "gainers": [],
+  "dtCount": 4,
+  "earliest": [
+   {
+    "code": "002045",
+    "lbc": 3,
+    "name": "国光电器",
+    "sector": "消费电子",
+    "time": "09:25"
+   },
+   {
+    "code": "002583",
+    "lbc": 2,
+    "name": "海能达",
+    "sector": "通信设备",
+    "time": "09:25"
+   },
+   {
+    "code": "603266",
+    "lbc": 2,
+    "name": "天龙股份",
+    "sector": "汽车零部",
+    "time": "09:25"
+   }
+  ],
+  "gainers": [
+   {
+    "amountYi": 0.14,
+    "code": "920097",
+    "name": "N泓毅",
+    "pct": 12.01,
+    "price": 15.11,
+    "turnover": 2.09316
+   },
+   {
+    "amountYi": 0.32,
+    "code": "300050",
+    "name": "世纪鼎利",
+    "pct": 10.64,
+    "price": 6.03,
+    "turnover": 0.98726
+   },
+   {
+    "amountYi": 0.02,
+    "code": "603825",
+    "name": "ST华扬",
+    "pct": 10.07,
+    "price": 6.45,
+    "turnover": 0.1202
+   },
+   {
+    "amountYi": 0.11,
+    "code": "603266",
+    "name": "天龙股份",
+    "pct": 10.02,
+    "price": 17.02,
+    "turnover": 0.32803
+   },
+   {
+    "amountYi": 0.72,
+    "code": "002583",
+    "name": "海能达",
+    "pct": 9.98,
+    "price": 10.25,
+    "turnover": 0.54559
+   },
+   {
+    "amountYi": 0.69,
+    "code": "002045",
+    "name": "国光电器",
+    "pct": 9.97,
+    "price": 13.46,
+    "turnover": 0.90821
+   },
+   {
+    "amountYi": 0.77,
+    "code": "000586",
+    "name": "汇源通信",
+    "pct": 9.95,
+    "price": 12.38,
+    "turnover": 3.25791
+   },
+   {
+    "amountYi": 0.17,
+    "code": "603758",
+    "name": "秦安股份",
+    "pct": 9.62,
+    "price": 10.6,
+    "turnover": 0.37281
+   },
+   {
+    "amountYi": 0.19,
+    "code": "002547",
+    "name": "*ST春兴",
+    "pct": 9.62,
+    "price": 1.14,
+    "turnover": 1.53148
+   },
+   {
+    "amountYi": 0.21,
+    "code": "002660",
+    "name": "茂硕电源",
+    "pct": 9.6,
+    "price": 7.99,
+    "turnover": 0.76463
+   },
+   {
+    "amountYi": 0.09,
+    "code": "688478",
+    "name": "晶升股份",
+    "pct": 9.49,
+    "price": 30.22,
+    "turnover": 0.21958
+   },
+   {
+    "amountYi": 0.04,
+    "code": "002514",
+    "name": "*ST宝馨",
+    "pct": 9.04,
+    "price": 1.81,
+    "turnover": 0.43454
+   },
+   {
+    "amountYi": 0.11,
+    "code": "688185",
+    "name": "康希诺",
+    "pct": 8.91,
+    "price": 62,
+    "turnover": 0.15983
+   },
+   {
+    "amountYi": 0.94,
+    "code": "600376",
+    "name": "首开股份",
+    "pct": 8.88,
+    "price": 3.8,
+    "turnover": 0.95951
+   },
+   {
+    "amountYi": 0.23,
+    "code": "688234",
+    "name": "天岳先进",
+    "pct": 8.25,
+    "price": 88.59,
+    "turnover": 0.05992
+   }
+  ],
   "gainers20": [
    {
     "code": "301661",
-    "gain20": 457.77,
+    "gain20": 479.47,
     "name": "猎奇智能",
-    "pctToday": -2.16,
-    "price": 543.99,
+    "pctToday": 3.89,
+    "price": 565.16,
     "rank": 1,
     "reason": null,
     "reasonCaliber": 3,
@@ -574,10 +717,10 @@
    },
    {
     "code": "688845",
-    "gain20": 168.81,
+    "gain20": 172.28,
     "name": "傲拓科技",
-    "pctToday": -2.65,
-    "price": 48.87,
+    "pctToday": 1.29,
+    "price": 49.5,
     "rank": 2,
     "reason": null,
     "reasonCaliber": 3,
@@ -585,59 +728,12 @@
     "themeTag": null
    },
    {
-    "code": "688489",
-    "gain20": 114.69,
-    "name": "三未信安",
-    "pctToday": 5.93,
-    "price": 45.88,
-    "rank": 3,
-    "reason": {
-     "date": "2026-11-30 09:55:28",
-     "drivers": [
-      "行业变化"
-     ],
-     "followUp": null,
-     "reportCount": 1,
-     "summary": "消息面上，据媒体报道，多位顶尖专家认为，前沿AI公司可能已经在密码学领域取得尚未公开的重大突破，最快或在几个月内冲击现有加密体系。",
-     "title": "网络安全概念震荡走高 三未信安20cm涨停",
-     "trigger": "据媒体报道，多位顶尖专家认为，前沿AI公司可能已经在密码学领域取得尚未公开的重大突破，最快或在几个月内冲击现有加密体系。",
-     "url": "http://finance.eastmoney.com/a/202611303942635726.html"
-    },
-    "reasonCaliber": 3,
-    "sector": "计算机设备",
-    "themeTag": null
-   },
-   {
-    "code": "002268",
-    "gain20": 109.67,
-    "name": "电科网安",
-    "pctToday": 10.02,
-    "price": 26.02,
-    "rank": 4,
-    "reason": null,
-    "reasonCaliber": 3,
-    "sector": "计算机设备",
-    "themeTag": "量子科技+抗量子密码+网络安全+央企背景"
-   },
-   {
-    "code": "301316",
-    "gain20": 106.05,
-    "name": "慧博云通",
-    "pctToday": -1.78,
-    "price": 59.59,
-    "rank": 5,
-    "reason": null,
-    "reasonCaliber": 3,
-    "sector": "IT服务Ⅱ",
-    "themeTag": null
-   },
-   {
     "code": "301252",
-    "gain20": 103.75,
+    "gain20": 132.34,
     "name": "同星科技",
-    "pctToday": 14.69,
-    "price": 64.71,
-    "rank": 6,
+    "pctToday": 5.92,
+    "price": 68.54,
+    "rank": 3,
     "reason": {
      "date": "2026-11-23 13:21:28",
      "drivers": [
@@ -656,47 +752,59 @@
     "themeTag": null
    },
    {
-    "code": "002086",
-    "gain20": 98.24,
-    "name": "东方海洋",
-    "pctToday": -3.15,
-    "price": 6.76,
-    "rank": 7,
+    "code": "002268",
+    "gain20": 131.75,
+    "name": "电科网安",
+    "pctToday": 4.92,
+    "price": 27.3,
+    "rank": 4,
+    "reason": null,
+    "reasonCaliber": 3,
+    "sector": "计算机设备",
+    "themeTag": null
+   },
+   {
+    "code": "688489",
+    "gain20": 130.08,
+    "name": "三未信安",
+    "pctToday": 0.7,
+    "price": 46.2,
+    "rank": 5,
     "reason": {
-     "date": "2026-11-26 09:40:36",
+     "date": "2026-11-30 09:55:28",
      "drivers": [
       "行业变化"
      ],
      "followUp": null,
      "reportCount": 1,
-     "summary": "消息面上，11月中旬，秘鲁超级蒸汽鱼粉报价达到26500元/吨，普通级约23500元/吨，而去年同期超级蒸汽鱼粉的价格还在16900元至17000元/吨。",
-     "title": "水产板块异动拉升 东方海洋5天4板",
-     "trigger": "11月中旬，秘鲁超级蒸汽鱼粉报价达到26500元/吨，普通级约23500元/吨，而去年同期超级蒸汽鱼粉的价格还在16900元至17000元/吨。",
-     "url": "http://finance.eastmoney.com/a/202611263940414377.html"
+     "summary": "消息面上，据媒体报道，多位顶尖专家认为，前沿AI公司可能已经在密码学领域取得尚未公开的重大突破，最快或在几个月内冲击现有加密体系。",
+     "title": "网络安全概念震荡走高 三未信安20cm涨停",
+     "trigger": "据媒体报道，多位顶尖专家认为，前沿AI公司可能已经在密码学领域取得尚未公开的重大突破，最快或在几个月内冲击现有加密体系。",
+     "url": "http://finance.eastmoney.com/a/202611303942635726.html"
     },
     "reasonCaliber": 3,
-    "sector": "农产品加工",
+    "sector": "计算机设备",
     "themeTag": null
    },
    {
-    "code": "603926",
-    "gain20": 84.8,
-    "name": "铁流股份",
-    "pctToday": 2.85,
-    "price": 26.02,
-    "rank": 8,
+    "code": "301316",
+    "gain20": 125.11,
+    "name": "慧博云通",
+    "pctToday": -0.42,
+    "price": 59.34,
+    "rank": 6,
     "reason": null,
     "reasonCaliber": 3,
-    "sector": "汽车零部件",
+    "sector": "IT服务Ⅱ",
     "themeTag": null
    },
    {
     "code": "603009",
-    "gain20": 80.39,
+    "gain20": 94.31,
     "name": "北特科技",
-    "pctToday": 10,
+    "pctToday": 0,
     "price": 79.86,
-    "rank": 9,
+    "rank": 7,
     "reason": {
      "date": "2026-12-07 11:29:02",
      "drivers": [
@@ -717,58 +825,246 @@
     },
     "reasonCaliber": 3,
     "sector": "汽车零部件",
-    "themeTag": "人形机器人丝杠+昆山基地投产+汽车零部件"
+    "themeTag": null
+   },
+   {
+    "code": "603926",
+    "gain20": 90.52,
+    "name": "铁流股份",
+    "pctToday": -1.15,
+    "price": 25.72,
+    "rank": 8,
+    "reason": null,
+    "reasonCaliber": 3,
+    "sector": "汽车零部件",
+    "themeTag": null
    },
    {
     "code": "603080",
-    "gain20": 79.8,
+    "gain20": 90.16,
     "name": "新疆火炬",
-    "pctToday": 8.51,
-    "price": 29.47,
-    "rank": 10,
+    "pctToday": 0.98,
+    "price": 29.76,
+    "rank": 9,
     "reason": null,
     "reasonCaliber": 3,
     "sector": "燃气Ⅱ",
+    "themeTag": null
+   },
+   {
+    "code": "301287",
+    "gain20": 88,
+    "name": "康力源",
+    "pctToday": 0.16,
+    "price": 54.99,
+    "rank": 10,
+    "reason": null,
+    "reasonCaliber": 3,
+    "sector": "文娱用品",
     "themeTag": null
    }
   ],
   "indices": [
    {
-    "amountYi": 0,
+    "amountYi": 59,
     "name": "上证指数",
-    "pct": -0.05,
-    "price": 3614.1228
+    "pct": 0.27,
+    "price": 3625.9458
+   },
+   {
+    "amountYi": 78,
+    "name": "深证成指",
+    "pct": 0.89,
+    "price": 10909.466
+   },
+   {
+    "amountYi": 34,
+    "name": "创业板指",
+    "pct": 1.32,
+    "price": 2397.66
+   },
+   {
+    "amountYi": 36,
+    "name": "沪深300",
+    "pct": 0.4,
+    "price": 4008.4424
+   }
+  ],
+  "losers": [
+   {
+    "amountYi": 0.37,
+    "code": "300427",
+    "name": "红相股份",
+    "pct": -20.08,
+    "price": 4.18,
+    "turnover": 1.75388
+   },
+   {
+    "amountYi": 0.01,
+    "code": "688130",
+    "name": "*ST晶华",
+    "pct": -19.97,
+    "price": 5.85,
+    "turnover": 0.1485
+   },
+   {
+    "amountYi": 0.05,
+    "code": "300044",
+    "name": "*ST赛为",
+    "pct": -12.63,
+    "price": 0.83,
+    "turnover": 0.86983
+   },
+   {
+    "amountYi": 0.01,
+    "code": "000656",
+    "name": "金科股份",
+    "pct": -10.53,
+    "price": 0.51,
+    "turnover": 0.01337
+   },
+   {
+    "amountYi": 0.1,
+    "code": "600491",
+    "name": "ST龙元",
+    "pct": -10.42,
+    "price": 0.86,
+    "turnover": 0.75758
+   },
+   {
+    "amountYi": 0.04,
+    "code": "600239",
+    "name": "ST云城",
+    "pct": -10.28,
+    "price": 0.96,
+    "turnover": 0.27821
+   },
+   {
+    "amountYi": 0.01,
+    "code": "600537",
+    "name": "*ST亿晶",
+    "pct": -10.17,
+    "price": 0.53,
+    "turnover": 0.13516
    },
    {
     "amountYi": 0,
-    "name": "沪深300",
-    "pct": -0.07,
-    "price": 3989.7796
+    "code": "000838",
+    "name": "*ST发展",
+    "pct": -10.17,
+    "price": 0.53,
+    "turnover": 0.06165
+   },
+   {
+    "amountYi": 0.01,
+    "code": "002630",
+    "name": "*ST华西",
+    "pct": -10.11,
+    "price": 0.8,
+    "turnover": 0.06999
+   },
+   {
+    "amountYi": 0.14,
+    "code": "002506",
+    "name": "协鑫集成",
+    "pct": -9.82,
+    "price": 1.47,
+    "turnover": 0.16205
+   },
+   {
+    "amountYi": 0.06,
+    "code": "000078",
+    "name": "ST海王",
+    "pct": -9.68,
+    "price": 0.84,
+    "turnover": 0.27892
+   },
+   {
+    "amountYi": 0.13,
+    "code": "002146",
+    "name": "荣盛发展",
+    "pct": -9.33,
+    "price": 0.68,
+    "turnover": 0.47816
+   },
+   {
+    "amountYi": 0,
+    "code": "000826",
+    "name": "*ST启环",
+    "pct": -9.3,
+    "price": 0.39,
+    "turnover": 0.02521
+   },
+   {
+    "amountYi": 0.07,
+    "code": "002542",
+    "name": "*ST中岩",
+    "pct": -8.57,
+    "price": 1.28,
+    "turnover": 0.30588
+   },
+   {
+    "amountYi": 0.13,
+    "code": "000926",
+    "name": "福星股份",
+    "pct": -8.33,
+    "price": 0.88,
+    "turnover": 0.97503
    }
   ],
-  "losers": [],
   "mainline": {
-   "checkedAt": "2026-12-18T01:24:57.918Z",
+   "checkedAt": "2026-12-18T01:27:55.026Z",
    "checks": [
     {
-     "detail": "板块涨停分布数据缺失，本次无法判定主线",
-     "key": "data",
-     "label": "板块涨停分布数据",
+     "detail": "消费电子 涨停 1 家",
+     "key": "sector-zt",
+     "label": "板块涨停家数 ≥ 5 家",
      "passed": false
+    },
+    {
+     "detail": "1 / 3 家，占 33.3%",
+     "key": "share",
+     "label": "占当日涨停比例 ≥ 25%",
+     "passed": true
+    },
+    {
+     "detail": "板块最高 国光电器（002045）3 板",
+     "key": "leader",
+     "label": "板块有连板龙头（≥ 2 板）",
+     "passed": true
+    },
+    {
+     "detail": "上证 +0.27% · 沪深300 +0.40%",
+     "key": "resonance",
+     "label": "指数共振（指数不跌或上涨家数占优）",
+     "passed": true
     }
    ],
    "firstTriggeredAt": null,
-   "leaderCode": null,
-   "leaderLb": null,
-   "leaderName": null,
-   "resonance": [],
-   "sectorName": null,
-   "sectorZt": null,
-   "sharePct": null,
-   "totalZt": 0,
+   "leaderCode": "002045",
+   "leaderLb": 3,
+   "leaderName": "国光电器",
+   "resonance": [
+    "上证指数不跌（+0.27%）",
+    "沪深300 不跌（+0.40%）"
+   ],
+   "sectorName": "消费电子",
+   "sectorZt": 1,
+   "sharePct": 33.3,
+   "totalZt": 3,
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-18 09:25:06",
+    "title": "港股晶存科技上市首日开盘大涨超28%",
+    "url": "https://finance.eastmoney.com/a/202612183958812955.html"
+   },
+   {
+    "time": "2026-12-18 09:21:44",
+    "title": "下周将有2只新股发行，预计合计募资18.49亿元",
+    "url": "https://finance.eastmoney.com/a/202612183958805463.html"
+   },
    {
     "time": "2026-12-18 09:21:21",
     "title": "香港恒生指数开盘涨0.78%",
@@ -778,6 +1074,11 @@
     "time": "2026-12-18 09:21:14",
     "title": "央行今日进行2465亿元人民币隔夜逆回购操作",
     "url": "https://finance.eastmoney.com/a/202612183958801844.html"
+   },
+   {
+    "time": "2026-12-18 09:21:00",
+    "title": "武汉持续完善科创投资生态，多批基金及项目签约",
+    "url": "https://finance.eastmoney.com/a/202612183958812335.html"
    },
    {
     "time": "2026-12-18 09:20:02",
@@ -828,30 +1129,72 @@
     "time": "2026-12-18 09:12:59",
     "title": "固态电池安全国标草案目录曝光：覆盖两大核心问题 相关研讨已启动",
     "url": "https://finance.eastmoney.com/a/202612173958119496.html"
-   },
-   {
-    "time": "2026-12-18 09:12:27",
-    "title": "美国商务部长卢特尼克国会听证会上将芯片出口管制延误责任推给贝森特和格里尔",
-    "url": "https://finance.eastmoney.com/a/202612183958733333.html"
-   },
-   {
-    "time": "2026-12-18 09:11:05",
-    "title": "红果短剧会员被搬上电商平台 代充、拼团等成新生意",
-    "url": "https://finance.eastmoney.com/a/202612173958090720.html"
-   },
-   {
-    "time": "2026-12-18 09:09:12",
-    "title": "猪肉进口连跌5年 国内猪价磨底 “二师兄”被谁替代？",
-    "url": "https://finance.eastmoney.com/a/202612173958180790.html"
    }
   ],
-  "sectors": [],
-  "stimulus": [],
+  "sectors": [
+   {
+    "leaderCode": "002045",
+    "leaderLb": 3,
+    "leaderName": "国光电器",
+    "name": "消费电子",
+    "zt": 1
+   },
+   {
+    "leaderCode": "002583",
+    "leaderLb": 2,
+    "leaderName": "海能达",
+    "name": "通信设备",
+    "zt": 1
+   },
+   {
+    "leaderCode": "603266",
+    "leaderLb": 2,
+    "leaderName": "天龙股份",
+    "name": "汽车零部",
+    "zt": 1
+   }
+  ],
+  "stimulus": [
+   {
+    "newsSource": "东方财富网",
+    "newsSummary": "消息面上，知名分析师郭明錤预计OpenAI首款消费级AI硬件设备将于明年第二季度启动量产，2027年出货量预计为600万至700万台。",
+    "newsTime": "2026-12-16 09:31:46",
+    "newsTitle": "端侧AI概念逆势拉升 国光电器一字涨停",
+    "newsUrl": "https://finance.eastmoney.com/a/202612163956669032.html",
+    "stocks": [
+     {
+      "boards": "3 连板",
+      "code": "002045",
+      "name": "国光电器",
+      "pct": 9.97,
+      "sealTime": "09:25",
+      "theme": "消费电子"
+     }
+    ]
+   },
+   {
+    "newsSource": "东方财富网",
+    "newsSummary": "消息面上，据报道，明年Optimus人形机器人将在私人超级充电站为Cybercab提供清洁服务。",
+    "newsTime": "2026-12-17 09:33:49",
+    "newsTitle": "人形机器人概念延续强势 秦安股份、北特科技双双涨停",
+    "newsUrl": "https://finance.eastmoney.com/a/202612173957651794.html",
+    "stocks": [
+     {
+      "boards": null,
+      "code": "603758",
+      "name": "秦安股份",
+      "pct": 9.62,
+      "sealTime": null,
+      "theme": ""
+     }
+    ]
+   }
+  ],
   "tradeDate": "2026-12-18",
   "upCount": null,
   "watchQuotes": [],
   "zbCount": 0,
-  "ztCount": 0
+  "ztCount": 3
  },
  "auctionDate": "2026-12-18",
  "auctionSeals": [
