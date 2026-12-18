@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-18T01:11:12.269228Z",
+ "syncedAt": "2026-12-18T01:21:00.006788Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -554,189 +554,11 @@
   "updatedAt": "2026-12-17T07:30:21.088Z"
  },
  "watch": {
-  "capturedAt": "2026-12-17T07:06:01.869Z",
-  "downCount": 2615,
-  "dtCount": 8,
-  "earliest": [
-   {
-    "code": "000586",
-    "lbc": 2,
-    "name": "汇源通信",
-    "sector": "通信设备",
-    "time": "09:25"
-   },
-   {
-    "code": "601777",
-    "lbc": 2,
-    "name": "千里科技",
-    "sector": "乘用车",
-    "time": "09:25"
-   },
-   {
-    "code": "600376",
-    "lbc": 4,
-    "name": "首开股份",
-    "sector": "房地产开",
-    "time": "09:25"
-   },
-   {
-    "code": "600877",
-    "lbc": 3,
-    "name": "电科芯片",
-    "sector": "半导体",
-    "time": "09:25"
-   },
-   {
-    "code": "300608",
-    "lbc": 2,
-    "name": "思特奇",
-    "sector": "软件开发",
-    "time": "09:30"
-   },
-   {
-    "code": "002045",
-    "lbc": 2,
-    "name": "国光电器",
-    "sector": "消费电子",
-    "time": "09:30"
-   },
-   {
-    "code": "603758",
-    "lbc": 1,
-    "name": "秦安股份",
-    "sector": "汽车零部",
-    "time": "09:31"
-   },
-   {
-    "code": "603009",
-    "lbc": 1,
-    "name": "北特科技",
-    "sector": "汽车零部",
-    "time": "09:31"
-   }
-  ],
-  "gainers": [
-   {
-    "amountYi": 1.54,
-    "code": "920876",
-    "name": "慧为智能",
-    "pct": 30,
-    "price": 19.24,
-    "turnover": 20.86939
-   },
-   {
-    "amountYi": 1.48,
-    "code": "301602",
-    "name": "超研股份",
-    "pct": 20.02,
-    "price": 14.57,
-    "turnover": 5.11809
-   },
-   {
-    "amountYi": 3.81,
-    "code": "300608",
-    "name": "思特奇",
-    "pct": 20,
-    "price": 12.9,
-    "turnover": 9.82899
-   },
-   {
-    "amountYi": 22.85,
-    "code": "300638",
-    "name": "广和通",
-    "pct": 19.99,
-    "price": 21.25,
-    "turnover": 20.84352
-   },
-   {
-    "amountYi": 3.03,
-    "code": "301210",
-    "name": "金杨精密",
-    "pct": 19.99,
-    "price": 34.76,
-    "turnover": 15.21333
-   },
-   {
-    "amountYi": 0.66,
-    "code": "300472",
-    "name": "ST新元",
-    "pct": 19.92,
-    "price": 5.72,
-    "turnover": 4.63369
-   },
-   {
-    "amountYi": 5.57,
-    "code": "688651",
-    "name": "盛邦安全",
-    "pct": 16.03,
-    "price": 30.84,
-    "turnover": 39.86722
-   },
-   {
-    "amountYi": 3.74,
-    "code": "688210",
-    "name": "统联精密",
-    "pct": 15.55,
-    "price": 26.09,
-    "turnover": 8.95588
-   },
-   {
-    "amountYi": 4.99,
-    "code": "688315",
-    "name": "诺禾致源",
-    "pct": 15.06,
-    "price": 19.1,
-    "turnover": 6.47154
-   },
-   {
-    "amountYi": 10.15,
-    "code": "301252",
-    "name": "同星科技",
-    "pct": 14.69,
-    "price": 64.71,
-    "turnover": 11.96757
-   },
-   {
-    "amountYi": 3.7,
-    "code": "300840",
-    "name": "酷特智能",
-    "pct": 14.35,
-    "price": 16.66,
-    "turnover": 12.97819
-   },
-   {
-    "amountYi": 2.32,
-    "code": "301231",
-    "name": "荣信文化",
-    "pct": 12.18,
-    "price": 28,
-    "turnover": 13.31799
-   },
-   {
-    "amountYi": 5.25,
-    "code": "300959",
-    "name": "线上线下",
-    "pct": 12.16,
-    "price": 63,
-    "turnover": 14.39376
-   },
-   {
-    "amountYi": 8.94,
-    "code": "300461",
-    "name": "田中精机",
-    "pct": 12.09,
-    "price": 51.18,
-    "turnover": 12.4744
-   },
-   {
-    "amountYi": 25.75,
-    "code": "300369",
-    "name": "绿盟科技",
-    "pct": 12.04,
-    "price": 15.08,
-    "turnover": 20.59805
-   }
-  ],
+  "capturedAt": "2026-12-18T01:18:40.316Z",
+  "downCount": null,
+  "dtCount": 0,
+  "earliest": [],
+  "gainers": [],
   "gainers20": [
    {
     "code": "301661",
@@ -912,454 +734,141 @@
   ],
   "indices": [
    {
-    "amountYi": 6243,
+    "amountYi": 0,
     "name": "上证指数",
-    "pct": -0.17,
-    "price": 3616.0424
+    "pct": -0.05,
+    "price": 3614.1228
    },
    {
-    "amountYi": 7271,
-    "name": "深证成指",
-    "pct": 0.07,
-    "price": 10813.229
-   },
-   {
-    "amountYi": 3404,
-    "name": "创业板指",
-    "pct": 0.31,
-    "price": 2366.471
-   },
-   {
-    "amountYi": 3921,
+    "amountYi": 0,
     "name": "沪深300",
     "pct": -0.07,
-    "price": 3992.5415
+    "price": 3989.7796
    }
   ],
-  "losers": [
-   {
-    "amountYi": 1.26,
-    "code": "300068",
-    "name": "ST南都",
-    "pct": -20.11,
-    "price": 1.39,
-    "turnover": 10.34807
-   },
-   {
-    "amountYi": 0.02,
-    "code": "688130",
-    "name": "*ST晶华",
-    "pct": -20.02,
-    "price": 7.31,
-    "turnover": 0.3759
-   },
-   {
-    "amountYi": 1.5,
-    "code": "300044",
-    "name": "*ST赛为",
-    "pct": -14.41,
-    "price": 0.95,
-    "turnover": 20.73356
-   },
-   {
-    "amountYi": 4.17,
-    "code": "300949",
-    "name": "奥雅股份",
-    "pct": -12.78,
-    "price": 42.65,
-    "turnover": 18.9137
-   },
-   {
-    "amountYi": 0.7,
-    "code": "300152",
-    "name": "*ST动力",
-    "pct": -10.64,
-    "price": 0.84,
-    "turnover": 11.17825
-   },
-   {
-    "amountYi": 0.01,
-    "code": "000826",
-    "name": "*ST启环",
-    "pct": -10.42,
-    "price": 0.43,
-    "turnover": 0.11325
-   },
-   {
-    "amountYi": 0.51,
-    "code": "600491",
-    "name": "ST龙元",
-    "pct": -10.28,
-    "price": 0.96,
-    "turnover": 3.38831
-   },
-   {
-    "amountYi": 1.18,
-    "code": "000926",
-    "name": "福星股份",
-    "pct": -10.28,
-    "price": 0.96,
-    "turnover": 7.68708
-   },
-   {
-    "amountYi": 0.38,
-    "code": "300338",
-    "name": "*ST开元",
-    "pct": -10.27,
-    "price": 1.31,
-    "turnover": 8.04309
-   },
-   {
-    "amountYi": 0.67,
-    "code": "002542",
-    "name": "*ST中岩",
-    "pct": -10.26,
-    "price": 1.4,
-    "turnover": 2.62735
-   },
-   {
-    "amountYi": 0.25,
-    "code": "002306",
-    "name": "ST云网",
-    "pct": -10.24,
-    "price": 1.14,
-    "turnover": 2.69822
-   },
-   {
-    "amountYi": 0.5,
-    "code": "002193",
-    "name": "ST如意",
-    "pct": -10.1,
-    "price": 2.67,
-    "turnover": 7.00169
-   },
-   {
-    "amountYi": 0.04,
-    "code": "002630",
-    "name": "*ST华西",
-    "pct": -10.1,
-    "price": 0.89,
-    "turnover": 0.40467
-   },
-   {
-    "amountYi": 26.69,
-    "code": "600797",
-    "name": "浙大网新",
-    "pct": -10.04,
-    "price": 8.33,
-    "turnover": 29.5096
-   },
-   {
-    "amountYi": 0.41,
-    "code": "600302",
-    "name": "ST标准",
-    "pct": -10.04,
-    "price": 4.3,
-    "turnover": 2.66311
-   }
-  ],
+  "losers": [],
   "mainline": {
-   "checkedAt": "2026-12-17T07:06:00.954Z",
+   "checkedAt": "2026-12-18T01:18:29.840Z",
    "checks": [
     {
-     "detail": "通信设备 涨停 5 家",
-     "key": "sector-zt",
-     "label": "板块涨停家数 ≥ 5 家",
-     "passed": true
-    },
-    {
-     "detail": "5 / 48 家，占 10.4%",
-     "key": "share",
-     "label": "占当日涨停比例 ≥ 25%",
+     "detail": "板块涨停分布数据缺失，本次无法判定主线",
+     "key": "data",
+     "label": "板块涨停分布数据",
      "passed": false
-    },
-    {
-     "detail": "板块最高 汇源通信（000586）2 板",
-     "key": "leader",
-     "label": "板块有连板龙头（≥ 2 板）",
-     "passed": true
-    },
-    {
-     "detail": "上证 -0.17% · 沪深300 -0.07% · 上涨 2725 家 / 下跌 2615 家",
-     "key": "resonance",
-     "label": "指数共振（指数不跌或上涨家数占优）",
-     "passed": true
     }
    ],
    "firstTriggeredAt": null,
-   "leaderCode": "000586",
-   "leaderLb": 2,
-   "leaderName": "汇源通信",
-   "resonance": [
-    "上涨家数 2725 多于下跌家数 2615"
-   ],
-   "sectorName": "通信设备",
-   "sectorZt": 5,
-   "sharePct": 10.4,
-   "totalZt": 48,
+   "leaderCode": null,
+   "leaderLb": null,
+   "leaderName": null,
+   "resonance": [],
+   "sectorName": null,
+   "sectorZt": null,
+   "sharePct": null,
+   "totalZt": 0,
    "triggered": false
   },
   "news": [
    {
-    "time": "2026-12-17 15:01:36",
-    "title": "国家移民管理局推出6项措施支持海南自贸港 新增20国免签入境海南",
-    "url": "https://finance.eastmoney.com/a/202612173957884674.html"
+    "time": "2026-12-18 09:14:47",
+    "title": "灵心巧手发布具身智能体DexRUA",
+    "url": "https://finance.eastmoney.com/a/202612183958757673.html"
    },
    {
-    "time": "2026-12-17 15:00:23",
-    "title": "A股三大指数涨跌不一 成交额不足1.4万亿 消费电子板块领涨",
-    "url": "https://finance.eastmoney.com/a/202612173957884169.html"
+    "time": "2026-12-18 09:14:26",
+    "title": "杭州挂牌上城区一宗涉宅地块，起始价9.1亿元",
+    "url": "https://finance.eastmoney.com/a/202612183958750613.html"
    },
    {
-    "time": "2026-12-17 15:00:13",
-    "title": "高盛预计澳大利亚未来12个月出现经济衰退的可能性为35%",
-    "url": "https://finance.eastmoney.com/a/202612173957884556.html"
+    "time": "2026-12-18 09:14:19",
+    "title": "海南距禁售燃油车又近一步",
+    "url": "https://finance.eastmoney.com/a/202612173957981798.html"
    },
    {
-    "time": "2026-12-17 15:00:04",
-    "title": "国内商品期货收盘 主力合约大面积飘红",
-    "url": "https://finance.eastmoney.com/a/202612173957884339.html"
+    "time": "2026-12-18 09:13:00",
+    "title": "协鑫集成：生产经营平稳 阜宁基地满产冲刺年底交付",
+    "url": "https://finance.eastmoney.com/a/202612183958749218.html"
    },
    {
-    "time": "2026-12-17 14:59:53",
-    "title": "中国驻韩大使馆：延长阶段性调减来华签证费政策",
-    "url": "https://finance.eastmoney.com/a/202612173957884298.html"
+    "time": "2026-12-18 09:12:59",
+    "title": "固态电池安全国标草案目录曝光：覆盖两大核心问题 相关研讨已启动",
+    "url": "https://finance.eastmoney.com/a/202612173958119496.html"
    },
    {
-    "time": "2026-12-17 14:57:50",
-    "title": "中钢协：12月上旬重点统计钢铁企业共生产粗钢1838万吨",
-    "url": "https://finance.eastmoney.com/a/202612173957883866.html"
+    "time": "2026-12-18 09:12:27",
+    "title": "美国商务部长卢特尼克国会听证会上将芯片出口管制延误责任推给贝森特和格里尔",
+    "url": "https://finance.eastmoney.com/a/202612183958733333.html"
    },
    {
-    "time": "2026-12-17 14:56:26",
-    "title": "NAND价格回调传导至终端产品：BUFFALO三十款移动固态硬盘降价多达60.1%",
-    "url": "https://finance.eastmoney.com/a/202612173957882973.html"
+    "time": "2026-12-18 09:11:05",
+    "title": "红果短剧会员被搬上电商平台 代充、拼团等成新生意",
+    "url": "https://finance.eastmoney.com/a/202612173958090720.html"
    },
    {
-    "time": "2026-12-17 14:55:53",
-    "title": "液化石油气（LPG）主力合约触及涨停",
-    "url": "https://finance.eastmoney.com/a/202612173957883740.html"
+    "time": "2026-12-18 09:09:12",
+    "title": "猪肉进口连跌5年 国内猪价磨底 “二师兄”被谁替代？",
+    "url": "https://finance.eastmoney.com/a/202612173958180790.html"
    },
    {
-    "time": "2026-12-17 14:55:28",
-    "title": "沪深300ETF华泰柏瑞尾盘大幅放量",
-    "url": "https://finance.eastmoney.com/a/202612173957882625.html"
+    "time": "2026-12-18 09:08:58",
+    "title": "ETF两市融资融券余额1256.67亿元 增加0.30亿元",
+    "url": "https://finance.eastmoney.com/a/202612183958718871.html"
    },
    {
-    "time": "2026-12-17 14:52:34",
-    "title": "土耳其央行将再贴现率从38.75%下调至36.75%",
-    "url": "https://finance.eastmoney.com/a/202612173957880216.html"
+    "time": "2026-12-18 09:08:48",
+    "title": "12月17日ETF资金整体净申购88.62亿元",
+    "url": "https://finance.eastmoney.com/a/202612183958727816.html"
    },
    {
-    "time": "2026-12-17 14:52:24",
-    "title": "港股大模型股再度拉升 智谱涨超8%",
-    "url": "https://finance.eastmoney.com/a/202612173957881135.html"
+    "time": "2026-12-18 09:08:23",
+    "title": "12月17日股票型ETF份额变动前三",
+    "url": "https://finance.eastmoney.com/a/202612183958718648.html"
    },
    {
-    "time": "2026-12-17 14:52:19",
-    "title": "安克创新欧洲8国禁售风波化解 销售业务已恢复正常",
-    "url": "https://finance.eastmoney.com/a/202612173957879876.html"
+    "time": "2026-12-18 09:07:00",
+    "title": "德马科技获浙江首单制造业Token贷款",
+    "url": "https://finance.eastmoney.com/a/202612183958718755.html"
    },
    {
-    "time": "2026-12-17 14:52:00",
-    "title": "青岛5宗宅地21.59亿元成交 最高溢价率28.57%",
-    "url": "https://finance.eastmoney.com/a/202612173957880845.html"
+    "time": "2026-12-18 09:06:12",
+    "title": "工信部等九部门：建立重点国际标准跟踪研究机制，推动中外标准互认与对接",
+    "url": "https://finance.eastmoney.com/a/202612183958716939.html"
    },
    {
-    "time": "2026-12-17 14:51:55",
-    "title": "菲律宾央行预计政策利率调整将有助于使整体通胀率回落至目标水平",
-    "url": "https://finance.eastmoney.com/a/202612173957880095.html"
+    "time": "2026-12-18 09:05:44",
+    "title": "瓦楞原纸期货及期权今天上市",
+    "url": "https://finance.eastmoney.com/a/202612183958701535.html"
    },
    {
-    "time": "2026-12-17 14:49:15",
-    "title": "英国科研团队研发“智能袜”：用AI帮助重度智力障碍人士传递疼痛或情绪",
-    "url": "https://finance.eastmoney.com/a/202612173957878375.html"
+    "time": "2026-12-18 09:05:21",
+    "title": "打马赛克也不安全了？记者实测：AI用22分钟破解聊天记录",
+    "url": "https://finance.eastmoney.com/a/202612173958290433.html"
    }
   ],
-  "sectors": [
-   {
-    "leaderCode": "000586",
-    "leaderLb": 2,
-    "leaderName": "汇源通信",
-    "name": "通信设备",
-    "zt": 5
-   },
-   {
-    "leaderCode": "603758",
-    "leaderLb": 1,
-    "leaderName": "秦安股份",
-    "name": "汽车零部",
-    "zt": 5
-   },
-   {
-    "leaderCode": "002045",
-    "leaderLb": 2,
-    "leaderName": "国光电器",
-    "name": "消费电子",
-    "zt": 4
-   },
-   {
-    "leaderCode": "001208",
-    "leaderLb": 1,
-    "leaderName": "华菱线缆",
-    "name": "电网设备",
-    "zt": 3
-   },
-   {
-    "leaderCode": "600850",
-    "leaderLb": 1,
-    "leaderName": "电科数字",
-    "name": "IT服务Ⅱ",
-    "zt": 3
-   },
-   {
-    "leaderCode": "600376",
-    "leaderLb": 4,
-    "leaderName": "首开股份",
-    "name": "房地产开",
-    "zt": 2
-   },
-   {
-    "leaderCode": "002268",
-    "leaderLb": 1,
-    "leaderName": "电科网安",
-    "name": "计算机设",
-    "zt": 2
-   },
-   {
-    "leaderCode": "603051",
-    "leaderLb": 1,
-    "leaderName": "鹿山新材",
-    "name": "化学制品",
-    "zt": 2
-   },
-   {
-    "leaderCode": "603169",
-    "leaderLb": 1,
-    "leaderName": "兰石重装",
-    "name": "专用设备",
-    "zt": 2
-   },
-   {
-    "leaderCode": "600877",
-    "leaderLb": 3,
-    "leaderName": "电科芯片",
-    "name": "半导体",
-    "zt": 1
-   }
-  ],
-  "stimulus": [
-   {
-    "newsSource": "东方财富网",
-    "newsSummary": "消息面上，OpenAI于12月11日发布的新模型GPT-6.3 Astra，成为市场关注的技术催化之一。",
-    "newsTime": "2026-12-16 09:33:01",
-    "newsTitle": "人形机器人概念反复活跃 首开股份3连板",
-    "newsUrl": "https://finance.eastmoney.com/a/202612163956669255.html",
-    "stocks": [
-     {
-      "boards": "4 连板",
-      "code": "600376",
-      "name": "首开股份",
-      "pct": 10.09,
-      "sealTime": "09:25",
-      "theme": "人形机器人+间接持股宇树+北京国资"
-     }
-    ]
-   },
-   {
-    "newsSource": "东方财富网",
-    "newsSummary": "消息面上，知名分析师郭明錤预计OpenAI首款消费级AI硬件设备将于明年第二季度启动量产，2027年出货量预计为600万至700万台。",
-    "newsTime": "2026-12-16 09:31:46",
-    "newsTitle": "端侧AI概念逆势拉升 国光电器一字涨停",
-    "newsUrl": "https://finance.eastmoney.com/a/202612163956669032.html",
-    "stocks": [
-     {
-      "boards": "2 连板",
-      "code": "002045",
-      "name": "国光电器",
-      "pct": 9.97,
-      "sealTime": "09:30",
-      "theme": "AI眼镜+端侧AI+股权激励"
-     }
-    ]
-   },
-   {
-    "newsSource": "东方财富网",
-    "newsSummary": "消息面上，大脑跃迁与灵巧手瓶颈突破形成共振。",
-    "newsTime": "2026-12-16 09:56:49",
-    "newsTitle": "资金抱紧物理AI！机器人ETF招商(560770)7连涨，鸣志电器封板，大脑跃迁与灵巧手瓶颈突破共振了！",
-    "newsUrl": "https://stock.eastmoney.com/a/202612163956687148.html",
-    "stocks": [
-     {
-      "boards": "2 连板",
-      "code": "603728",
-      "name": "鸣志电器",
-      "pct": 10.01,
-      "sealTime": "09:32",
-      "theme": "人形机器人+空心杯电机+运动控制"
-     }
-    ]
-   },
-   {
-    "newsSource": "东方财富网",
-    "newsSummary": "消息面上，据报道，明年Optimus人形机器人将在私人超级充电站为Cybercab提供清洁服务。",
-    "newsTime": "2026-12-17 09:33:49",
-    "newsTitle": "人形机器人概念延续强势 秦安股份、北特科技双双涨停",
-    "newsUrl": "https://finance.eastmoney.com/a/202612173957651794.html",
-    "stocks": [
-     {
-      "boards": "首板",
-      "code": "603758",
-      "name": "秦安股份",
-      "pct": 10.01,
-      "sealTime": "09:31",
-      "theme": "投资墨现科技+汽车零部件+真空镀膜"
-     },
-     {
-      "boards": "首板",
-      "code": "603009",
-      "name": "北特科技",
-      "pct": 10,
-      "sealTime": "09:31",
-      "theme": "人形机器人丝杠+昆山基地投产+汽车零部件"
-     }
-    ]
-   },
-   {
-    "newsSource": "东方财富网",
-    "newsSummary": "消息面上，国家卫生健康委印发“十五五”大型医用设备配置的规划数量和标准。",
-    "newsTime": "2026-12-17 10:09:01",
-    "newsTitle": "医疗器械板块震荡反弹 超研股份20cm涨停",
-    "newsUrl": "https://finance.eastmoney.com/a/202612173957762451.html",
-    "stocks": [
-     {
-      "boards": null,
-      "code": "301602",
-      "name": "超研股份",
-      "pct": 20.02,
-      "sealTime": null,
-      "theme": ""
-     }
-    ]
-   }
-  ],
-  "tradeDate": "2026-12-17",
-  "upCount": 2725,
+  "sectors": [],
+  "stimulus": [],
+  "tradeDate": "2026-12-18",
+  "upCount": null,
   "watchQuotes": [],
-  "zbCount": 27,
-  "ztCount": 48
+  "zbCount": 0,
+  "ztCount": 0
  },
- "auctionDate": "2026-12-17",
+ "auctionDate": "2026-12-18",
  "auctionSeals": [
   {
-   "capturedAt": "2026-12-17T01:15:28.264Z",
-   "date": "2026-12-17",
+   "capturedAt": "2026-12-18T01:15:27.680Z",
+   "date": "2026-12-18",
    "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；新浪全市场扫描筛选（含 ST 与北交所），板块经东方财富行业分类补查；个别股票板块未取到，归入「未知板块」，不参与最强板块判定",
    "sectorRanking": [
     {
-     "count": 14,
+     "count": 10,
      "name": "未知板块",
-     "totalSealYi": 53.11
+     "totalSealYi": 41.52
+    },
+    {
+     "count": 2,
+     "name": "通信设备",
+     "totalSealYi": 15.47
     }
    ],
    "slot": "0915",
@@ -1368,159 +877,143 @@
    "stocks": [
     {
      "boards": null,
-     "code": "601777",
-     "name": "千里科技",
-     "pct": 10.03,
-     "price": 7.46,
-     "sealTime": null,
-     "sealYi": 13.66,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
      "code": "002045",
      "name": "国光电器",
      "pct": 9.97,
-     "price": 12.24,
+     "price": 13.46,
      "sealTime": null,
-     "sealYi": 7.45,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "600877",
-     "name": "电科芯片",
-     "pct": 10.04,
-     "price": 13.7,
-     "sealTime": null,
-     "sealYi": 5.46,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "002641",
-     "name": "公元股份",
-     "pct": 9.92,
-     "price": 3.88,
-     "sealTime": null,
-     "sealYi": 4.32,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "600376",
-     "name": "首开股份",
-     "pct": 10.09,
-     "price": 3.49,
-     "sealTime": null,
-     "sealYi": 3.34,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "002009",
-     "name": "天奇股份",
-     "pct": 9.99,
-     "price": 19.16,
-     "sealTime": null,
-     "sealYi": 3.21,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "300337",
-     "name": "银邦股份",
-     "pct": 20.05,
-     "price": 9.1,
-     "sealTime": null,
-     "sealYi": 2.53,
+     "sealYi": 12.46,
      "sector": "未知板块"
     },
     {
      "boards": null,
      "code": "000586",
      "name": "汇源通信",
-     "pct": 9.96,
-     "price": 11.26,
-     "sealTime": null,
-     "sealYi": 2.33,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "603687",
-     "name": "大胜达",
-     "pct": 10.02,
-     "price": 14.06,
-     "sealTime": null,
-     "sealYi": 2.17,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "002133",
-     "name": "广宇集团",
-     "pct": 10.11,
-     "price": 3.05,
-     "sealTime": null,
-     "sealYi": 2.06,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "603686",
-     "name": "福龙马",
-     "pct": 9.98,
-     "price": 14.77,
-     "sealTime": null,
-     "sealYi": 2.06,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "002212",
-     "name": "天融信",
      "pct": 10.04,
-     "price": 7.67,
+     "price": 12.39,
      "sealTime": null,
-     "sealYi": 1.79,
+     "sealYi": 11.35,
+     "sector": "通信设备"
+    },
+    {
+     "boards": null,
+     "code": "601777",
+     "name": "千里科技",
+     "pct": 10.05,
+     "price": 8.21,
+     "sealTime": null,
+     "sealYi": 8.42,
      "sector": "未知板块"
     },
     {
      "boards": null,
-     "code": "001208",
-     "name": "华菱线缆",
-     "pct": 9.96,
-     "price": 12.36,
+     "code": "600877",
+     "name": "电科芯片",
+     "pct": 10,
+     "price": 15.07,
      "sealTime": null,
-     "sealYi": 1.62,
+     "sealYi": 4.74,
      "sector": "未知板块"
     },
     {
      "boards": null,
-     "code": "603183",
-     "name": "建研院",
+     "code": "002583",
+     "name": "海能达",
+     "pct": 9.98,
+     "price": 10.25,
+     "sealTime": null,
+     "sealYi": 4.12,
+     "sector": "通信设备"
+    },
+    {
+     "boards": null,
+     "code": "300050",
+     "name": "世纪鼎利",
+     "pct": 20,
+     "price": 6.54,
+     "sealTime": null,
+     "sealYi": 3.65,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "603758",
+     "name": "秦安股份",
+     "pct": 10.03,
+     "price": 10.64,
+     "sealTime": null,
+     "sealYi": 3.01,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "603712",
+     "name": "七一二",
+     "pct": 10.01,
+     "price": 12.2,
+     "sealTime": null,
+     "sealYi": 2.92,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "603266",
+     "name": "天龙股份",
      "pct": 10.02,
-     "price": 5.05,
+     "price": 17.02,
      "sealTime": null,
-     "sealYi": 1.11,
+     "sealYi": 1.94,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "002228",
+     "name": "合兴包装",
+     "pct": 9.89,
+     "price": 3,
+     "sealTime": null,
+     "sealYi": 1.94,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "002968",
+     "name": "新大正",
+     "pct": 10.03,
+     "price": 10.09,
+     "sealTime": null,
+     "sealYi": 1.25,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "002660",
+     "name": "茂硕电源",
+     "pct": 10.01,
+     "price": 8.02,
+     "sealTime": null,
+     "sealYi": 1.19,
      "sector": "未知板块"
     }
    ],
    "thresholdYi": 1,
-   "topSector": null,
-   "totalCount": 14,
-   "totalSealYi": 53.11
+   "topSector": {
+    "count": 2,
+    "name": "通信设备",
+    "totalSealYi": 15.47
+   },
+   "totalCount": 12,
+   "totalSealYi": 56.99
   },
   {
-   "capturedAt": "2026-12-17T01:20:22.959Z",
-   "date": "2026-12-17",
+   "capturedAt": "2026-12-18T01:20:21.762Z",
+   "date": "2026-12-18",
    "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；新浪全市场扫描筛选（含 ST 与北交所），板块经东方财富行业分类补查；个别股票板块未取到，归入「未知板块」，不参与最强板块判定",
    "sectorRanking": [
     {
-     "count": 4,
+     "count": 3,
      "name": "未知板块",
-     "totalSealYi": 15.15
+     "totalSealYi": 10.47
     }
    ],
    "slot": "0920",
@@ -1529,114 +1022,39 @@
    "stocks": [
     {
      "boards": null,
+     "code": "002045",
+     "name": "国光电器",
+     "pct": 9.97,
+     "price": 13.46,
+     "sealTime": null,
+     "sealYi": 6.67,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "002583",
+     "name": "海能达",
+     "pct": 9.98,
+     "price": 10.25,
+     "sealTime": null,
+     "sealYi": 2.72,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
      "code": "601777",
      "name": "千里科技",
-     "pct": 10.03,
-     "price": 7.46,
+     "pct": 10.05,
+     "price": 8.21,
      "sealTime": null,
-     "sealYi": 7.07,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "600877",
-     "name": "电科芯片",
-     "pct": 10.04,
-     "price": 13.7,
-     "sealTime": null,
-     "sealYi": 4.74,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "002641",
-     "name": "公元股份",
-     "pct": 9.92,
-     "price": 3.88,
-     "sealTime": null,
-     "sealYi": 2.19,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "000586",
-     "name": "汇源通信",
-     "pct": 9.96,
-     "price": 11.26,
-     "sealTime": null,
-     "sealYi": 1.15,
+     "sealYi": 1.08,
      "sector": "未知板块"
     }
    ],
    "thresholdYi": 1,
    "topSector": null,
-   "totalCount": 4,
-   "totalSealYi": 15.15
-  },
-  {
-   "capturedAt": "2026-12-17T01:25:27.681Z",
-   "date": "2026-12-17",
-   "note": "封单额取东方财富涨停池「封板资金」，为 09:25 竞价撮合后涨停价上的封单队列金额",
-   "sectorRanking": [
-    {
-     "count": 1,
-     "name": "乘用车",
-     "totalSealYi": 7.18
-    },
-    {
-     "count": 1,
-     "name": "装修建材",
-     "totalSealYi": 5.08
-    },
-    {
-     "count": 1,
-     "name": "半导体",
-     "totalSealYi": 4.81
-    }
-   ],
-   "slot": "0925",
-   "slotLabel": "09:25",
-   "source": "ztpool",
-   "stocks": [
-    {
-     "boards": 2,
-     "code": "601777",
-     "name": "千里科技",
-     "pct": 10.03,
-     "price": 7.46,
-     "sealTime": "09:25",
-     "sealYi": 7.18,
-     "sector": "乘用车"
-    },
-    {
-     "boards": 2,
-     "code": "002641",
-     "name": "公元股份",
-     "pct": 9.92,
-     "price": 3.88,
-     "sealTime": "09:25",
-     "sealYi": 5.08,
-     "sector": "装修建材"
-    },
-    {
-     "boards": 3,
-     "code": "600877",
-     "name": "电科芯片",
-     "pct": 10.04,
-     "price": 13.7,
-     "sealTime": "09:25",
-     "sealYi": 4.81,
-     "sector": "半导体"
-    }
-   ],
-   "thresholdYi": 1,
-   "topSector": {
-    "count": 1,
-    "name": "乘用车",
-    "totalSealYi": 7.18
-   },
    "totalCount": 3,
-   "totalSealYi": 17.07
+   "totalSealYi": 10.47
   }
  ]
 }
