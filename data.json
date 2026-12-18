@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-18T01:21:00.006788Z",
+ "syncedAt": "2026-12-18T01:26:05.140738Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -554,7 +554,7 @@
   "updatedAt": "2026-12-17T07:30:21.088Z"
  },
  "watch": {
-  "capturedAt": "2026-12-18T01:18:40.316Z",
+  "capturedAt": "2026-12-18T01:25:09.319Z",
   "downCount": null,
   "dtCount": 0,
   "earliest": [],
@@ -748,7 +748,7 @@
   ],
   "losers": [],
   "mainline": {
-   "checkedAt": "2026-12-18T01:18:29.840Z",
+   "checkedAt": "2026-12-18T01:24:57.918Z",
    "checks": [
     {
      "detail": "板块涨停分布数据缺失，本次无法判定主线",
@@ -769,6 +769,41 @@
    "triggered": false
   },
   "news": [
+   {
+    "time": "2026-12-18 09:21:21",
+    "title": "香港恒生指数开盘涨0.78%",
+    "url": "https://finance.eastmoney.com/a/202612183958801771.html"
+   },
+   {
+    "time": "2026-12-18 09:21:14",
+    "title": "央行今日进行2465亿元人民币隔夜逆回购操作",
+    "url": "https://finance.eastmoney.com/a/202612183958801844.html"
+   },
+   {
+    "time": "2026-12-18 09:20:02",
+    "title": "曝英伟达提出新商业模式：每块GPU每小时租金先拿走约5美元",
+    "url": "https://finance.eastmoney.com/a/202612183958785929.html"
+   },
+   {
+    "time": "2026-12-18 09:19:06",
+    "title": "OpenAI已推迟旗下智能音箱的发布时间",
+    "url": "https://finance.eastmoney.com/a/202612183958787086.html"
+   },
+   {
+    "time": "2026-12-18 09:18:53",
+    "title": "五省市卫视4K超高清频道今天开播",
+    "url": "https://finance.eastmoney.com/a/202612183958786852.html"
+   },
+   {
+    "time": "2026-12-18 09:18:04",
+    "title": "公司要收购曲速科技 是否属实？旋极信息回应",
+    "url": "https://finance.eastmoney.com/a/202612183958773689.html"
+   },
+   {
+    "time": "2026-12-18 09:16:26",
+    "title": "人民币兑美元中间价报6.7060，上调27点",
+    "url": "https://finance.eastmoney.com/a/202612183958774127.html"
+   },
    {
     "time": "2026-12-18 09:14:47",
     "title": "灵心巧手发布具身智能体DexRUA",
@@ -808,41 +843,6 @@
     "time": "2026-12-18 09:09:12",
     "title": "猪肉进口连跌5年 国内猪价磨底 “二师兄”被谁替代？",
     "url": "https://finance.eastmoney.com/a/202612173958180790.html"
-   },
-   {
-    "time": "2026-12-18 09:08:58",
-    "title": "ETF两市融资融券余额1256.67亿元 增加0.30亿元",
-    "url": "https://finance.eastmoney.com/a/202612183958718871.html"
-   },
-   {
-    "time": "2026-12-18 09:08:48",
-    "title": "12月17日ETF资金整体净申购88.62亿元",
-    "url": "https://finance.eastmoney.com/a/202612183958727816.html"
-   },
-   {
-    "time": "2026-12-18 09:08:23",
-    "title": "12月17日股票型ETF份额变动前三",
-    "url": "https://finance.eastmoney.com/a/202612183958718648.html"
-   },
-   {
-    "time": "2026-12-18 09:07:00",
-    "title": "德马科技获浙江首单制造业Token贷款",
-    "url": "https://finance.eastmoney.com/a/202612183958718755.html"
-   },
-   {
-    "time": "2026-12-18 09:06:12",
-    "title": "工信部等九部门：建立重点国际标准跟踪研究机制，推动中外标准互认与对接",
-    "url": "https://finance.eastmoney.com/a/202612183958716939.html"
-   },
-   {
-    "time": "2026-12-18 09:05:44",
-    "title": "瓦楞原纸期货及期权今天上市",
-    "url": "https://finance.eastmoney.com/a/202612183958701535.html"
-   },
-   {
-    "time": "2026-12-18 09:05:21",
-    "title": "打马赛克也不安全了？记者实测：AI用22分钟破解聊天记录",
-    "url": "https://finance.eastmoney.com/a/202612173958290433.html"
    }
   ],
   "sectors": [],
@@ -1055,6 +1055,56 @@
    "topSector": null,
    "totalCount": 3,
    "totalSealYi": 10.47
+  },
+  {
+   "capturedAt": "2026-12-18T01:25:10.433Z",
+   "date": "2026-12-18",
+   "note": "封单额取东方财富涨停池「封板资金」，为 09:25 竞价撮合后涨停价上的封单队列金额",
+   "sectorRanking": [
+    {
+     "count": 1,
+     "name": "消费电子",
+     "totalSealYi": 7.21
+    },
+    {
+     "count": 1,
+     "name": "通信设备",
+     "totalSealYi": 4.09
+    }
+   ],
+   "slot": "0925",
+   "slotLabel": "09:25",
+   "source": "ztpool",
+   "stocks": [
+    {
+     "boards": 3,
+     "code": "002045",
+     "name": "国光电器",
+     "pct": 9.97,
+     "price": 13.46,
+     "sealTime": "09:25",
+     "sealYi": 7.21,
+     "sector": "消费电子"
+    },
+    {
+     "boards": 2,
+     "code": "002583",
+     "name": "海能达",
+     "pct": 9.98,
+     "price": 10.25,
+     "sealTime": "09:25",
+     "sealYi": 4.09,
+     "sector": "通信设备"
+    }
+   ],
+   "thresholdYi": 1,
+   "topSector": {
+    "count": 1,
+    "name": "消费电子",
+    "totalSealYi": 7.21
+   },
+   "totalCount": 2,
+   "totalSealYi": 11.3
   }
  ]
 }
