@@ -590,7 +590,7 @@ function marketStatusText() {
   if (dow >= 1 && dow <= 5 && mins >= 555 && mins <= 905 && vm.watch && vm.watch.tradeDate === today) {
     return mins < 565 ? '集合竞价中 · 与空间盯盘同步' : '盘中 · 与空间盯盘同步';
   }
-  if (vm.day.date === today) return '今日数据 · 空间收盘口径';
+  if (vm.day.date === today) return (dow >= 1 && dow <= 5 && mins < 930) ? '今日数据 · 盘中实时口径' : '今日数据 · 空间收盘口径';
   return '非交易时段 · 最近交易日 ' + vm.day.date;
 }
 
