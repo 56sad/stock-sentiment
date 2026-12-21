@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-21T01:11:09.937604Z",
+ "syncedAt": "2026-12-21T01:20:59.724378Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -1019,22 +1019,57 @@
   "zbCount": 17,
   "ztCount": 50
  },
- "auctionDate": "2026-12-18",
+ "auctionDate": "2026-12-21",
  "auctionSeals": [
   {
-   "capturedAt": "2026-12-18T01:15:27.680Z",
-   "date": "2026-12-18",
-   "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；新浪全市场扫描筛选（含 ST 与北交所），板块经东方财富行业分类补查；个别股票板块未取到，归入「未知板块」，不参与最强板块判定",
+   "capturedAt": "2026-12-21T01:15:17.388Z",
+   "date": "2026-12-21",
+   "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；候选经东方财富竞价指示价排行筛选，ST 股（5% 涨停）与北交所不在该通道口径内，09:25 起以涨停池口径为准",
    "sectorRanking": [
     {
-     "count": 10,
-     "name": "未知板块",
-     "totalSealYi": 41.52
+     "count": 2,
+     "name": "旅游及景区",
+     "totalSealYi": 4.64
     },
     {
      "count": 2,
+     "name": "装修装饰",
+     "totalSealYi": 3.47
+    },
+    {
+     "count": 1,
      "name": "通信设备",
-     "totalSealYi": 15.47
+     "totalSealYi": 21.74
+    },
+    {
+     "count": 1,
+     "name": "铁路公路",
+     "totalSealYi": 6.3
+    },
+    {
+     "count": 1,
+     "name": "军工电子",
+     "totalSealYi": 3.39
+    },
+    {
+     "count": 1,
+     "name": "半导体",
+     "totalSealYi": 1.59
+    },
+    {
+     "count": 1,
+     "name": "房地产开发",
+     "totalSealYi": 1.53
+    },
+    {
+     "count": 1,
+     "name": "基础建设",
+     "totalSealYi": 1.51
+    },
+    {
+     "count": 1,
+     "name": "物流",
+     "totalSealYi": 1.45
     }
    ],
    "slot": "0915",
@@ -1043,143 +1078,143 @@
    "stocks": [
     {
      "boards": null,
-     "code": "002045",
-     "name": "国光电器",
-     "pct": 9.97,
-     "price": 13.46,
-     "sealTime": null,
-     "sealYi": 12.46,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "000586",
-     "name": "汇源通信",
-     "pct": 10.04,
-     "price": 12.39,
-     "sealTime": null,
-     "sealYi": 11.35,
-     "sector": "通信设备"
-    },
-    {
-     "boards": null,
-     "code": "601777",
-     "name": "千里科技",
-     "pct": 10.05,
-     "price": 8.21,
-     "sealTime": null,
-     "sealYi": 8.42,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "600877",
-     "name": "电科芯片",
-     "pct": 10,
-     "price": 15.07,
-     "sealTime": null,
-     "sealYi": 4.74,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
      "code": "002583",
      "name": "海能达",
-     "pct": 9.98,
-     "price": 10.25,
+     "pct": 10.05,
+     "price": 11.28,
      "sealTime": null,
-     "sealYi": 4.12,
+     "sealYi": 21.74,
      "sector": "通信设备"
     },
     {
      "boards": null,
-     "code": "300050",
-     "name": "世纪鼎利",
-     "pct": 20,
-     "price": 6.54,
-     "sealTime": null,
-     "sealYi": 3.65,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "603758",
-     "name": "秦安股份",
-     "pct": 10.03,
-     "price": 10.64,
-     "sealTime": null,
-     "sealYi": 3.01,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "603712",
-     "name": "七一二",
-     "pct": 10.01,
-     "price": 12.2,
-     "sealTime": null,
-     "sealYi": 2.92,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "603266",
-     "name": "天龙股份",
+     "code": "603069",
+     "name": "海汽集团",
      "pct": 10.02,
-     "price": 17.02,
+     "price": 12.96,
      "sealTime": null,
-     "sealYi": 1.94,
-     "sector": "未知板块"
+     "sealYi": 6.3,
+     "sector": "铁路公路"
     },
     {
      "boards": null,
-     "code": "002228",
-     "name": "合兴包装",
-     "pct": 9.89,
-     "price": 3,
+     "code": "000796",
+     "name": "凯撒旅业",
+     "pct": 10.06,
+     "price": 3.72,
      "sealTime": null,
-     "sealYi": 1.94,
-     "sector": "未知板块"
+     "sealYi": 3.6,
+     "sector": "旅游及景区"
     },
     {
      "boards": null,
-     "code": "002968",
-     "name": "新大正",
-     "pct": 10.03,
-     "price": 10.09,
+     "code": "002519",
+     "name": "银河电子",
+     "pct": 10.02,
+     "price": 4.94,
      "sealTime": null,
-     "sealYi": 1.25,
-     "sector": "未知板块"
+     "sealYi": 3.39,
+     "sector": "军工电子"
     },
     {
      "boards": null,
-     "code": "002660",
-     "name": "茂硕电源",
+     "code": "002163",
+     "name": "海南发展",
+     "pct": 10.07,
+     "price": 7.43,
+     "sealTime": null,
+     "sealYi": 1.74,
+     "sector": "装修装饰"
+    },
+    {
+     "boards": null,
+     "code": "002482",
+     "name": "广田集团",
+     "pct": 10.23,
+     "price": 0.97,
+     "sealTime": null,
+     "sealYi": 1.73,
+     "sector": "装修装饰"
+    },
+    {
+     "boards": null,
+     "code": "603690",
+     "name": "至纯科技",
+     "pct": 10.02,
+     "price": 23.38,
+     "sealTime": null,
+     "sealYi": 1.59,
+     "sector": "半导体"
+    },
+    {
+     "boards": null,
+     "code": "000573",
+     "name": "粤宏远Ａ",
+     "pct": 10.06,
+     "price": 5.58,
+     "sealTime": null,
+     "sealYi": 1.53,
+     "sector": "房地产开发"
+    },
+    {
+     "boards": null,
+     "code": "603955",
+     "name": "灵动股份",
      "pct": 10.01,
-     "price": 8.02,
+     "price": 32.52,
      "sealTime": null,
-     "sealYi": 1.19,
-     "sector": "未知板块"
+     "sealYi": 1.51,
+     "sector": "基础建设"
+    },
+    {
+     "boards": null,
+     "code": "002682",
+     "name": "龙洲股份",
+     "pct": 10.12,
+     "price": 4.57,
+     "sealTime": null,
+     "sealYi": 1.45,
+     "sector": "物流"
+    },
+    {
+     "boards": null,
+     "code": "000888",
+     "name": "峨眉山Ａ",
+     "pct": 10.03,
+     "price": 16.46,
+     "sealTime": null,
+     "sealYi": 1.04,
+     "sector": "旅游及景区"
     }
    ],
    "thresholdYi": 1,
    "topSector": {
     "count": 2,
-    "name": "通信设备",
-    "totalSealYi": 15.47
+    "name": "旅游及景区",
+    "totalSealYi": 4.64
    },
-   "totalCount": 12,
-   "totalSealYi": 56.99
+   "totalCount": 11,
+   "totalSealYi": 45.62
   },
   {
-   "capturedAt": "2026-12-18T01:20:21.762Z",
-   "date": "2026-12-18",
-   "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；新浪全市场扫描筛选（含 ST 与北交所），板块经东方财富行业分类补查；个别股票板块未取到，归入「未知板块」，不参与最强板块判定",
+   "capturedAt": "2026-12-21T01:20:10.550Z",
+   "date": "2026-12-21",
+   "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；候选经东方财富竞价指示价排行筛选，ST 股（5% 涨停）与北交所不在该通道口径内，09:25 起以涨停池口径为准",
    "sectorRanking": [
     {
-     "count": 3,
-     "name": "未知板块",
-     "totalSealYi": 10.47
+     "count": 1,
+     "name": "通信设备",
+     "totalSealYi": 8.67
+    },
+    {
+     "count": 1,
+     "name": "铁路公路",
+     "totalSealYi": 1.24
+    },
+    {
+     "count": 1,
+     "name": "房地产开发",
+     "totalSealYi": 1.21
     }
    ],
    "slot": "0920",
@@ -1188,89 +1223,43 @@
    "stocks": [
     {
      "boards": null,
-     "code": "002045",
-     "name": "国光电器",
-     "pct": 9.97,
-     "price": 13.46,
-     "sealTime": null,
-     "sealYi": 6.67,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
      "code": "002583",
      "name": "海能达",
-     "pct": 9.98,
-     "price": 10.25,
-     "sealTime": null,
-     "sealYi": 2.72,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "601777",
-     "name": "千里科技",
      "pct": 10.05,
-     "price": 8.21,
+     "price": 11.28,
      "sealTime": null,
-     "sealYi": 1.08,
-     "sector": "未知板块"
-    }
-   ],
-   "thresholdYi": 1,
-   "topSector": null,
-   "totalCount": 3,
-   "totalSealYi": 10.47
-  },
-  {
-   "capturedAt": "2026-12-18T01:25:10.433Z",
-   "date": "2026-12-18",
-   "note": "封单额取东方财富涨停池「封板资金」，为 09:25 竞价撮合后涨停价上的封单队列金额",
-   "sectorRanking": [
-    {
-     "count": 1,
-     "name": "消费电子",
-     "totalSealYi": 7.21
-    },
-    {
-     "count": 1,
-     "name": "通信设备",
-     "totalSealYi": 4.09
-    }
-   ],
-   "slot": "0925",
-   "slotLabel": "09:25",
-   "source": "ztpool",
-   "stocks": [
-    {
-     "boards": 3,
-     "code": "002045",
-     "name": "国光电器",
-     "pct": 9.97,
-     "price": 13.46,
-     "sealTime": "09:25",
-     "sealYi": 7.21,
-     "sector": "消费电子"
-    },
-    {
-     "boards": 2,
-     "code": "002583",
-     "name": "海能达",
-     "pct": 9.98,
-     "price": 10.25,
-     "sealTime": "09:25",
-     "sealYi": 4.09,
+     "sealYi": 8.67,
      "sector": "通信设备"
+    },
+    {
+     "boards": null,
+     "code": "603069",
+     "name": "海汽集团",
+     "pct": 10.02,
+     "price": 12.96,
+     "sealTime": null,
+     "sealYi": 1.24,
+     "sector": "铁路公路"
+    },
+    {
+     "boards": null,
+     "code": "000573",
+     "name": "粤宏远Ａ",
+     "pct": 10.06,
+     "price": 5.58,
+     "sealTime": null,
+     "sealYi": 1.21,
+     "sector": "房地产开发"
     }
    ],
    "thresholdYi": 1,
    "topSector": {
     "count": 1,
-    "name": "消费电子",
-    "totalSealYi": 7.21
+    "name": "通信设备",
+    "totalSealYi": 8.67
    },
-   "totalCount": 2,
-   "totalSealYi": 11.3
+   "totalCount": 3,
+   "totalSealYi": 11.12
   }
  ]
 }
