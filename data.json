@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-22T01:21:06.866250Z",
+ "syncedAt": "2026-12-22T01:25:58.326230Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -1562,6 +1562,86 @@
    },
    "totalCount": 6,
    "totalSealYi": 23.93
+  },
+  {
+   "capturedAt": "2026-12-22T01:25:26.792Z",
+   "date": "2026-12-22",
+   "note": "封单额取东方财富涨停池「封板资金」，为 09:25 竞价撮合后涨停价上的封单队列金额",
+   "sectorRanking": [
+    {
+     "count": 1,
+     "name": "通信设备",
+     "totalSealYi": 13.06
+    },
+    {
+     "count": 1,
+     "name": "IT服务",
+     "totalSealYi": 4.64
+    },
+    {
+     "count": 1,
+     "name": "房地产开",
+     "totalSealYi": 3.07
+    },
+    {
+     "count": 1,
+     "name": "软件开发",
+     "totalSealYi": 1.7
+    }
+   ],
+   "slot": "0925",
+   "slotLabel": "09:25",
+   "source": "ztpool",
+   "stocks": [
+    {
+     "boards": 4,
+     "code": "002583",
+     "name": "海能达",
+     "pct": 10.02,
+     "price": 12.41,
+     "sealTime": "09:25",
+     "sealYi": 13.06,
+     "sector": "通信设备"
+    },
+    {
+     "boards": 4,
+     "code": "002368",
+     "name": "太极股份",
+     "pct": 10.03,
+     "price": 17.33,
+     "sealTime": "09:25",
+     "sealYi": 4.64,
+     "sector": "IT服务"
+    },
+    {
+     "boards": 4,
+     "code": "000573",
+     "name": "粤宏远Ａ",
+     "pct": 10.04,
+     "price": 6.14,
+     "sealTime": "09:25",
+     "sealYi": 3.07,
+     "sector": "房地产开"
+    },
+    {
+     "boards": 2,
+     "code": "003029",
+     "name": "吉大正元",
+     "pct": 10.01,
+     "price": 26.04,
+     "sealTime": "09:25",
+     "sealYi": 1.7,
+     "sector": "软件开发"
+    }
+   ],
+   "thresholdYi": 1,
+   "topSector": {
+    "count": 1,
+    "name": "通信设备",
+    "totalSealYi": 13.06
+   },
+   "totalCount": 4,
+   "totalSealYi": 22.47
   }
  ]
 }
