@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-23T01:11:28.809360Z",
+ "syncedAt": "2026-12-23T01:21:04.064487Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -1253,47 +1253,42 @@
   "zbCount": 28,
   "ztCount": 32
  },
- "auctionDate": "2026-12-22",
+ "auctionDate": "2026-12-23",
  "auctionSeals": [
   {
-   "capturedAt": "2026-12-22T01:15:07.027Z",
-   "date": "2026-12-22",
+   "capturedAt": "2026-12-23T01:15:09.908Z",
+   "date": "2026-12-23",
    "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；候选经东方财富竞价指示价排行筛选，ST 股（5% 涨停）与北交所不在该通道口径内，09:25 起以涨停池口径为准",
    "sectorRanking": [
     {
      "count": 2,
-     "name": "软件开发",
-     "totalSealYi": 12.83
+     "name": "汽车零部件",
+     "totalSealYi": 6.24
     },
     {
      "count": 1,
-     "name": "通信设备",
-     "totalSealYi": 27.28
+     "name": "包装印刷",
+     "totalSealYi": 24.15
     },
     {
      "count": 1,
-     "name": "中药",
-     "totalSealYi": 11.91
+     "name": "金属新材料",
+     "totalSealYi": 8.54
     },
     {
      "count": 1,
-     "name": "IT服务",
-     "totalSealYi": 11.86
+     "name": "小家电",
+     "totalSealYi": 2.41
     },
     {
      "count": 1,
      "name": "房地产开发",
-     "totalSealYi": 3.31
-    },
-    {
-     "count": 1,
-     "name": "铁路公路",
-     "totalSealYi": 2.5
+     "totalSealYi": 2.05
     },
     {
      "count": 1,
      "name": "装修装饰",
-     "totalSealYi": 1.32
+     "totalSealYi": 1.08
     }
    ],
    "slot": "0915",
@@ -1302,123 +1297,103 @@
    "stocks": [
     {
      "boards": null,
-     "code": "002583",
-     "name": "海能达",
-     "pct": 10.02,
-     "price": 12.41,
-     "sealTime": null,
-     "sealYi": 27.28,
-     "sector": "通信设备"
-    },
-    {
-     "boards": null,
-     "code": "002317",
-     "name": "众生药业",
-     "pct": 10.02,
-     "price": 24.49,
-     "sealTime": null,
-     "sealYi": 11.91,
-     "sector": "中药"
-    },
-    {
-     "boards": null,
-     "code": "002368",
-     "name": "太极股份",
+     "code": "002969",
+     "name": "嘉美包装",
      "pct": 10.03,
-     "price": 17.33,
+     "price": 9.54,
      "sealTime": null,
-     "sealYi": 11.86,
-     "sector": "IT服务"
+     "sealYi": 24.15,
+     "sector": "包装印刷"
     },
     {
      "boards": null,
-     "code": "601360",
-     "name": "三六零",
-     "pct": 10.05,
-     "price": 9.64,
+     "code": "000795",
+     "name": "英洛华",
+     "pct": 10.03,
+     "price": 10.09,
      "sealTime": null,
-     "sealYi": 8.09,
-     "sector": "软件开发"
+     "sealYi": 8.54,
+     "sector": "金属新材料"
     },
     {
      "boards": null,
-     "code": "003029",
-     "name": "吉大正元",
-     "pct": 10.01,
-     "price": 26.04,
+     "code": "603178",
+     "name": "圣龙股份",
+     "pct": 9.99,
+     "price": 18.28,
      "sealTime": null,
-     "sealYi": 4.74,
-     "sector": "软件开发"
+     "sealYi": 4.34,
+     "sector": "汽车零部件"
+    },
+    {
+     "boards": null,
+     "code": "002005",
+     "name": "德豪润达",
+     "pct": 10.1,
+     "price": 2.18,
+     "sealTime": null,
+     "sealYi": 2.41,
+     "sector": "小家电"
     },
     {
      "boards": null,
      "code": "000573",
      "name": "粤宏远Ａ",
-     "pct": 10.04,
-     "price": 6.14,
+     "pct": 9.93,
+     "price": 6.75,
      "sealTime": null,
-     "sealYi": 3.31,
+     "sealYi": 2.05,
      "sector": "房地产开发"
     },
     {
      "boards": null,
-     "code": "600611",
-     "name": "大众交通",
-     "pct": 10.05,
-     "price": 4.6,
+     "code": "002406",
+     "name": "远东传动",
+     "pct": 9.99,
+     "price": 7.82,
      "sealTime": null,
-     "sealYi": 2.5,
-     "sector": "铁路公路"
+     "sealYi": 1.9,
+     "sector": "汽车零部件"
     },
     {
      "boards": null,
      "code": "002482",
      "name": "广田集团",
-     "pct": 10.31,
-     "price": 1.07,
+     "pct": 10.28,
+     "price": 1.18,
      "sealTime": null,
-     "sealYi": 1.32,
+     "sealYi": 1.08,
      "sector": "装修装饰"
     }
    ],
    "thresholdYi": 1,
    "topSector": {
     "count": 2,
-    "name": "软件开发",
-    "totalSealYi": 12.83
+    "name": "汽车零部件",
+    "totalSealYi": 6.24
    },
-   "totalCount": 8,
-   "totalSealYi": 71.01
+   "totalCount": 7,
+   "totalSealYi": 44.47
   },
   {
-   "capturedAt": "2026-12-22T01:20:11.727Z",
-   "date": "2026-12-22",
+   "capturedAt": "2026-12-23T01:20:11.584Z",
+   "date": "2026-12-23",
    "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；候选经东方财富竞价指示价排行筛选，ST 股（5% 涨停）与北交所不在该通道口径内，09:25 起以涨停池口径为准",
    "sectorRanking": [
     {
-     "count": 2,
-     "name": "软件开发",
-     "totalSealYi": 2.15
+     "count": 1,
+     "name": "包装印刷",
+     "totalSealYi": 10.99
     },
     {
      "count": 1,
-     "name": "通信设备",
-     "totalSealYi": 13.14
+     "name": "金属新材料",
+     "totalSealYi": 5.2
     },
     {
      "count": 1,
-     "name": "IT服务",
-     "totalSealYi": 4.5
-    },
-    {
-     "count": 1,
-     "name": "房地产开发",
-     "totalSealYi": 2.83
-    },
-    {
-     "count": 1,
-     "name": "装修装饰",
-     "totalSealYi": 1.31
+     "name": "小家电",
+     "totalSealYi": 1.25
     }
    ],
    "slot": "0920",
@@ -1427,153 +1402,43 @@
    "stocks": [
     {
      "boards": null,
-     "code": "002583",
-     "name": "海能达",
-     "pct": 10.02,
-     "price": 12.41,
-     "sealTime": null,
-     "sealYi": 13.14,
-     "sector": "通信设备"
-    },
-    {
-     "boards": null,
-     "code": "002368",
-     "name": "太极股份",
+     "code": "002969",
+     "name": "嘉美包装",
      "pct": 10.03,
-     "price": 17.33,
+     "price": 9.54,
      "sealTime": null,
-     "sealYi": 4.5,
-     "sector": "IT服务"
+     "sealYi": 10.99,
+     "sector": "包装印刷"
     },
     {
      "boards": null,
-     "code": "000573",
-     "name": "粤宏远Ａ",
-     "pct": 10.04,
-     "price": 6.14,
-     "sealTime": null,
-     "sealYi": 2.83,
-     "sector": "房地产开发"
-    },
-    {
-     "boards": null,
-     "code": "002482",
-     "name": "广田集团",
-     "pct": 10.31,
-     "price": 1.07,
-     "sealTime": null,
-     "sealYi": 1.31,
-     "sector": "装修装饰"
-    },
-    {
-     "boards": null,
-     "code": "601360",
-     "name": "三六零",
-     "pct": 10.05,
-     "price": 9.64,
-     "sealTime": null,
-     "sealYi": 1.09,
-     "sector": "软件开发"
-    },
-    {
-     "boards": null,
-     "code": "003029",
-     "name": "吉大正元",
-     "pct": 10.01,
-     "price": 26.04,
-     "sealTime": null,
-     "sealYi": 1.06,
-     "sector": "软件开发"
-    }
-   ],
-   "thresholdYi": 1,
-   "topSector": {
-    "count": 2,
-    "name": "软件开发",
-    "totalSealYi": 2.15
-   },
-   "totalCount": 6,
-   "totalSealYi": 23.93
-  },
-  {
-   "capturedAt": "2026-12-22T01:25:26.792Z",
-   "date": "2026-12-22",
-   "note": "封单额取东方财富涨停池「封板资金」，为 09:25 竞价撮合后涨停价上的封单队列金额",
-   "sectorRanking": [
-    {
-     "count": 1,
-     "name": "通信设备",
-     "totalSealYi": 13.06
-    },
-    {
-     "count": 1,
-     "name": "IT服务",
-     "totalSealYi": 4.64
-    },
-    {
-     "count": 1,
-     "name": "房地产开",
-     "totalSealYi": 3.07
-    },
-    {
-     "count": 1,
-     "name": "软件开发",
-     "totalSealYi": 1.7
-    }
-   ],
-   "slot": "0925",
-   "slotLabel": "09:25",
-   "source": "ztpool",
-   "stocks": [
-    {
-     "boards": 4,
-     "code": "002583",
-     "name": "海能达",
-     "pct": 10.02,
-     "price": 12.41,
-     "sealTime": "09:25",
-     "sealYi": 13.06,
-     "sector": "通信设备"
-    },
-    {
-     "boards": 4,
-     "code": "002368",
-     "name": "太极股份",
+     "code": "000795",
+     "name": "英洛华",
      "pct": 10.03,
-     "price": 17.33,
-     "sealTime": "09:25",
-     "sealYi": 4.64,
-     "sector": "IT服务"
+     "price": 10.09,
+     "sealTime": null,
+     "sealYi": 5.2,
+     "sector": "金属新材料"
     },
     {
-     "boards": 4,
-     "code": "000573",
-     "name": "粤宏远Ａ",
-     "pct": 10.04,
-     "price": 6.14,
-     "sealTime": "09:25",
-     "sealYi": 3.07,
-     "sector": "房地产开"
-    },
-    {
-     "boards": 2,
-     "code": "003029",
-     "name": "吉大正元",
-     "pct": 10.01,
-     "price": 26.04,
-     "sealTime": "09:25",
-     "sealYi": 1.7,
-     "sector": "软件开发"
+     "boards": null,
+     "code": "002005",
+     "name": "德豪润达",
+     "pct": 10.1,
+     "price": 2.18,
+     "sealTime": null,
+     "sealYi": 1.25,
+     "sector": "小家电"
     }
    ],
    "thresholdYi": 1,
    "topSector": {
     "count": 1,
-    "name": "通信设备",
-    "totalSealYi": 13.06
+    "name": "包装印刷",
+    "totalSealYi": 10.99
    },
-   "totalCount": 4,
-   "totalSealYi": 22.47
+   "totalCount": 3,
+   "totalSealYi": 17.44
   }
  ]
 }
