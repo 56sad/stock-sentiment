@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-25T01:21:08.004449Z",
+ "syncedAt": "2026-12-25T01:26:13.119971Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -1458,6 +1458,56 @@
    },
    "totalCount": 4,
    "totalSealYi": 12.76
+  },
+  {
+   "capturedAt": "2026-12-25T01:25:26.428Z",
+   "date": "2026-12-25",
+   "note": "封单额取东方财富涨停池「封板资金」，为 09:25 竞价撮合后涨停价上的封单队列金额",
+   "sectorRanking": [
+    {
+     "count": 1,
+     "name": "汽车零部",
+     "totalSealYi": 7.91
+    },
+    {
+     "count": 1,
+     "name": "物流",
+     "totalSealYi": 4.84
+    }
+   ],
+   "slot": "0925",
+   "slotLabel": "09:25",
+   "source": "ztpool",
+   "stocks": [
+    {
+     "boards": 4,
+     "code": "002101",
+     "name": "广东鸿图",
+     "pct": 10.01,
+     "price": 10.66,
+     "sealTime": "09:25",
+     "sealYi": 7.91,
+     "sector": "汽车零部"
+    },
+    {
+     "boards": 1,
+     "code": "002889",
+     "name": "东方嘉盛",
+     "pct": 10.02,
+     "price": 18.33,
+     "sealTime": "09:25",
+     "sealYi": 4.84,
+     "sector": "物流"
+    }
+   ],
+   "thresholdYi": 1,
+   "topSector": {
+    "count": 1,
+    "name": "汽车零部",
+    "totalSealYi": 7.91
+   },
+   "totalCount": 2,
+   "totalSealYi": 12.75
   }
  ]
 }
