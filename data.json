@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-25T01:11:25.407175Z",
+ "syncedAt": "2026-12-25T01:21:08.004449Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -1282,32 +1282,37 @@
   "zbCount": 23,
   "ztCount": 62
  },
- "auctionDate": "2026-12-24",
+ "auctionDate": "2026-12-25",
  "auctionSeals": [
   {
-   "capturedAt": "2026-12-24T01:15:08.106Z",
-   "date": "2026-12-24",
+   "capturedAt": "2026-12-25T01:15:06.970Z",
+   "date": "2026-12-25",
    "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；候选经东方财富竞价指示价排行筛选，ST 股（5% 涨停）与北交所不在该通道口径内，09:25 起以涨停池口径为准",
    "sectorRanking": [
     {
      "count": 1,
-     "name": "家居用品",
-     "totalSealYi": 9.76
+     "name": "汽车零部件",
+     "totalSealYi": 14.65
     },
     {
      "count": 1,
-     "name": "通信设备",
-     "totalSealYi": 7.83
+     "name": "包装印刷",
+     "totalSealYi": 3.7
     },
     {
      "count": 1,
-     "name": "金属新材料",
-     "totalSealYi": 1.8
+     "name": "医疗器械",
+     "totalSealYi": 2.77
     },
     {
      "count": 1,
-     "name": "乘用车",
-     "totalSealYi": 1.62
+     "name": "通用设备",
+     "totalSealYi": 2.2
+    },
+    {
+     "count": 1,
+     "name": "半导体",
+     "totalSealYi": 1.75
     }
    ],
    "slot": "0915",
@@ -1316,73 +1321,88 @@
    "stocks": [
     {
      "boards": null,
-     "code": "603221",
-     "name": "爱丽家居",
-     "pct": 9.99,
-     "price": 17.06,
-     "sealTime": null,
-     "sealYi": 9.76,
-     "sector": "家居用品"
-    },
-    {
-     "boards": null,
-     "code": "002104",
-     "name": "恒宝股份",
-     "pct": 10,
-     "price": 12.21,
-     "sealTime": null,
-     "sealYi": 7.83,
-     "sector": "通信设备"
-    },
-    {
-     "boards": null,
-     "code": "000795",
-     "name": "英洛华",
+     "code": "002101",
+     "name": "广东鸿图",
      "pct": 10.01,
-     "price": 11.1,
+     "price": 10.66,
      "sealTime": null,
-     "sealYi": 1.8,
-     "sector": "金属新材料"
+     "sealYi": 14.65,
+     "sector": "汽车零部件"
     },
     {
      "boards": null,
-     "code": "601777",
-     "name": "千里科技",
-     "pct": 10,
-     "price": 6.82,
+     "code": "002969",
+     "name": "嘉美包装",
+     "pct": 10.01,
+     "price": 11.54,
      "sealTime": null,
-     "sealYi": 1.62,
-     "sector": "乘用车"
+     "sealYi": 3.7,
+     "sector": "包装印刷"
+    },
+    {
+     "boards": null,
+     "code": "002382",
+     "name": "蓝帆医疗",
+     "pct": 10.1,
+     "price": 5.67,
+     "sealTime": null,
+     "sealYi": 2.77,
+     "sector": "医疗器械"
+    },
+    {
+     "boards": null,
+     "code": "002903",
+     "name": "宇环数控",
+     "pct": 10.02,
+     "price": 23.5,
+     "sealTime": null,
+     "sealYi": 2.2,
+     "sector": "通用设备"
+    },
+    {
+     "boards": null,
+     "code": "301611",
+     "name": "珂玛科技",
+     "pct": 19.99,
+     "price": 94.1,
+     "sealTime": null,
+     "sealYi": 1.75,
+     "sector": "半导体"
     }
    ],
    "thresholdYi": 1,
    "topSector": {
     "count": 1,
-    "name": "家居用品",
-    "totalSealYi": 9.76
+    "name": "汽车零部件",
+    "totalSealYi": 14.65
    },
-   "totalCount": 4,
-   "totalSealYi": 21.01
+   "totalCount": 5,
+   "totalSealYi": 25.07
   },
   {
-   "capturedAt": "2026-12-24T01:20:10.449Z",
-   "date": "2026-12-24",
+   "capturedAt": "2026-12-25T01:20:10.327Z",
+   "date": "2026-12-25",
    "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；候选经东方财富竞价指示价排行筛选，ST 股（5% 涨停）与北交所不在该通道口径内，09:25 起以涨停池口径为准",
    "sectorRanking": [
     {
      "count": 1,
-     "name": "家居用品",
-     "totalSealYi": 5.81
+     "name": "汽车零部件",
+     "totalSealYi": 7.72
     },
     {
      "count": 1,
      "name": "通信设备",
-     "totalSealYi": 5.4
+     "totalSealYi": 2.27
+    },
+    {
+     "count": 1,
+     "name": "软件开发",
+     "totalSealYi": 1.5
     },
     {
      "count": 1,
      "name": "包装印刷",
-     "totalSealYi": 4.3
+     "totalSealYi": 1.27
     }
    ],
    "slot": "0920",
@@ -1391,133 +1411,53 @@
    "stocks": [
     {
      "boards": null,
-     "code": "603221",
-     "name": "爱丽家居",
-     "pct": 9.99,
-     "price": 17.06,
+     "code": "002101",
+     "name": "广东鸿图",
+     "pct": 10.01,
+     "price": 10.66,
      "sealTime": null,
-     "sealYi": 5.81,
-     "sector": "家居用品"
+     "sealYi": 7.72,
+     "sector": "汽车零部件"
     },
     {
      "boards": null,
      "code": "002104",
      "name": "恒宝股份",
-     "pct": 10,
-     "price": 12.21,
+     "pct": 9.99,
+     "price": 13.43,
      "sealTime": null,
-     "sealYi": 5.4,
+     "sealYi": 2.27,
      "sector": "通信设备"
+    },
+    {
+     "boards": null,
+     "code": "002212",
+     "name": "天融信",
+     "pct": 10,
+     "price": 8.47,
+     "sealTime": null,
+     "sealYi": 1.5,
+     "sector": "软件开发"
     },
     {
      "boards": null,
      "code": "002969",
      "name": "嘉美包装",
-     "pct": 9.96,
-     "price": 10.49,
+     "pct": 10.01,
+     "price": 11.54,
      "sealTime": null,
-     "sealYi": 4.3,
+     "sealYi": 1.27,
      "sector": "包装印刷"
     }
    ],
    "thresholdYi": 1,
    "topSector": {
     "count": 1,
-    "name": "家居用品",
-    "totalSealYi": 5.81
+    "name": "汽车零部件",
+    "totalSealYi": 7.72
    },
-   "totalCount": 3,
-   "totalSealYi": 15.51
-  },
-  {
-   "capturedAt": "2026-12-24T01:25:26.633Z",
-   "date": "2026-12-24",
-   "note": "封单额取东方财富涨停池「封板资金」，为 09:25 竞价撮合后涨停价上的封单队列金额",
-   "sectorRanking": [
-    {
-     "count": 2,
-     "name": "家居用品",
-     "totalSealYi": 9.73
-    },
-    {
-     "count": 1,
-     "name": "通信设备",
-     "totalSealYi": 6.52
-    },
-    {
-     "count": 1,
-     "name": "包装印刷",
-     "totalSealYi": 4.09
-    },
-    {
-     "count": 1,
-     "name": "软件开发",
-     "totalSealYi": 2.82
-    }
-   ],
-   "slot": "0925",
-   "slotLabel": "09:25",
-   "source": "ztpool",
-   "stocks": [
-    {
-     "boards": 2,
-     "code": "002104",
-     "name": "恒宝股份",
-     "pct": 10,
-     "price": 12.21,
-     "sealTime": "09:25",
-     "sealYi": 6.52,
-     "sector": "通信设备"
-    },
-    {
-     "boards": 2,
-     "code": "603221",
-     "name": "爱丽家居",
-     "pct": 9.99,
-     "price": 17.06,
-     "sealTime": "09:25",
-     "sealYi": 6.12,
-     "sector": "家居用品"
-    },
-    {
-     "boards": 2,
-     "code": "002969",
-     "name": "嘉美包装",
-     "pct": 9.96,
-     "price": 10.49,
-     "sealTime": "09:25",
-     "sealYi": 4.09,
-     "sector": "包装印刷"
-    },
-    {
-     "boards": 3,
-     "code": "002918",
-     "name": "蒙娜丽莎",
-     "pct": 9.97,
-     "price": 11.03,
-     "sealTime": "09:25",
-     "sealYi": 3.61,
-     "sector": "家居用品"
-    },
-    {
-     "boards": 1,
-     "code": "002212",
-     "name": "天融信",
-     "pct": 10,
-     "price": 7.7,
-     "sealTime": "09:25",
-     "sealYi": 2.82,
-     "sector": "软件开发"
-    }
-   ],
-   "thresholdYi": 1,
-   "topSector": {
-    "count": 2,
-    "name": "家居用品",
-    "totalSealYi": 9.73
-   },
-   "totalCount": 5,
-   "totalSealYi": 23.16
+   "totalCount": 4,
+   "totalSealYi": 12.76
   }
  ]
 }
