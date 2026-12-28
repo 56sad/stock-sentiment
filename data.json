@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-28T01:11:12.266426Z",
+ "syncedAt": "2026-12-28T01:21:14.352942Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -1314,37 +1314,17 @@
   "zbCount": 15,
   "ztCount": 24
  },
- "auctionDate": "2026-12-25",
+ "auctionDate": "2026-12-28",
  "auctionSeals": [
   {
-   "capturedAt": "2026-12-25T01:15:06.970Z",
-   "date": "2026-12-25",
-   "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；候选经东方财富竞价指示价排行筛选，ST 股（5% 涨停）与北交所不在该通道口径内，09:25 起以涨停池口径为准",
+   "capturedAt": "2026-12-28T01:15:26.563Z",
+   "date": "2026-12-28",
+   "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；新浪全市场扫描筛选（含 ST 与北交所），板块经东方财富行业分类补查；个别股票板块未取到，归入「未知板块」，不参与最强板块判定",
    "sectorRanking": [
     {
-     "count": 1,
-     "name": "汽车零部件",
-     "totalSealYi": 14.65
-    },
-    {
-     "count": 1,
-     "name": "包装印刷",
-     "totalSealYi": 3.7
-    },
-    {
-     "count": 1,
-     "name": "医疗器械",
-     "totalSealYi": 2.77
-    },
-    {
-     "count": 1,
-     "name": "通用设备",
-     "totalSealYi": 2.2
-    },
-    {
-     "count": 1,
-     "name": "半导体",
-     "totalSealYi": 1.75
+     "count": 8,
+     "name": "未知板块",
+     "totalSealYi": 64.74
     }
    ],
    "slot": "0915",
@@ -1353,88 +1333,99 @@
    "stocks": [
     {
      "boards": null,
-     "code": "002101",
-     "name": "广东鸿图",
-     "pct": 10.01,
-     "price": 10.66,
+     "code": "002212",
+     "name": "天融信",
+     "pct": 10.04,
+     "price": 9.32,
      "sealTime": null,
-     "sealYi": 14.65,
-     "sector": "汽车零部件"
+     "sealYi": 27.02,
+     "sector": "未知板块"
     },
     {
      "boards": null,
-     "code": "002969",
-     "name": "嘉美包装",
-     "pct": 10.01,
-     "price": 11.54,
+     "code": "002439",
+     "name": "启明星辰",
+     "pct": 9.99,
+     "price": 19.15,
      "sealTime": null,
-     "sealYi": 3.7,
-     "sector": "包装印刷"
+     "sealYi": 16.29,
+     "sector": "未知板块"
     },
     {
      "boards": null,
-     "code": "002382",
-     "name": "蓝帆医疗",
-     "pct": 10.1,
-     "price": 5.67,
+     "code": "002104",
+     "name": "恒宝股份",
+     "pct": 9.98,
+     "price": 14.77,
      "sealTime": null,
-     "sealYi": 2.77,
-     "sector": "医疗器械"
+     "sealYi": 8.2,
+     "sector": "未知板块"
     },
     {
      "boards": null,
-     "code": "002903",
-     "name": "宇环数控",
-     "pct": 10.02,
-     "price": 23.5,
+     "code": "600120",
+     "name": "浙江东方",
+     "pct": 10.06,
+     "price": 5.25,
      "sealTime": null,
-     "sealYi": 2.2,
-     "sector": "通用设备"
+     "sealYi": 5.19,
+     "sector": "未知板块"
     },
     {
      "boards": null,
-     "code": "301611",
-     "name": "珂玛科技",
-     "pct": 19.99,
-     "price": 94.1,
+     "code": "603138",
+     "name": "海量数据",
+     "pct": 9.98,
+     "price": 15.76,
      "sealTime": null,
-     "sealYi": 1.75,
-     "sector": "半导体"
+     "sealYi": 4.43,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "002474",
+     "name": "榕基软件",
+     "pct": 9.98,
+     "price": 6.94,
+     "sealTime": null,
+     "sealYi": 1.33,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "002045",
+     "name": "国光电器",
+     "pct": 10.03,
+     "price": 12.83,
+     "sealTime": null,
+     "sealYi": 1.2,
+     "sector": "未知板块"
+    },
+    {
+     "boards": null,
+     "code": "603232",
+     "name": "格尔软件",
+     "pct": 9.99,
+     "price": 27.08,
+     "sealTime": null,
+     "sealYi": 1.08,
+     "sector": "未知板块"
     }
    ],
    "thresholdYi": 1,
-   "topSector": {
-    "count": 1,
-    "name": "汽车零部件",
-    "totalSealYi": 14.65
-   },
-   "totalCount": 5,
-   "totalSealYi": 25.07
+   "topSector": null,
+   "totalCount": 8,
+   "totalSealYi": 64.74
   },
   {
-   "capturedAt": "2026-12-25T01:20:10.327Z",
-   "date": "2026-12-25",
+   "capturedAt": "2026-12-28T01:20:10.848Z",
+   "date": "2026-12-28",
    "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；候选经东方财富竞价指示价排行筛选，ST 股（5% 涨停）与北交所不在该通道口径内，09:25 起以涨停池口径为准",
    "sectorRanking": [
     {
      "count": 1,
-     "name": "汽车零部件",
-     "totalSealYi": 7.72
-    },
-    {
-     "count": 1,
-     "name": "通信设备",
-     "totalSealYi": 2.27
-    },
-    {
-     "count": 1,
      "name": "软件开发",
-     "totalSealYi": 1.5
-    },
-    {
-     "count": 1,
-     "name": "包装印刷",
-     "totalSealYi": 1.27
+     "totalSealYi": 9.97
     }
    ],
    "slot": "0920",
@@ -1443,103 +1434,23 @@
    "stocks": [
     {
      "boards": null,
-     "code": "002101",
-     "name": "广东鸿图",
-     "pct": 10.01,
-     "price": 10.66,
-     "sealTime": null,
-     "sealYi": 7.72,
-     "sector": "汽车零部件"
-    },
-    {
-     "boards": null,
-     "code": "002104",
-     "name": "恒宝股份",
-     "pct": 9.99,
-     "price": 13.43,
-     "sealTime": null,
-     "sealYi": 2.27,
-     "sector": "通信设备"
-    },
-    {
-     "boards": null,
      "code": "002212",
      "name": "天融信",
-     "pct": 10,
-     "price": 8.47,
+     "pct": 10.04,
+     "price": 9.32,
      "sealTime": null,
-     "sealYi": 1.5,
+     "sealYi": 9.97,
      "sector": "软件开发"
-    },
-    {
-     "boards": null,
-     "code": "002969",
-     "name": "嘉美包装",
-     "pct": 10.01,
-     "price": 11.54,
-     "sealTime": null,
-     "sealYi": 1.27,
-     "sector": "包装印刷"
     }
    ],
    "thresholdYi": 1,
    "topSector": {
     "count": 1,
-    "name": "汽车零部件",
-    "totalSealYi": 7.72
+    "name": "软件开发",
+    "totalSealYi": 9.97
    },
-   "totalCount": 4,
-   "totalSealYi": 12.76
-  },
-  {
-   "capturedAt": "2026-12-25T01:25:26.428Z",
-   "date": "2026-12-25",
-   "note": "封单额取东方财富涨停池「封板资金」，为 09:25 竞价撮合后涨停价上的封单队列金额",
-   "sectorRanking": [
-    {
-     "count": 1,
-     "name": "汽车零部",
-     "totalSealYi": 7.91
-    },
-    {
-     "count": 1,
-     "name": "物流",
-     "totalSealYi": 4.84
-    }
-   ],
-   "slot": "0925",
-   "slotLabel": "09:25",
-   "source": "ztpool",
-   "stocks": [
-    {
-     "boards": 4,
-     "code": "002101",
-     "name": "广东鸿图",
-     "pct": 10.01,
-     "price": 10.66,
-     "sealTime": "09:25",
-     "sealYi": 7.91,
-     "sector": "汽车零部"
-    },
-    {
-     "boards": 1,
-     "code": "002889",
-     "name": "东方嘉盛",
-     "pct": 10.02,
-     "price": 18.33,
-     "sealTime": "09:25",
-     "sealYi": 4.84,
-     "sector": "物流"
-    }
-   ],
-   "thresholdYi": 1,
-   "topSector": {
-    "count": 1,
-    "name": "汽车零部",
-    "totalSealYi": 7.91
-   },
-   "totalCount": 2,
-   "totalSealYi": 12.75
+   "totalCount": 1,
+   "totalSealYi": 9.97
   }
  ]
 }
