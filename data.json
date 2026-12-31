@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-31T01:11:12.589778Z",
+ "syncedAt": "2026-12-31T01:21:04.074702Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -1265,42 +1265,42 @@
   "zbCount": 18,
   "ztCount": 41
  },
- "auctionDate": "2026-12-30",
+ "auctionDate": "2026-12-31",
  "auctionSeals": [
   {
-   "capturedAt": "2026-12-30T01:15:12.998Z",
-   "date": "2026-12-30",
+   "capturedAt": "2026-12-31T01:15:12.334Z",
+   "date": "2026-12-31",
    "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；候选经东方财富竞价指示价排行筛选，ST 股（5% 涨停）与北交所不在该通道口径内，09:25 起以涨停池口径为准",
    "sectorRanking": [
     {
-     "count": 2,
+     "count": 1,
+     "name": "IT服务",
+     "totalSealYi": 4.48
+    },
+    {
+     "count": 1,
+     "name": "专业工程",
+     "totalSealYi": 1.91
+    },
+    {
+     "count": 1,
      "name": "软件开发",
-     "totalSealYi": 7.26
+     "totalSealYi": 1.77
     },
     {
-     "count": 2,
+     "count": 1,
+     "name": "房地产开发",
+     "totalSealYi": 1.42
+    },
+    {
+     "count": 1,
      "name": "通用设备",
-     "totalSealYi": 4.5
+     "totalSealYi": 1.18
     },
     {
      "count": 1,
-     "name": "计算机设备",
-     "totalSealYi": 41.89
-    },
-    {
-     "count": 1,
-     "name": "军工电子",
-     "totalSealYi": 6.26
-    },
-    {
-     "count": 1,
-     "name": "厨卫电器",
-     "totalSealYi": 2.2
-    },
-    {
-     "count": 1,
-     "name": "消费电子",
-     "totalSealYi": 1.16
+     "name": "中药",
+     "totalSealYi": 1.12
     }
    ],
    "slot": "0915",
@@ -1309,103 +1309,93 @@
    "stocks": [
     {
      "boards": null,
-     "code": "002912",
-     "name": "中新赛克",
-     "pct": 10.02,
-     "price": 28.44,
+     "code": "600850",
+     "name": "电科数字",
+     "pct": 10.03,
+     "price": 18.65,
      "sealTime": null,
-     "sealYi": 41.89,
-     "sector": "计算机设备"
+     "sealYi": 4.48,
+     "sector": "IT服务"
     },
     {
      "boards": null,
-     "code": "688311",
-     "name": "盟升电子",
-     "pct": 20,
-     "price": 28.08,
+     "code": "002116",
+     "name": "中国海诚",
+     "pct": 10.03,
+     "price": 7.35,
      "sealTime": null,
-     "sealYi": 6.26,
-     "sector": "军工电子"
+     "sealYi": 1.91,
+     "sector": "专业工程"
     },
     {
      "boards": null,
-     "code": "002439",
-     "name": "启明星辰",
-     "pct": 10.02,
-     "price": 21.3,
+     "code": "003029",
+     "name": "吉大正元",
+     "pct": 10.01,
+     "price": 31.42,
      "sealTime": null,
-     "sealYi": 3.7,
+     "sealYi": 1.77,
      "sector": "软件开发"
     },
     {
      "boards": null,
-     "code": "002212",
-     "name": "天融信",
-     "pct": 10.05,
-     "price": 11.28,
+     "code": "600665",
+     "name": "天地源",
+     "pct": 10.1,
+     "price": 3.38,
      "sealTime": null,
-     "sealYi": 3.56,
-     "sector": "软件开发"
-    },
-    {
-     "boards": null,
-     "code": "002819",
-     "name": "东方中科",
-     "pct": 10.01,
-     "price": 23.96,
-     "sealTime": null,
-     "sealYi": 3.45,
-     "sector": "通用设备"
-    },
-    {
-     "boards": null,
-     "code": "002543",
-     "name": "万和电气",
-     "pct": 10.05,
-     "price": 6.57,
-     "sealTime": null,
-     "sealYi": 2.2,
-     "sector": "厨卫电器"
-    },
-    {
-     "boards": null,
-     "code": "603052",
-     "name": "可川科技",
-     "pct": 10.01,
-     "price": 33.3,
-     "sealTime": null,
-     "sealYi": 1.16,
-     "sector": "消费电子"
+     "sealYi": 1.42,
+     "sector": "房地产开发"
     },
     {
      "boards": null,
      "code": "300259",
      "name": "新天科技",
-     "pct": 19.86,
-     "price": 3.5,
+     "pct": 19.93,
+     "price": 3.43,
      "sealTime": null,
-     "sealYi": 1.05,
+     "sealYi": 1.18,
      "sector": "通用设备"
+    },
+    {
+     "boards": null,
+     "code": "000590",
+     "name": "古汉医药",
+     "pct": 10.04,
+     "price": 8.88,
+     "sealTime": null,
+     "sealYi": 1.12,
+     "sector": "中药"
     }
    ],
    "thresholdYi": 1,
    "topSector": {
-    "count": 2,
-    "name": "软件开发",
-    "totalSealYi": 7.26
+    "count": 1,
+    "name": "IT服务",
+    "totalSealYi": 4.48
    },
-   "totalCount": 8,
-   "totalSealYi": 63.27
+   "totalCount": 6,
+   "totalSealYi": 11.88
   },
   {
-   "capturedAt": "2026-12-30T01:20:26.516Z",
-   "date": "2026-12-30",
-   "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；新浪全市场扫描筛选（含 ST 与北交所），板块经东方财富行业分类补查；个别股票板块未取到，归入「未知板块」，不参与最强板块判定",
+   "capturedAt": "2026-12-31T01:20:20.662Z",
+   "date": "2026-12-31",
+   "note": "封单额按集合竞价涨停价买单队列计算（虚拟匹配量＋未匹配量，新浪五档队列）；新浪全市场扫描筛选（含 ST 与北交所），板块经东方财富行业分类补查",
    "sectorRanking": [
     {
-     "count": 4,
-     "name": "未知板块",
-     "totalSealYi": 17.18
+     "count": 2,
+     "name": "软件开发",
+     "totalSealYi": 14.15
+    },
+    {
+     "count": 1,
+     "name": "计算机设备",
+     "totalSealYi": 5.02
+    },
+    {
+     "count": 1,
+     "name": "专业工程",
+     "totalSealYi": 2.36
     }
    ],
    "slot": "0920",
@@ -1414,139 +1404,53 @@
    "stocks": [
     {
      "boards": null,
+     "code": "002987",
+     "name": "京北方",
+     "pct": 9.98,
+     "price": 13.99,
+     "sealTime": null,
+     "sealYi": 11.54,
+     "sector": "软件开发"
+    },
+    {
+     "boards": null,
      "code": "002912",
      "name": "中新赛克",
-     "pct": 10.02,
-     "price": 28.44,
+     "pct": 9.99,
+     "price": 31.28,
      "sealTime": null,
-     "sealYi": 12.27,
-     "sector": "未知板块"
+     "sealYi": 5.02,
+     "sector": "计算机设备"
     },
     {
      "boards": null,
-     "code": "002482",
-     "name": "广田集团",
-     "pct": 10.43,
-     "price": 1.27,
+     "code": "603138",
+     "name": "海量数据",
+     "pct": 9.98,
+     "price": 17.41,
      "sealTime": null,
-     "sealYi": 2.08,
-     "sector": "未知板块"
+     "sealYi": 2.61,
+     "sector": "软件开发"
     },
     {
      "boards": null,
-     "code": "002543",
-     "name": "万和电气",
-     "pct": 10.05,
-     "price": 6.57,
+     "code": "601068",
+     "name": "中铝国际",
+     "pct": 9.92,
+     "price": 4.32,
      "sealTime": null,
-     "sealYi": 1.57,
-     "sector": "未知板块"
-    },
-    {
-     "boards": null,
-     "code": "002212",
-     "name": "天融信",
-     "pct": 10.05,
-     "price": 11.28,
-     "sealTime": null,
-     "sealYi": 1.26,
-     "sector": "未知板块"
-    }
-   ],
-   "thresholdYi": 1,
-   "topSector": null,
-   "totalCount": 4,
-   "totalSealYi": 17.18
-  },
-  {
-   "capturedAt": "2026-12-30T01:25:27.745Z",
-   "date": "2026-12-30",
-   "note": "封单额取东方财富涨停池「封板资金」，为 09:25 竞价撮合后涨停价上的封单队列金额",
-   "sectorRanking": [
-    {
-     "count": 2,
-     "name": "房地产开",
-     "totalSealYi": 6.5
-    },
-    {
-     "count": 1,
-     "name": "计算机设",
-     "totalSealYi": 12.54
-    },
-    {
-     "count": 1,
-     "name": "装修装饰",
-     "totalSealYi": 3.34
-    },
-    {
-     "count": 1,
-     "name": "厨卫电器",
-     "totalSealYi": 1.63
-    }
-   ],
-   "slot": "0925",
-   "slotLabel": "09:25",
-   "source": "ztpool",
-   "stocks": [
-    {
-     "boards": 2,
-     "code": "002912",
-     "name": "中新赛克",
-     "pct": 10.02,
-     "price": 28.44,
-     "sealTime": "09:25",
-     "sealYi": 12.54,
-     "sector": "计算机设"
-    },
-    {
-     "boards": 2,
-     "code": "000402",
-     "name": "金 融 街",
-     "pct": 10.12,
-     "price": 1.85,
-     "sealTime": "09:25",
-     "sealYi": 4.85,
-     "sector": "房地产开"
-    },
-    {
-     "boards": 1,
-     "code": "002482",
-     "name": "广田集团",
-     "pct": 10.43,
-     "price": 1.27,
-     "sealTime": "09:25",
-     "sealYi": 3.34,
-     "sector": "装修装饰"
-    },
-    {
-     "boards": 3,
-     "code": "600665",
-     "name": "天地源",
-     "pct": 10.04,
-     "price": 3.07,
-     "sealTime": "09:25",
-     "sealYi": 1.65,
-     "sector": "房地产开"
-    },
-    {
-     "boards": 1,
-     "code": "002543",
-     "name": "万和电气",
-     "pct": 10.05,
-     "price": 6.57,
-     "sealTime": "09:25",
-     "sealYi": 1.63,
-     "sector": "厨卫电器"
+     "sealYi": 2.36,
+     "sector": "专业工程"
     }
    ],
    "thresholdYi": 1,
    "topSector": {
     "count": 2,
-    "name": "房地产开",
-    "totalSealYi": 6.5
+    "name": "软件开发",
+    "totalSealYi": 14.15
    },
-   "totalCount": 5,
-   "totalSealYi": 24.01
+   "totalCount": 4,
+   "totalSealYi": 21.53
   }
  ]
 }
