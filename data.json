@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-31T01:21:04.074702Z",
+ "syncedAt": "2026-12-31T01:26:06.106097Z",
  "source": "muse-space:chao-gu-qing-xu-kong-jian/getState",
  "day": {
   "analysis": {
@@ -1451,6 +1451,81 @@
    },
    "totalCount": 4,
    "totalSealYi": 21.53
+  },
+  {
+   "capturedAt": "2026-12-31T01:25:26.616Z",
+   "date": "2026-12-31",
+   "note": "封单额取东方财富涨停池「封板资金」，为 09:25 竞价撮合后涨停价上的封单队列金额",
+   "sectorRanking": [
+    {
+     "count": 2,
+     "name": "软件开发",
+     "totalSealYi": 15.83
+    },
+    {
+     "count": 1,
+     "name": "计算机设",
+     "totalSealYi": 5.28
+    },
+    {
+     "count": 1,
+     "name": "专业工程",
+     "totalSealYi": 2.43
+    }
+   ],
+   "slot": "0925",
+   "slotLabel": "09:25",
+   "source": "ztpool",
+   "stocks": [
+    {
+     "boards": 1,
+     "code": "002987",
+     "name": "京北方",
+     "pct": 9.98,
+     "price": 13.99,
+     "sealTime": "09:25",
+     "sealYi": 11.91,
+     "sector": "软件开发"
+    },
+    {
+     "boards": 3,
+     "code": "002912",
+     "name": "中新赛克",
+     "pct": 9.99,
+     "price": 31.28,
+     "sealTime": "09:25",
+     "sealYi": 5.28,
+     "sector": "计算机设"
+    },
+    {
+     "boards": 1,
+     "code": "603138",
+     "name": "海量数据",
+     "pct": 9.98,
+     "price": 17.41,
+     "sealTime": "09:25",
+     "sealYi": 3.92,
+     "sector": "软件开发"
+    },
+    {
+     "boards": 2,
+     "code": "601068",
+     "name": "中铝国际",
+     "pct": 9.92,
+     "price": 4.32,
+     "sealTime": "09:25",
+     "sealYi": 2.43,
+     "sector": "专业工程"
+    }
+   ],
+   "thresholdYi": 1,
+   "topSector": {
+    "count": 2,
+    "name": "软件开发",
+    "totalSealYi": 15.83
+   },
+   "totalCount": 4,
+   "totalSealYi": 23.54
   }
  ]
 }
